@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
-import { Frame, Selected, Leadership, Motif } from '@/components/Portfolio';
+import { Leadership } from '@/components/Leadership';
+import { Frame, Selected, Motif } from '@/components/Portfolio';
 import { Library, Markets, Lifecycle } from '@/components/Explorers';
 import { HomeAsk } from '@/components/home/HomeAsk';
 import { CHAT_ENABLED } from '@/lib/site';

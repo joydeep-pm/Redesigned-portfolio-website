@@ -443,20 +443,6 @@
 .folio .answer a {
   text-decoration: underline;
 }
-.folio .decision {
-  border-left: 2px solid var(--gold);
-  margin-top: 30px;
-  padding-left: 16px;
-  font-size: 15px;
-  line-height: 1.7;
-}
-.folio .decision b {
-  display: inline-block;
-  min-width: 120px;
-}
-.folio .decision p {
-  margin-bottom: 10px;
-}
 .folio .shot {
   aspect-ratio: 2;
   position: relative;
