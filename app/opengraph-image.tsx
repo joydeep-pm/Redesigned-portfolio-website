@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og';
 import { SITE_DESCRIPTION } from '@/lib/site';
 
-export const alt = 'Joydeep Sarkar, Fintech Product Leader';
+export const alt = 'Joydeep Sarkar, Product & Platform Leader';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -21,7 +21,7 @@ export default function OpengraphImage() {
         }}
       >
         <div style={{ fontSize: 28, letterSpacing: 4, textTransform: 'uppercase', color: '#8a6d1f' }}>
-          Fintech Product Leader
+          Product &amp; Platform Leader
         </div>
         <div style={{ fontSize: 96, fontWeight: 800, marginTop: 24, lineHeight: 1.05 }}>Joydeep Sarkar</div>
         <div style={{ fontSize: 34, marginTop: 32, color: '#444', maxWidth: 900, lineHeight: 1.35 }}>

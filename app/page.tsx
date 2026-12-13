@@ -1,42 +1,230 @@
 import Image from 'next/image';
-import { ArrowUpRight, ArrowRight } from 'lucide-react';
-import { CHAT_ENABLED } from '@/lib/site';
-import { stories } from '@/lib/stories';
-import { Frame, Selected, Leadership } from '@/components/Portfolio';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import { Frame, Selected, Leadership, Motif } from '@/components/Portfolio';
+import { Library, Markets, Lifecycle } from '@/components/Explorers';
 import { HomeAsk } from '@/components/home/HomeAsk';
+import { CHAT_ENABLED } from '@/lib/site';
 import { getAllThreads } from '@/lib/content';
 
+const roles = [
+  ['Infosys', 'infosys.png', '2009', 'Systems engineering'],
+  ['SBI', 'sbi.png', '2011', 'SME banking'],
+  ['IIM Bangalore', 'iim-bangalore.svg', '2017', 'Management'],
+  ['AdiFi', 'adifi.webp', '2018', 'Early-stage product'],
+  ['Finvolv', 'finvolv.jpg', '2019', 'Embedded credit'],
+  ['Paytm', 'paytm.png', '2022', 'Consumer lending'],
+  ['M2P Fintech', 'm2p.png', '2024', 'Platform leadership'],
+];
+const builds = [
+  [
+    'voice-journal',
+    'Voice Journal',
+    'I wanted recording to feel instant, even when transcription was slow. The app saves a local copy and queues AI summaries in the background.',
+    'voice-journal.webp',
+  ],
+  [
+    'milestone-perk-tracker',
+    'Milestone & Perk Tracker',
+    'Which card gets me closer to a benefit? I built an on-device tracker for spending thresholds and reward milestones.',
+    'card-optimizer/hero.webp',
+  ],
+];
 export default function Home() {
-  const posts = getAllThreads().slice(0,2);
-  return <Frame>
-    <section className="intro bound">
-      <div>
-        <p className="cap">Joydeep Sarkar · Senior Director, M2P Fintech</p>
-        <h1>I build products and lead the teams that <em>scale them.</em></h1>
-        <p className="lead">I started in engineering and banking. Today I lead product for M2P’s Core Lending Suite, after building checkout credit at Finvolv and running lending systems at Paytm.</p>
-        <div className="actions"><a className="pill" href="#work">Explore my work <ArrowRight size={19}/></a><a href="#contact">Get in touch <ArrowUpRight aria-hidden size={16} style={{display:"inline"}}/></a></div>
-      </div>
-      <figure><Image src="/images/joydeep-cutout.webp" width={720} height={780} priority alt="Joydeep Sarkar" sizes="(min-width: 800px) 32vw, 92px"/></figure>
-    </section>
-    <div className="bound figures" id="numbers">{stories.map(s=><a href={'/work/'+s.slug} key={s.slug}><b>{s.metric}</b><span>{s.label}<small>{s.company} <ArrowUpRight aria-hidden size={16} style={{display:"inline"}}/></small></span></a>)}</div>
-    <Selected/><Leadership/>
-    <div className="bound duo blockspace">
-      <section id="builds"><p className="cap">03 / Independent builds</p><h2>What I build</h2>
-        <a className="lineitem" href="/projects/voice-journal">Voice Journal <ArrowUpRight aria-hidden size={16} style={{display:"inline"}}/><small>Save a recording immediately. Run AI transcription and summaries in the background.</small></a>
-        <a className="lineitem" href="/projects/milestone-perk-tracker">Milestone &amp; Perk Tracker <ArrowUpRight aria-hidden size={16} style={{display:"inline"}}/><small>Track card benefits and spending milestones on device.</small></a>
-        <a className="morelink" href="/projects">All projects →</a>
+  return (
+    <Frame>
+      <section className="intro bound">
+        <div>
+          <p className="cap">Senior Director · M2P Fintech</p>
+          <h1>
+            Product &amp;
+            <br />
+            <em>Platform</em> Leader.
+          </h1>
+          <p className="lead">
+            At SBI, I managed a loan book for small businesses. At Paytm, I led
+            the team behind <strong>10.1 million active loans</strong> at peak.
+            Today I lead product for M2P’s Core Lending Suite.
+          </p>
+          <p className="gulf">
+            I also built Aramex SMART for Saudi Arabia and the UAE.{' '}
+            <a href="#markets">
+              Explore my work in MENA <ArrowUpRight size={16} />
+            </a>
+          </p>
+          <div className="actions">
+            <a className="pill" href="#work">
+              Explore my work <ArrowRight size={18} />
+            </a>
+            <a href="/resume.pdf">Download résumé ↓</a>
+          </div>
+        </div>
+        <figure>
+          <Image
+            src="/art/profile.webp"
+            unoptimized
+            alt="Joydeep Sarkar, illustrated with a bank, a mobile app and a Gulf delivery van"
+            width={880}
+            height={880}
+            priority
+          />
+        </figure>
       </section>
-      <section id="writing"><p className="cap">04 / Writing</p><h2>Field notes</h2>
-        {posts.map(t=><a className="lineitem" href={t.externalUrl || '/threads'} key={t.slug}>{t.title} <ArrowUpRight aria-hidden size={16} style={{display:"inline"}}/></a>)}
-        <a className="lineitem" id="teardowns" href="/case-studies">Independent product teardowns →</a>
-        <a className="morelink" href="/threads">All writing →</a>
+      <a
+        className="bound logorow"
+        href="/work"
+        aria-label="View full career timeline"
+      >
+        {roles.map(([name, file]) => (
+          <span key={file} title={name}>
+            <Image
+              src={'/images/logos/' + file}
+              unoptimized
+              width={95}
+              height={42}
+              alt=""
+            />
+            {name}
+          </span>
+        ))}
+      </a>
+      <Selected />
+      <section className="forest" id="scale">
+        <div className="bound blockspace">
+          <p className="cap">02 / Platform &amp; scale · M2P Fintech</p>
+          <h2>What changes as a platform grows?</h2>
+          <div className="duo">
+            <div>
+              <p className="lead">
+                Every customer branch made the next upgrade harder. Engineering
+                brought 50+ codebases into one release. Our product team tracked
+                how many lenders could actually move to it.
+              </p>
+              <div className="converge">
+                <Motif i={0} />
+                <span>50+ branches</span>
+                <span>One release</span>
+              </div>
+              <a className="morelink" href="/work/unified-release">
+                Four customers live by October 2026 <ArrowRight size={16} />
+              </a>
+            </div>
+            <div className="scaleRows">
+              {[
+                [
+                  '150 → 15–20 min',
+                  'Interest accrual run for one lender, restored with engineering',
+                ],
+                [
+                  '160+ hours → 1 file',
+                  'A 5,000-account freeze with separate submission and approval',
+                ],
+                [
+                  '6× faster',
+                  'Average scheduled job performance in Q2 FY27, with engineering',
+                ],
+                ['90%', 'BNPL test automation across 5,500+ test cases'],
+                ['4.6%', 'Net infrastructure savings in Q1 FY27'],
+              ].map(([n, label]) => (
+                <div key={n}>
+                  <strong>{n}</strong>
+                  <span>{label}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div id="numbers">
+            <strong>44 go-lives</strong> · 20 clients and partners · 6 countries
+            · 7 product areas
+            <small>
+              Across the lending organisation under shared product leadership,
+              November 2024 – December 2026.
+            </small>
+          </div>
+          <Lifecycle />
+        </div>
       </section>
-    </div>
-    <section className="bound duo blockspace bio" id="about">
-      <div><p className="cap">05 / About</p><h2>From branch banking to platforms</h2></div>
-      <div><p className="lead">I began at Infosys in 2009. At State Bank of India, I saw how decisions made in software play out at a branch. After IIM Bangalore, I moved into early-stage products at AdiFi and Finvolv, then consumer lending at Paytm and enterprise platforms at M2P.</p>
-      <a className="morelink" href="/work">Full career timeline →</a>
-      {CHAT_ENABLED && <HomeAsk/>}</div>
-    </section>
-  </Frame>
+      <Markets />
+      <Library />
+      <Leadership />
+      <section id="builds" className="bound blockspace">
+        <p className="cap">06 / The workshop</p>
+        <h2>What I build outside work</h2>
+        <div className="duo">
+          {builds.map(([slug, title, copy, file]) => (
+            <a key={slug} href={'/projects/' + slug}>
+              <div className="shot">
+                <Image
+                  src={'/images/projects/' + file}
+                  alt={title + ' product screenshot'}
+                  fill
+                  sizes="(max-width:780px) 90vw, 540px"
+                />
+              </div>
+              <h3>
+                {title} <ArrowUpRight />
+              </h3>
+              <p>{copy}</p>
+            </a>
+          ))}
+        </div>
+        <a href="/projects" className="morelink">
+          All projects →
+        </a>
+      </section>
+      <section className="bound duo blockspace bio" id="writing">
+        <div>
+          <p className="cap">07 / Writing</p>
+          <h2>Field notes</h2>
+        </div>
+        <div>
+          {getAllThreads()
+            .slice(0, 2)
+            .map((t) => (
+              <a
+                className="lineitem"
+                href={t.externalUrl || '/threads'}
+                key={t.slug}
+              >
+                {t.title} <ArrowUpRight />
+              </a>
+            ))}
+          <a className="lineitem" id="teardowns" href="/case-studies">
+            Independent product teardowns →
+          </a>
+          <a href="/threads" className="morelink">
+            All writing →
+          </a>
+        </div>
+      </section>
+      <section className="bound blockspace bio" id="about">
+        <p className="cap">08 / About me</p>
+        <h2>From branch banking to platforms</h2>
+        <div className="track">
+          {roles.map(([name, , year, role]) => (
+            <div key={name}>
+              <span className="cap">{year}</span>
+              <strong>{name}</strong>
+              <small>{role}</small>
+            </div>
+          ))}
+        </div>
+        <div className="duo">
+          <div>
+            <p>
+              My first job was in engineering. At State Bank of India, I saw
+              what happens at a branch when a borrower has a question the
+              software can’t answer. I still start product reviews by asking who
+              has to resolve the exception.
+            </p>
+            <a className="morelink" href="/work">
+              Career timeline →
+            </a>
+          </div>
+          <div>
+            {CHAT_ENABLED ? <HomeAsk /> : <a href="#contact">Get in touch →</a>}
+          </div>
+        </div>
+      </section>
+    </Frame>
+  );
 }

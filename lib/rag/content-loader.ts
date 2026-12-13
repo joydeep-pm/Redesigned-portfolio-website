@@ -1,111 +1,92 @@
-import { stories, leadership } from '../stories';
-import fs from 'fs';
-import path from 'path';
-import matter from 'gray-matter';
 import type { RagRawDocument, RagSourceType } from './types';
 
-const contentRoot = path.join(process.cwd(), 'content');
-
-function stripMdx(input: string): string {
-  return input
-    .replace(/```[\s\S]*?```/g, ' ')
-    .replace(/`([^`]+)`/g, '$1')
-    .replace(/!\[[^\]]*\]\([^\)]*\)/g, ' ')
-    .replace(/\[([^\]]+)\]\([^\)]*\)/g, '$1')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/^#{1,6}\s+/gm, '')
-    .replace(/^>\s?/gm, '')
-    .replace(/^[-*+]\s+/gm, '')
-    .replace(/^\d+\.\s+/gm, '')
-    .replace(/\{[^\}]*\}/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function readMdxDocuments(dirName: string, sourceType: RagSourceType): RagRawDocument[] {
-  const dirPath = path.join(contentRoot, dirName);
-  if (!fs.existsSync(dirPath)) return [];
-
-  return fs
-    .readdirSync(dirPath)
-    .filter((name) => name.endsWith('.md') || name.endsWith('.mdx'))
-    .map((filename) => {
-      const filePath = path.join(dirPath, filename);
-      const raw = fs.readFileSync(filePath, 'utf8');
-      const { data, content } = matter(raw);
-      const slug = filename.replace(/\.mdx?$/, '');
-
-      const baseTitle =
-        String(data.title || data.company || slug)
-          .replace(/-/g, ' ')
-          .trim() || slug;
-
-      let href = `/${dirName}/${slug}`;
-      if (sourceType === 'work') href = '/work';
-      if (sourceType === 'thread' && data.externalUrl) href = String(data.externalUrl);
-
-      const prefaceParts: string[] = [];
-      if (data.role) prefaceParts.push(`Role: ${data.role}`);
-      if (data.duration) prefaceParts.push(`Duration: ${data.duration}`);
-      if (data.metric) prefaceParts.push(`Metric: ${data.metric}`);
-      if (data.problem) prefaceParts.push(`Problem: ${data.problem}`);
-      if (data.description) prefaceParts.push(`Description: ${data.description}`);
-      if (Array.isArray(data.tags) && data.tags.length) prefaceParts.push(`Tags: ${data.tags.join(', ')}`);
-      if (Array.isArray(data.tech) && data.tech.length) prefaceParts.push(`Tech: ${data.tech.join(', ')}`);
-      if (data.excerpt) prefaceParts.push(`Excerpt: ${data.excerpt}`);
-
-      return {
-        id: `${sourceType}:${slug}`,
-        sourceType,
-        slug,
-        title: baseTitle,
-        href,
-        tags: Array.isArray(data.tags) ? data.tags.map(String) : Array.isArray(data.tech) ? data.tech.map(String) : [],
-        text: stripMdx(`${baseTitle}. ${prefaceParts.join('. ')}. ${content}`),
-      } satisfies RagRawDocument;
-    });
-}
-
-function buildProfileDocument(): RagRawDocument {
-  const text = stripMdx(`
-    Joydeep Sarkar is a fintech product leader and lending infrastructure specialist.
-    He builds scalable financial products bridging traditional banking and modern technology.
-    Key metrics include: $200M+ customer portfolio supported at M2P Fintech, 4x YoY loan disbursal growth at Paytm, and $50M+ co-lending volume across 5 enterprise accounts at M2P.
-    He has 15+ years of experience spanning Infosys, SBI, AdiFi, Finvolv, Paytm, and M2P.
-    Core strengths include lending infrastructure, co-lending partnerships, product strategy and growth, and AI automation.
-    He led the lender integration platform that onboarded 5 lending partners at Paytm (₹1,500Cr monthly disbursement capacity), and led the design and rollout of M2P's co-lending module.
-    He is open to advisory work and select leadership conversations.
-    Contact channels include email, LinkedIn, GitHub, and Twitter/X via the website footer.
-  `);
-
-  return {
-    id: 'profile:joydeep-sarkar',
-    sourceType: 'profile',
-    slug: 'joydeep-sarkar',
-    title: 'Joydeep Sarkar Profile Overview',
-    href: '/',
-    tags: ['profile', 'leadership', 'fintech', 'lending'],
-    text,
-  };
-}
-
+// Only reviewed public summaries belong in the chat index.
+// Never import work records, full case text, or unlisted MDX here.
+const directory: [RagSourceType, string, string, string][] = [
+  [
+    'profile',
+    '/',
+    'Joydeep Sarkar',
+    'Joydeep Sarkar is a Senior Director leading product for M2P Fintech’s Core Lending Suite. His career spans engineering at Infosys, SME banking at SBI, IIM Bangalore, AdiFi, Finvolv, Paytm and M2P. Based in Bengaluru, he is interested in product and platform leadership roles in MENA, especially Saudi Arabia and the UAE.',
+  ],
+  [
+    'profile',
+    '/#leadership',
+    'Product leadership',
+    'At Paytm Joydeep led three product managers. At M2P his work includes the lending roadmap, team capacity, product goals and decisions on which client requirements to reuse across lenders.',
+  ],
+  [
+    'work',
+    '/work/co-lending',
+    'M2P co-lending',
+    'Joydeep led design and rollout of M2P’s co-lending module. A blended borrower schedule and separate bank and non-bank lender schedules keep repayment and reconciliation aligned. The case contains an interactive principal split.',
+  ],
+  [
+    'work',
+    '/work/unified-release',
+    'M2P unified release',
+    'The lending organisation moved more than 50 customer codebases into a shared release with engineering. Adoption was phased. The case distinguishes engineering consolidation from actual customer migrations.',
+  ],
+  [
+    'work',
+    '/work/lending-revenue',
+    'Paytm partner billing',
+    'Joydeep led lending systems at Paytm. His revenue product replaced manual billing with configurable calculation rules and automated invoicing. The billing cycle was 65% shorter. The wider platform serviced 10.1 million active loans at peak.',
+  ],
+  [
+    'work',
+    '/work/checkout-credit',
+    'Aramex SMART in Saudi Arabia and the UAE',
+    'At Finvolv, Joydeep led Aramex SMART in Saudi Arabia (KSA) and the United Arab Emirates (UAE). Eligibility was decided at checkout and proof of delivery created the loan. The case explains split shipments with an interactive example.',
+  ],
+  [
+    'work',
+    '/work/aramex-smart',
+    'Finvolv Gulf launch',
+    'Aramex SMART launched in Saudi Arabia in June 2020 and in the UAE in November 2020. The rollout page shows the original customer portal, Arabic and English experiences, and payment options.',
+  ],
+  [
+    'project',
+    '/projects/voice-journal',
+    'Voice Journal',
+    'Joydeep built a voice journaling app that saves audio immediately and runs AI transcription, summaries and tags in the background.',
+  ],
+  [
+    'project',
+    '/projects/milestone-perk-tracker',
+    'Milestone and Perk Tracker',
+    'A personal fintech app tracks spending milestones and card benefits on device.',
+  ],
+  [
+    'project',
+    '/projects',
+    'Independent builds',
+    'Other projects include an AI product management intelligence engine and a podcast MCP server.',
+  ],
+  [
+    'case-study',
+    '/case-studies',
+    'Independent product teardowns',
+    'Independent analyses include smallcase conversion, business banking, BNPL growth and collections. These are proposals and do not represent employment or shipped results.',
+  ],
+  [
+    'thread',
+    '/threads',
+    'Writing',
+    'Joydeep has written about home loan ownership and implementing co-lending directions.',
+  ],
+];
 export function loadRagDocuments(): RagRawDocument[] {
-  const docs = [
-    buildProfileDocument(),
-    ...stories.map((s): RagRawDocument => ({
-      id: 'work:' + s.slug, sourceType: 'work', slug: s.slug,
-      title: s.company + ' · ' + s.title, href: '/work/' + s.slug, tags: [s.company, s.theme],
-      text: [s.role, s.question, s.context, s.choice, s.outcome, s.detail, s.lesson].join(' '),
-    })),
-    { id: 'profile:leadership', sourceType: 'profile' as const, slug: 'leadership',
-      title: 'Product leadership at M2P', href: '/#leadership', tags: ['team', 'planning'],
-      text: leadership.flat().join(' ') },
-    ...readMdxDocuments('work', 'work'),
-    ...readMdxDocuments('pages', 'work').map((doc) => ({ ...doc, href: `/work/${doc.slug}`, title: 'Aramex SMART' })),
-    ...readMdxDocuments('projects', 'project'),
-    ...readMdxDocuments('case-studies', 'case-study'),
-    ...readMdxDocuments('threads', 'thread'),
-  ];
-
-  return docs.filter((doc) => doc.text.length > 0);
+  return directory.map(([sourceType, href, title, text]) => {
+    const slug = href.split('/').pop()?.replace('#', '') || 'joydeep-sarkar';
+    return {
+      id: sourceType + ':' + slug,
+      sourceType,
+      slug,
+      title,
+      href,
+      text,
+      tags: [title],
+    };
+  });
 }

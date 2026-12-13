@@ -1,761 +1,162 @@
 {
   "version": 1,
-  "createdAt": "2026-10-31T21:59:15.694Z",
+  "createdAt": "2026-12-13T14:19:57.581Z",
   "embeddingModel": "keyword-bm25",
   "dimensions": 0,
   "chunks": [
     {
       "id": "profile:joydeep-sarkar::chunk-0",
-      "text": "Joydeep Sarkar is a fintech product leader and lending infrastructure specialist. He builds scalable financial products bridging traditional banking and modern technology. Key metrics include: $200M+ customer portfolio supported at M2P Fintech, 4x YoY loan disbursal growth at Paytm, 40+ institutions on M2P's Core Lending Suite, and $50M+ co-lending volume across 5 enterprise accounts at M2P. He has 15+ years of experience spanning Infosys, SBI, AdiFi, Finvolv, Paytm, and M2P. Core strengths include lending infrastructure, co-lending partnerships, product strategy and growth, and AI automation. He led the lender integration platform that onboarded 5 lending partners at Paytm (₹1,500Cr monthly disbursement capacity), and led the design and rollout of M2P's co-lending module.",
+      "text": "Joydeep Sarkar is a Senior Director leading product for M2P Fintech’s Core Lending Suite. His career spans engineering at Infosys, SME banking at SBI, IIM Bangalore, AdiFi, Finvolv, Paytm and M2P. Based in Bengaluru, he is interested in product and platform leadership roles in MENA, especially Saudi Arabia and the UAE.",
       "metadata": {
         "sourceType": "profile",
         "slug": "joydeep-sarkar",
-        "title": "Joydeep Sarkar Profile Overview",
+        "title": "Joydeep Sarkar",
         "href": "/",
         "tags": [
-          "profile",
-          "leadership",
-          "fintech",
-          "lending"
+          "Joydeep Sarkar"
         ]
       }
     },
     {
-      "id": "profile:joydeep-sarkar::chunk-1",
-      "text": "g partners at Paytm (₹1,500Cr monthly disbursement capacity), and led the design and rollout of M2P's co-lending module. He is open to advisory work and select leadership conversations. Contact channels include email, LinkedIn, GitHub, and Twitter/X via the website footer.",
+      "id": "profile:leadership::chunk-0",
+      "text": "At Paytm Joydeep led three product managers. At M2P his work includes the lending roadmap, team capacity, product goals and decisions on which client requirements to reuse across lenders.",
       "metadata": {
         "sourceType": "profile",
-        "slug": "joydeep-sarkar",
-        "title": "Joydeep Sarkar Profile Overview",
-        "href": "/",
+        "slug": "leadership",
+        "title": "Product leadership",
+        "href": "/#leadership",
         "tags": [
-          "profile",
-          "leadership",
-          "fintech",
-          "lending"
+          "Product leadership"
         ]
       }
     },
     {
-      "id": "work:adifi::chunk-0",
-      "text": "AdiFi (Adi Partners). Role: Product Manager. Duration: Apr 2018 – Nov 2019. Metric: Concept to MVP: AdiWealth. Tags: fintech, wealth, 0-to-1. Led product ideation for AdiWealth, a personal financial management platform for the unbanked. Key Achievements Took AdiWealth from initial concept to MVP Formulated the product strategy and led development through beta release",
+      "id": "work:co-lending::chunk-0",
+      "text": "Joydeep led design and rollout of M2P’s co-lending module. A blended borrower schedule and separate bank and non-bank lender schedules keep repayment and reconciliation aligned. The case contains an interactive principal split.",
       "metadata": {
         "sourceType": "work",
-        "slug": "adifi",
-        "title": "AdiFi (Adi Partners)",
-        "href": "/work",
+        "slug": "co-lending",
+        "title": "M2P co-lending",
+        "href": "/work/co-lending",
         "tags": [
-          "fintech",
-          "wealth",
-          "0-to-1"
+          "M2P co-lending"
         ]
       }
     },
     {
-      "id": "work:finvolv::chunk-0",
-      "text": "Finvolv. Role: Lead Product Manager. Duration: Nov 2019 – Oct 2022. Metric: 3x ARR revenue growth. Tags: lending, b2b-saas, api-first. Joined as Senior Product Manager to build a BNPL product for Aramex, the largest logistics network in MENA. From December 2021, Lead Product Manager for the Finvolv LMS across 12+ financial institutions. Aramex SMART (BNPL, MENA) About 86% of e-commerce orders in the region were cash on delivery. Aramex SMART created the loan on delivery rather than at checkout, so it mirrored the cash-on-delivery habit while adding credit. As sole product owner, led it from inception to go-live in 6 months, through a full COVID-19 re-plan. **Scale:** 500K+ users across Saudi Arabia, the UAE and Nigeria, with a 5mn SAR live portfolio **Underwriting:** A real-time engine built on 20+ alternate parameters from Aramex delivery history, since bureau data was sparse.",
+      "id": "work:unified-release::chunk-0",
+      "text": "The lending organisation moved more than 50 customer codebases into a shared release with engineering. Adoption was phased. The case distinguishes engineering consolidation from actual customer migrations.",
       "metadata": {
         "sourceType": "work",
-        "slug": "finvolv",
-        "title": "Finvolv",
-        "href": "/work",
+        "slug": "unified-release",
+        "title": "M2P unified release",
+        "href": "/work/unified-release",
         "tags": [
-          "lending",
-          "b2b-saas",
-          "api-first"
+          "M2P unified release"
         ]
       }
     },
     {
-      "id": "work:finvolv::chunk-1",
-      "text": "ting:** A real-time engine built on 20+ alternate parameters from Aramex delivery history, since bureau data was sparse. It lifted approvals by 45% **Four products:** Pay Later (14-day), Pay in Installments (3x) and Prepaid shipped; Part Pay piloted in the UAE **COVID pivot:** The planned launch relied on physical events. Re-planned it around essential-goods e-tailers and digital onboarding, and went live in June 2020 on schedule **Merchant growth:** 2 merchants at launch, 25 within three months, 35+ by the end.",
+      "id": "work:lending-revenue::chunk-0",
+      "text": "Joydeep led lending systems at Paytm. His revenue product replaced manual billing with configurable calculation rules and automated invoicing. The billing cycle was 65% shorter. The wider platform serviced 10.1 million active loans at peak.",
       "metadata": {
         "sourceType": "work",
-        "slug": "finvolv",
-        "title": "Finvolv",
-        "href": "/work",
+        "slug": "lending-revenue",
+        "title": "Paytm partner billing",
+        "href": "/work/lending-revenue",
         "tags": [
-          "lending",
-          "b2b-saas",
-          "api-first"
+          "Paytm partner billing"
         ]
       }
     },
     {
-      "id": "work:finvolv::chunk-2",
-      "text": "Magento, Shopify and WooCommerce plug-ins plus a self-service Merchant Portal removed the engineering bottleneck **Payments:** PayPal, STC Pay, Telr and Apple Pay integrations; Arabic localisation Read the full Aramex SMART story Finvolv LMS (B2B SaaS) **API-first stack:** 83% reduction in time-to-market for new loan products **Revenue:** 3x ARR growth, with 27% QoQ growth **Integrations:** 5 LMS integrations averaging 3 weeks each **Planning:** Introduced quarterly OKR planning and structured client onboarding documentation",
+      "id": "work:checkout-credit::chunk-0",
+      "text": "At Finvolv, Joydeep led Aramex SMART in Saudi Arabia (KSA) and the United Arab Emirates (UAE). Eligibility was decided at checkout and proof of delivery created the loan. The case explains split shipments with an interactive example.",
       "metadata": {
         "sourceType": "work",
-        "slug": "finvolv",
-        "title": "Finvolv",
-        "href": "/work",
+        "slug": "checkout-credit",
+        "title": "Aramex SMART in Saudi Arabia and the UAE",
+        "href": "/work/checkout-credit",
         "tags": [
-          "lending",
-          "b2b-saas",
-          "api-first"
-        ]
-      }
-    },
-    {
-      "id": "work:iim-bangalore::chunk-0",
-      "text": "IIM Bangalore. Role: EPGP (1-Year MBA). Duration: 2017 – 2018. Metric: 1-Year MBA, plus Wharton and KAIST executive programmes. Tags: education. Completed the 1-year EPGP (MBA) at IIM Bangalore. Also B.Tech, Electrical Engineering, WBUT Executive programmes: Technology and Entrepreneurship (Wharton), International Business (KAIST)",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "iim-bangalore",
-        "title": "IIM Bangalore",
-        "href": "/work",
-        "tags": [
-          "education"
-        ]
-      }
-    },
-    {
-      "id": "work:infosys::chunk-0",
-      "text": "Infosys. Role: Systems Engineer. Duration: Dec 2009 – Apr 2011. Metric: Top contributor on BNSF Railways web apps. Tags: engineering, web. Built web applications for BNSF Railways from Chennai and Mysore. Key Achievements Recognised as a top contributor on the BNSF Railways engagement",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "infosys",
-        "title": "Infosys",
-        "href": "/work",
-        "tags": [
-          "engineering",
-          "web"
-        ]
-      }
-    },
-    {
-      "id": "work:m2p-fintech::chunk-0",
-      "text": "M2P Fintech. Role: Senior Director – Core Lending Suite. Duration: Nov 2024 – Present. Metric: $200M+ customer portfolio supported. Tags: lending, b2b-saas, infrastructure. Leading product vision and delivery for the Core Lending Suite on Finflux by M2P: an API-first, modular lending platform for banks, NBFCs and fintechs, covering origination, loan management and collections. Joined as Director in Nov 2024; promoted to Senior Director in Jul 2026. Key Achievements **Co-lending:** Multi-lender module with three simultaneous repayment schedules (customer, NBFC and bank), escrow-routed cashflows and real-time reconciliation.",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "m2p-fintech",
-        "title": "M2P Fintech",
-        "href": "/work",
-        "tags": [
-          "lending",
-          "b2b-saas",
-          "infrastructure"
-        ]
-      }
-    },
-    {
-      "id": "work:m2p-fintech::chunk-1",
-      "text": "Live for 5 enterprise accounts with $50M+ loan volume, 90% less reconciliation effort and payout generation down from 3 days to 3 hours **RBI Co-Lending Directions 2025:** Authored \"Decoding Co-Lending 2025\", mapping each clause to a product capability, then shipped the compliance changes: blended-rate recast, escrow, NPA sync between lenders and dual-bureau reporting **Loans against securities:** Mutual funds and shares, with digital pledging through depositories and registrars, an LTV engine, daily shortfall management and Account Aggregator origination.",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "m2p-fintech",
-        "title": "M2P Fintech",
-        "href": "/work",
-        "tags": [
-          "lending",
-          "b2b-saas",
-          "infrastructure"
-        ]
-      }
-    },
-    {
-      "id": "work:m2p-fintech::chunk-2",
-      "text": "Supports a $200M+ customer portfolio and a 25% platform revenue increase **Gold loan:** Digital appraisal, LTV by purity, and fraud-prevention controls (appraiser verification, geo-tagged photos, CERSAI registration and duplicate-pledge detection) **Agentic LOS (in development):** AI agents for document collection, verification, credit data, underwriting and offers, with every action logged and exceptions routed to humans **Workflow automation:** 60% less operational overhead through configurable billing, moratorium and DPD/NPA workflows **Other verticals:** LAP, term loans, supply chain finance, education, auto, consumer durables and overdraft, each configured on the platform",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "m2p-fintech",
-        "title": "M2P Fintech",
-        "href": "/work",
-        "tags": [
-          "lending",
-          "b2b-saas",
-          "infrastructure"
-        ]
-      }
-    },
-    {
-      "id": "work:paytm::chunk-0",
-      "text": "Paytm. Role: Director – Product, Lending. Duration: Nov 2022 – Nov 2024. Metric: 4x loan disbursal growth YoY. Tags: lending, consumer, scale. Owned the loan management system behind Paytm Postpaid, India's largest BNPL product, across Postpaid, Personal Loan and Merchant Loan. Managed three product managers covering LMS core, subscriptions and TechOps. Key Achievements **Scale:** 10.1M active loans at peak, ₹5,200+ Cr (USD 626Mn) in total loan volume, 4x YoY disbursal growth and 134% YoY loan count growth **Subscriptions BNPL:** Let Postpaid pay for recurring spend such as OTT, utilities and insurance.",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "paytm",
-        "title": "Paytm",
-        "href": "/work",
-        "tags": [
-          "lending",
-          "consumer",
-          "scale"
-        ]
-      }
-    },
-    {
-      "id": "work:paytm::chunk-1",
-      "text": "It reached ₹15Cr monthly GMV across 7 internal systems, with a statement of work covering 8 use cases and their refund and accounting flows **UPI Autopay:** Standing repayment mandates cut churn by 10% and repayment-related support queries by 4% **Lender platform:** 5 lending partners integrated with automated settlement and daily reconciliation, unlocking ₹1,500Cr in monthly disbursement capacity **Revenue data product:** Replaced a manual billing process across 10M+ loans and cut billing cycle time by 65% **TechOps automation:** 40% fewer Postpaid support queries. Excess-payment reversals (20,000+ a month) and refunds (30,000+ a month) now run without an agent **Compliance:** Kept the platform current with RBI digital lending guidelines, NACH rules, data localisation and credit bureau reporting",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "paytm",
-        "title": "Paytm",
-        "href": "/work",
-        "tags": [
-          "lending",
-          "consumer",
-          "scale"
-        ]
-      }
-    },
-    {
-      "id": "work:paytm::chunk-2",
-      "text": "Kept the platform current with RBI digital lending guidelines, NACH rules, data localisation and credit bureau reporting",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "paytm",
-        "title": "Paytm",
-        "href": "/work",
-        "tags": [
-          "lending",
-          "consumer",
-          "scale"
-        ]
-      }
-    },
-    {
-      "id": "work:sbi::chunk-0",
-      "text": "State Bank of India. Role: Deputy Manager & RM – SME. Duration: Jun 2011 – Mar 2017. Metric: 171% YoY SME portfolio growth. Tags: banking, sme, relationship-management. Managed SME relationships and portfolio growth at India's largest public sector bank. Key Achievements Selected top 0.5% for SBI–BCG MSME Transformation Project 171% YoY growth in SME portfolio",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "sbi",
-        "title": "State Bank of India",
-        "href": "/work",
-        "tags": [
-          "banking",
-          "sme",
-          "relationship-management"
+          "Aramex SMART in Saudi Arabia and the UAE"
         ]
       }
     },
     {
       "id": "work:aramex-smart::chunk-0",
-      "text": "aramex smart. . ## The problem In 2019 about 86% of e-commerce orders in the Middle East were cash on delivery. That capped the market in three ways: E-tailers lost orders to failed deliveries, when buyers were not home or refused to pay at the door Aramex absorbed the cost of re-delivery and returns Consumers with thin credit files had no way to defer payment, so they paid upfront or put up with the friction at the door The insight Do not build a standalone BNPL that competes for attention. Embed credit in the delivery flow people already trust, use Aramex's delivery history as the underwriting data, and use Aramex's merchant network as distribution. That led to the one design decision everything else followed from: **the loan is created on delivery, not at checkout.** The consumer picks Aramex SMART at checkout, pays nothing, and the loan is born when the courier scans proof of delivery.",
+      "text": "Aramex SMART launched in Saudi Arabia in June 2020 and in the UAE in November 2020. The rollout page shows the original customer portal, Arabic and English experiences, and payment options.",
       "metadata": {
         "sourceType": "work",
         "slug": "aramex-smart",
-        "title": "Aramex SMART",
+        "title": "Finvolv Gulf launch",
         "href": "/work/aramex-smart",
-        "tags": []
-      }
-    },
-    {
-      "id": "work:aramex-smart::chunk-1",
-      "text": "he consumer picks Aramex SMART at checkout, pays nothing, and the loan is born when the courier scans proof of delivery. It mirrors cash on delivery, with structured credit in place of cash. How a purchase works The consumer picks \"Pay Later with Aramex SMART\" at a partner e-tailer's checkout A real-time underwriting engine scores them against 20+ alternate parameters from Aramex delivery history and returns a decision with a personal credit limit in seconds The order is placed and the shipment is created, with no payment Proof of delivery triggers loan creation in the loan management system The repayment window opens, 14 days for Pay Later or the first instalment for Installments The consumer repays through the portal with PayPal, STC Pay, Telr or Apple Pay, depending on the market Six product components **Real-time underwriting engine:** Alternate-data credit decisions without bureau data, which was sparse in the region.",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "aramex-smart",
-        "title": "Aramex SMART",
-        "href": "/work/aramex-smart",
-        "tags": []
-      }
-    },
-    {
-      "id": "work:aramex-smart::chunk-2",
-      "text": "**Real-time underwriting engine:** Alternate-data credit decisions without bureau data, which was sparse in the region. It lifted approval rates by 45% against conventional scoring in the same segment. Thresholds and limit buckets were tuned with the Risk team as the portfolio matured **Consumer Portal:** Balance, due dates, full, partial and one-click repayment, custom pay-links for targeted collection, store credit and order history.",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "aramex-smart",
-        "title": "Aramex SMART",
-        "href": "/work/aramex-smart",
-        "tags": []
-      }
-    },
-    {
-      "id": "work:aramex-smart::chunk-3",
-      "text": "A separate mobile-first responsive build followed, with full Arabic right-to-left support **E-tailer widget and plug-ins:** An embeddable checkout widget plus self-service plug-ins for Magento, Shopify and WooCommerce, so non-technical merchants could switch it on with little developer time **Merchant Portal:** Orders, settlements, remittances, returns and self-service onboarding, which gave merchants transparency without a large support team **Leads Portal:** An internal tool that pre-loaded consumers with verified delivery histories before launch, so the product opened with a pre-screened user base instead of a cold start **Landing page:** English and Arabic from day one, with versions for Saudi Arabia and the UAE Signed-off screens Selected designs from the signed-off set.",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "aramex-smart",
-        "title": "Aramex SMART",
-        "href": "/work/aramex-smart",
-        "tags": []
-      }
-    },
-    {
-      "id": "work:aramex-smart::chunk-4",
-      "text": "Names, amounts and retailers are sample data. *Consumer landing page, English and Arabic from day one.* *Consumer Portal dashboard: due payments, account summary and available limit.* *Pay several shipments in one go, with auto or manual allocation.* *Payment history.* Four payment products **Pay Later (14-day):** The flagship, launched in Saudi Arabia at go-live in June 2020. No interest if repaid on time **Pay in Installments (3x):** Three equal monthly instalments for larger orders, in Saudi Arabia and the UAE **Part Pay:** Pay a portion upfront or at delivery and defer the rest, piloted in the UAE **Prepaid:** A wallet model launched in Nigeria in December 2020, matched to a market where post-delivery credit was harder to run The COVID pivot In March 2020 the launch plan fell apart.",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "aramex-smart",
-        "title": "Aramex SMART",
-        "href": "/work/aramex-smart",
-        "tags": []
-      }
-    },
-    {
-      "id": "work:aramex-smart::chunk-5",
-      "text": "tched to a market where post-delivery credit was harder to run The COVID pivot In March 2020 the launch plan fell apart. It depended on physical merchant events, in-person activation and a broad category launch, and retail had shut. The re-plan, executed on schedule: Moved the merchant launch to essential goods such as groceries, pharmacy and household items, where lockdown demand had spiked Switched to fully digital merchant onboarding using the self-service Merchant Portal already in development Made the underwriting engine more conservative on initial limits, with a plan to recalibrate as repayment data arrived Activated consumers by email and digital channels only, through the pre-seeded Leads Portal base Cut launch scope to the minimum live feature set and deferred the rest to the scale phase Aramex SMART went live in June 2020, six months from inception, with two e-tailers and a pre-seeded consumer base.",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "aramex-smart",
-        "title": "Aramex SMART",
-        "href": "/work/aramex-smart",
-        "tags": []
-      }
-    },
-    {
-      "id": "work:aramex-smart::chunk-6",
-      "text": "phase Aramex SMART went live in June 2020, six months from inception, with two e-tailers and a pre-seeded consumer base. The forced focus turned into a product insight: BNPL demand was strongest in high-frequency, necessity purchases, which shaped merchant priorities afterwards.",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "aramex-smart",
-        "title": "Aramex SMART",
-        "href": "/work/aramex-smart",
-        "tags": []
-      }
-    },
-    {
-      "id": "work:aramex-smart::chunk-7",
-      "text": "Rollout **Jun 2020:** Go-live in Saudi Arabia with 2 e-tailers **Jul to Oct 2020:** 25 e-tailers; PayPal, STC Pay and Apple Pay integrated **Nov 2020:** UAE launch with AED and USD support and the Telr gateway **Dec 2020:** Nigeria launch with the Prepaid model **Dec 2020 to Oct 2021:** Installments shipped, Part Pay piloted, responsive portal and the three e-commerce plug-ins delivered, merchant base growing toward 35+ Lessons **No bureau data meant the alternate-data engine was the plan, not the backup.** Getting the Risk team to trust delivery data as the main signal took pilot data and persistence **Trust was a design problem.** Mirroring the cash-on-delivery moment, with Arabic copy and clear repayment messaging, mattered more than feature depth **Merchant integration was the bottleneck.** The plug-in strategy removed it and made the jump from 2 to 35+ merchants possible **Three markets, one architecture.** Payment and currency logic had to be modular because each country had different rails, currency, regulation and behaviour Role Joined Finvolv in 2019 as Senior Product Manager and was the sole product owner on the Aramex engagement: product vision, flows and wireframes, design reviews and sign-offs with the visual design team, credit engine configuration with Risk, and delivery coordination with Engineering.",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "aramex-smart",
-        "title": "Aramex SMART",
-        "href": "/work/aramex-smart",
-        "tags": []
-      }
-    },
-    {
-      "id": "work:aramex-smart::chunk-8",
-      "text": "From December 2021 moved to Lead Product Manager across the wider Finvolv LMS while continuing to oversee the Aramex account.",
-      "metadata": {
-        "sourceType": "work",
-        "slug": "aramex-smart",
-        "title": "Aramex SMART",
-        "href": "/work/aramex-smart",
-        "tags": []
-      }
-    },
-    {
-      "id": "project:bookmarks-architect::chunk-0",
-      "text": "X Bookmarks Architect. Description: Automating a Knowledge Ingestion Engine for a PM's Second Brain. Tech: Playwright, Python, Notion API, MCP, Warp Terminal. 🔍 The Problem PMs in Fintech and AI face a growing \"black hole\" of bookmarks on X—thousands of saved posts that remain unsorted, disconnected from workflows, and effectively useless for knowledge retrieval. I had **2,000+ bookmarks** accumulated over years. Finding anything meant endless scrolling.",
-      "metadata": {
-        "sourceType": "project",
-        "slug": "bookmarks-architect",
-        "title": "X Bookmarks Architect",
-        "href": "/projects/bookmarks-architect",
         "tags": [
-          "Playwright",
-          "Python",
-          "Notion API",
-          "MCP",
-          "Warp Terminal"
-        ]
-      }
-    },
-    {
-      "id": "project:bookmarks-architect::chunk-1",
-      "text": "The knowledge was there, but completely inaccessible. 💡 The Solution Built an end-to-end data pipeline to extract, process, and ingest all bookmarks into a structured Notion \"Second Brain\" with **zero manual effort**. 🛠️ Implementation Steps 🔐 Authentication & Harvesting (Playwright) Automated browser session with cookie-based authentication Handled X's anti-bot measures with realistic interaction patterns Session persistence for reliable multi-hour extractions 📜 Infinite Scroll Engineering Custom scroll algorithm to handle X's lazy-loading Implemented backoff strategies to avoid rate limits Checkpoint system to resume interrupted sessions ⚡ Zero-Token Sync Engine Direct Notion API integration via MCP (Model Context Protocol) Structured data mapping: URL, text, author, timestamp, categories 95% reduction in API costs vs standard AI processing approaches 🎯 Algorithmic Noise Filtering Rule-based filtering to exclude sports, memes, and off-topic content Category auto-assignment based on content patterns Priority scoring for fintech/AI/product content 📊 Technical Highlights | Metric | Result | |:-------|:-------| | 📦 Items Migrated | **2,000+** | | 💰 API Cost Reduction | **95%** vs AI-based approaches | | 🤖 Manual Effort | **Zero** post-setup | | ✅ Success Rate | **99.2%** | 🎯 Why This Matters for PMs This project demonstrates: 💻 **Technical Literacy:** Writing production code, not just specs 📈 **Scalable Workflows:** Building systems that compound over time 🔗 **Tool Integration:** Connecting disparate tools into cohesive pipelines 🧩 **Problem-Solution Fit:** Identifying personal pain points and engineering solutions 🔧 Stack **Playwright (Python):** Browser automation and scraping **Warp Terminal:** Modern terminal for development **Notion API + MCP:** Structured knowledge base integration **Python 3.x:** Core scripting and data processing",
-      "metadata": {
-        "sourceType": "project",
-        "slug": "bookmarks-architect",
-        "title": "X Bookmarks Architect",
-        "href": "/projects/bookmarks-architect",
-        "tags": [
-          "Playwright",
-          "Python",
-          "Notion API",
-          "MCP",
-          "Warp Terminal"
-        ]
-      }
-    },
-    {
-      "id": "project:custom-mcp-lenny::chunk-0",
-      "text": "Custom MCP for Lenny's Podcast. Description: Building a Product Intelligence Server for elite PM frameworks. Tech: Python, MCP SDK, Claude Code, Markdown. 🔍 The Problem PM frameworks are trapped in transcripts. The best product advice from interviews with top PMs—pricing strategies, growth tactics, roadmap frameworks—sits buried in hours of podcast content. Context-switching between IDE and browser to find relevant advice slows down technical drafting.",
-      "metadata": {
-        "sourceType": "project",
-        "slug": "custom-mcp-lenny",
-        "title": "Custom MCP for Lenny's Podcast",
-        "href": "/projects/custom-mcp-lenny",
-        "tags": [
-          "Python",
-          "MCP SDK",
-          "Claude Code",
-          "Markdown"
-        ]
-      }
-    },
-    {
-      "id": "project:custom-mcp-lenny::chunk-1",
-      "text": "Every time I'm writing a PRD or strategy doc, I'd think \"Lenny had a great episode on this...\" and lose 20 minutes searching. 💡 The Solution A custom Model Context Protocol (MCP) server that indexes **320+ Lenny's Podcast transcripts**, allowing an AI agent to search for elite PM advice in real-time—directly from my IDE. 🛠️ Technical Implementation 📥 Data Acquisition Cloned 320+ markdown transcripts from ChatPRD's public archive Organized by guest, topic, and date for efficient indexing 2M+ words of PM wisdom, locally accessible 🖥️ MCP Server Development Built Python-based server using the official MCP SDK Implemented semantic search across all transcripts Handles concurrent queries with low latency 🔧 Custom Tool: search_lenny_insights Query interface: natural language questions about PM topics Returns relevant excerpts with episode context Supports filtering by guest, topic, or date range 🤖 Claude Code Integration Connected via --mcp flag for agentic workflows Real-time access during PRD drafting No browser context-switching required 💬 Example Usage **Query:** \"What does Shreyas Doshi say about high-agency PMs?\" **Response:** Found 3 relevant excerpts from Shreyas Doshi episodes discussing how high-agency PMs don't wait for permission—they identify the most important problem and start solving it. 📊 Impact | Metric | Result | |:-------|:-------| | 📚 Transcripts Indexed | **320+** | | 📝 Total Content | **2M+ words** | | ⚡ Search Latency | **Under 2s** | | 🎯 Context Switches Saved | **100%** | 🎯 Why This Matters Transformed a static archive into an **active tool** for: 📄 Writing PRDs with real framework references 🧠 Brainstorming technical strategy with expert backing 📈 Learning PM craft through targeted retrieval ⚡ Building \"just-in-time\" knowledge systems 🌐 The Bigger Picture This project demonstrates the power of MCP for building personal productivity tools.",
-      "metadata": {
-        "sourceType": "project",
-        "slug": "custom-mcp-lenny",
-        "title": "Custom MCP for Lenny's Podcast",
-        "href": "/projects/custom-mcp-lenny",
-        "tags": [
-          "Python",
-          "MCP SDK",
-          "Claude Code",
-          "Markdown"
-        ]
-      }
-    },
-    {
-      "id": "project:custom-mcp-lenny::chunk-2",
-      "text": "Any knowledge corpus—books, courses, internal docs—can become an AI-accessible resource with the same pattern. 🔧 Stack **Python:** Core server implementation **MCP SDK:** Model Context Protocol framework **Claude Code:** AI agent integration **Markdown:** Transcript storage format",
-      "metadata": {
-        "sourceType": "project",
-        "slug": "custom-mcp-lenny",
-        "title": "Custom MCP for Lenny's Podcast",
-        "href": "/projects/custom-mcp-lenny",
-        "tags": [
-          "Python",
-          "MCP SDK",
-          "Claude Code",
-          "Markdown"
-        ]
-      }
-    },
-    {
-      "id": "project:milestone-perk-tracker::chunk-0",
-      "text": "The Architect's Journey: Milestone & Perk Tracker. Description: Secure, Local-First Fintech Android App + Marketing Website for Credit Card Optimization. Tech: React Native, Expo, SQLite, Cursor, Claude Code, Lovable, React 19, Vite, Three.js, Framer Motion. 🔍 The Problem **\"Perk Blindness\" and \"Optimization Fatigue\"** plague the Indian credit card ecosystem. With 12+ premium cards (Infinia, Magnus, Reserve, etc.) each offering different reward structures, milestone bonuses, and merchant-specific accelerators, it's impossible to know which card to swipe for any given transaction.",
-      "metadata": {
-        "sourceType": "project",
-        "slug": "milestone-perk-tracker",
-        "title": "The Architect's Journey: Milestone & Perk Tracker",
-        "href": "/projects/milestone-perk-tracker",
-        "tags": [
-          "React Native",
-          "Expo",
-          "SQLite",
-          "Cursor",
-          "Claude Code",
-          "Lovable",
-          "React 19",
-          "Vite",
-          "Three.js",
-          "Framer Motion"
-        ]
-      }
-    },
-    {
-      "id": "project:milestone-perk-tracker::chunk-1",
-      "text": "The result: thousands of rupees in unrealized rewards, missed milestone bonuses, and decision fatigue at checkout. 💡 The Solution A fully local, privacy-first Android app that: Tracks spend progress toward 1L/2L/5L milestone bonuses Recommends the optimal card for any transaction in under 200ms Stores everything on-device with zero cloud dependency 🛠️ The 6-Phase Build Journey 🎨 Phase 1: The \"Vibe\" (Lovable) **Goal:** Rapidly prototype UI/UX and visual language Fed Lovable a high-level vision of a premium Fintech dashboard Focused on progress bars for milestone tracking, card-stack wallet views Built a \"Top Pick\" transaction recommender component **Outcome:** High-fidelity React frontend matching top-tier Indian banking apps (CRED, Fold aesthetic) 📦 Phase 2: The Handover (GitHub) **Goal:** Professional development environment setup Exported raw React code from Lovable to private GitHub repository Converted \"Vibe\" prototype into a local codebase Enabled transition to heavy-duty engineering 🧠 Phase 3: The Brain & Security (Cursor) **Goal:** Implement logic, database, and encryption **Database Engineering:** Built Expo-SQLite foundation with lib/db.ts Created schema for card_offers and user_spend tables Implemented local seeding for 12+ premium Indian cards **The Search Algorithm (lib/search.ts):** Natural language query handling The Zomato Case: \"Zomato\" or \"Swiggy\" correctly weights cards like HDFC Infinia or Axis Airtel based on ERR Custom Effective Reward Rate (ERR) algorithm **Privacy Architecture:** Wired SQLiteProvider into root _layout.tsx Zero-cloud dependency—all data stays on device 🎛️ Phase 4: The Orchestration (Warp + Claude Code) **Goal:** Managing technical debt and large-scale refactors **Warp Terminal:** Command center with AI-assisted build commands **Claude Code Integration:** When Cursor hit limits, switched to Claude Code - Refactored \"spaghetti code\" from Lovable export into modular components - Automated terminal-based Android build process (eas build) 🚀 Phase 5: The Deployment (Android APK) **Goal:** Complete Plan → Build → Deploy lifecycle Delivered fully functional, local-first Android APK Sub-200ms transaction recommendations Zero privacy compromise 🌐 Phase 6: The Marketing Website (React 19 + Three.js) **Goal:** Build a premium marketing site to showcase the app **React 19 + Vite:** Modern SPA with blazing-fast HMR and build times **Three.js 3D Card Carousel:** Interactive rotating credit card models as the hero section **Framer Motion:** Scroll-triggered animations, page transitions, and micro-interactions **Lenis Smooth Scroll:** Buttery smooth scrolling experience across all sections **Waitlist Form:** Email capture with validation for early access signups **Responsive Design:** Pixel-perfect across mobile, tablet, and desktop **Outcome:** A visually striking landing page that matches the premium feel of the app itself—deployed on Vercel at optimizer-website-seven.vercel.app 📊 Technical Architecture | Layer | Technology | |:------|:-----------| | 📱 Mobile App | React Native / Expo | | 💾 Storage | SQLite (Local-First) | | 🔐 Security | SQLCipher-ready, Biometric Auth hooks | | ⚡ Logic | Custom ERR Algorithm | | 🌐 Marketing Website | React 19, Vite, Three.js, Framer Motion, Lenis | | 🔧 Dev Pipeline | Lovable → GitHub → Cursor → Warp → Claude Code | 🎯 Key Features 📈 **Milestone Tracking:** Visual progress toward 1L/2L/5L spend bonuses 🔍 **Smart Recommendations:** \"Which card for Zomato?\" → Instant answer 💳 **Card Wallet View:** Premium card-stack UI for 12+ cards 📴 **Offline-First:** Works without internet, no data leaves device 🇮🇳 **Indian Card Database:** Infinia, Magnus, Reserve, Airtel, and more 🎯 Why This Matters: Vibe Coding → Systems Engineering This project demonstrates the **\"Vibe Coding\" to \"Systems PM\" pipeline**: 🤖 **AI-Native Development:** Leveraging Lovable, Cursor, and Claude Code as force multipliers 🏗️ **Technical Architecture:** Designing local-first data systems with encryption-ready foundations 🔄 **End-to-End Ownership:** From UI prototyping to database schema to Android deployment 🔒 **Privacy Engineering:** Building Fintech without compromising user data \"By utilizing AI-native tools, I managed the end-to-end lifecycle of a secure Fintech app—from UI prototyping to local database architecture and final Android deployment.\" 🔧 Stack **React Native / Expo:** Cross-platform mobile framework **SQLite:** Local-first persistent storage **Lovable:** AI-powered UI prototyping **Cursor:** AI-assisted code development **Claude Code:** Large-scale refactoring and automation **Warp Terminal:** Modern terminal for build orchestration",
-      "metadata": {
-        "sourceType": "project",
-        "slug": "milestone-perk-tracker",
-        "title": "The Architect's Journey: Milestone & Perk Tracker",
-        "href": "/projects/milestone-perk-tracker",
-        "tags": [
-          "React Native",
-          "Expo",
-          "SQLite",
-          "Cursor",
-          "Claude Code",
-          "Lovable",
-          "React 19",
-          "Vite",
-          "Three.js",
-          "Framer Motion"
-        ]
-      }
-    },
-    {
-      "id": "project:nano-platformer::chunk-0",
-      "text": "Nano Platformer. Description: A 12-Stage 2D Platformer Game with Upgrades, Boss Fights & Adaptive Difficulty. Tech: Python, Pygame, JSON, Sprite Animation. 🔍 The Problem Wanted to build a **complete game from scratch**—not a tutorial clone, but a fully-featured platformer with real game design: progression systems, enemy AI, boss fights, and player-driven difficulty. The goal was to learn game development fundamentals by shipping something end-to-end: physics, state machines, animation, game balance, and persistence. 💡 The Solution A 12-stage 2D platformer with a full campaign arc: escalating enemy types, a shop/upgrade system, a multi-phase boss fight, and an adaptive assist system that adjusts difficulty based on player performance.",
-      "metadata": {
-        "sourceType": "project",
-        "slug": "nano-platformer",
-        "title": "Nano Platformer",
-        "href": "/projects/nano-platformer",
-        "tags": [
-          "Python",
-          "Pygame",
-          "JSON",
-          "Sprite Animation"
-        ]
-      }
-    },
-    {
-      "id": "project:nano-platformer::chunk-1",
-      "text": "ade system, a multi-phase boss fight, and an adaptive assist system that adjusts difficulty based on player performance.",
-      "metadata": {
-        "sourceType": "project",
-        "slug": "nano-platformer",
-        "title": "Nano Platformer",
-        "href": "/projects/nano-platformer",
-        "tags": [
-          "Python",
-          "Pygame",
-          "JSON",
-          "Sprite Animation"
-        ]
-      }
-    },
-    {
-      "id": "project:nano-platformer::chunk-2",
-      "text": "Built entirely in Python with Pygame—no game engine, no shortcuts. 🛠️ Technical Implementation ⚙️ Physics Engine Custom gravity and acceleration system with configurable constants AABB collision detection for platforms, walls, and entities Jump mechanics with variable height (tap vs hold) for precise control Friction and air resistance for natural-feeling movement 👾 Enemy AI System **Walkers:** Patrol paths with edge detection and turn behavior **Shooters:** Ranged enemies with projectile spawning and cooldown timers **Boss:** Multi-phase fight with burst-fire patterns, health thresholds, and enrage mechanics State machine architecture for clean AI behavior transitions 🛒 Upgrade System **Vitality:** Max HP increases and passive health regen **Blade:** Damage multiplier and attack range extensions **Tempo:** Movement speed and jump height boosts 3 tiers per upgrade path, purchased with in-game currency from defeated enemies 🎚️ Adaptive Difficulty Tracks player deaths per stage and cumulative performance Activates assist mode after repeated failures: extra HP, damage reduction, extended checkpoints Scales back assistance when player improves—never feels patronizing 📁 JSON-Based Level System Each stage defined as a JSON file: platforms, enemy spawns, collectibles, and triggers Hot-reloadable during development for rapid level design iteration Supports custom tilesets and background layers per stage 💾 Persistent Save System Player progress, upgrades, and currency saved to local JSON Checkpoint system within stages for respawn on death Full campaign state preserved across sessions 🗺️ Campaign & Boss Fights 🎯 Key Features 🎮 **12-Level Campaign:** Progressive difficulty from tutorial to boss fight 👾 **3 Enemy Types + Boss:** Walkers, shooters, and a multi-phase boss encounter 🛒 **Shop & Upgrades:** 3 upgrade paths (Vitality/Blade/Tempo) with 3 tiers each 🎚️ **Adaptive Assist:** Dynamic difficulty adjustment based on player performance ✅ **Checkpoint/Respawn:** Mid-stage checkpoints with instant respawn 🎨 **Sprite Animation:** AI-generated character and environment assets with frame-by-frame animation 💾 **Persistent Save:** Full progress saved across sessions 📊 Technical Highlights | Metric | Detail | |:-------|:-------| | 🎮 Campaign Stages | **12** | | 👾 Enemy Types | **3 + Boss** (Walker, Shooter, Boss) | | 🛒 Upgrade Paths | **3** (Vitality, Blade, Tempo) | | 🎚️ Upgrade Tiers | **3 per path** (9 total) | | 💾 Save Format | **JSON** (portable, human-readable) | | 🖼️ Art Pipeline | **AI-generated** sprites + manual cleanup | 🎯 Why This Matters This project demonstrates: ⚙️ **Game Physics:** Custom gravity, collision detection, and movement systems from scratch 🤖 **State Machines:** Clean enemy AI architecture with behavior transitions ⚖️ **Game Balance:** Upgrade pricing, enemy scaling, and adaptive difficulty tuning 🎨 **AI Art Pipeline:** Generating game assets with AI tools and integrating into sprite sheets 🏗️ **Systems Design:** Interconnected systems (combat, economy, progression) working together 🔧 Stack **Python:** Core game logic and systems **Pygame:** Rendering, input handling, and game loop **JSON:** Level definitions, save data, and configuration **Sprite Animation:** Frame-by-frame animation with AI-generated assets",
-      "metadata": {
-        "sourceType": "project",
-        "slug": "nano-platformer",
-        "title": "Nano Platformer",
-        "href": "/projects/nano-platformer",
-        "tags": [
-          "Python",
-          "Pygame",
-          "JSON",
-          "Sprite Animation"
-        ]
-      }
-    },
-    {
-      "id": "project:pm-intelligence-engine::chunk-0",
-      "text": "PM Intelligence Engine. Description: AI-curated podcast insights to discover your product philosophy. Tech: Claude Code, Next.js, Three.js, Framer Motion. 🔍 The Problem Product managers consume hours of podcast content but lack a personalized way to find episodes that match their working style and philosophy. With **295 episodes** of Lenny's Podcast, finding the right insights for your specific challenges is like searching for a needle in a haystack. 💡 The Solution An interactive experience where PMs discover their philosophy through a **10-question quiz** built from real podcast transcripts.",
-      "metadata": {
-        "sourceType": "project",
-        "slug": "pm-intelligence-engine",
-        "title": "PM Intelligence Engine",
-        "href": "/projects/pm-intelligence-engine",
-        "tags": [
-          "Claude Code",
-          "Next.js",
-          "Three.js",
-          "Framer Motion"
-        ]
-      }
-    },
-    {
-      "id": "project:pm-intelligence-engine::chunk-1",
-      "text": "Every insight, quote, and recommendation is grounded in actual data—no generic advice. 🛠️ Technical Implementation 🧠 Philosophy Mapping System 8 distinct PM archetypes identified through content analysis 4 core dimensions: Velocity vs Perfection, Data vs Intuition, Discovery vs Focus, Alignment vs Chaos Algorithm matches quiz responses to philosophy zones 📝 AI-Powered Quote Curation Claude Code extracted and verified 1,200+ quotes from transcripts Each quote tagged with exact transcript line numbers for verification Semantic matching to philosophy dimensions 🎯 Recommendation Engine 5 personalized episodes that match your philosophy 3 contrarian episodes to challenge your worldview Smart matching based on verified quote database 🌌 Immersive 3D Experience Three.js starfield visualization with React Three Fiber Dark sci-fi aesthetic with terminal-style typography Framer Motion animations throughout 📊 Impact | Metric | Result | |:-------|:-------| | 📚 Episodes Analyzed | **295** | | ✅ Curated Episodes | **105** | | 💬 Verified Quotes | **1,224** | | 🎯 Philosophy Zones | **8** | 🎯 Key Features 📋 **Interactive Quiz:** 10 questions mapping your PM philosophy 🎬 **Episode Deep-Dives:** Full transcripts with timestamp navigation 🔍 **Quote Search:** Filter by theme, guest, or philosophy zone 📱 **Responsive Design:** Works on all devices 🔧 Stack **Next.js 15:** App Router with SSR and dynamic routes **Three.js + R3F:** 3D starfield graphics **Framer Motion:** Smooth animations and transitions **Claude Code:** AI-powered content curation **TypeScript:** Type-safe development **Tailwind CSS:** Utility-first styling",
-      "metadata": {
-        "sourceType": "project",
-        "slug": "pm-intelligence-engine",
-        "title": "PM Intelligence Engine",
-        "href": "/projects/pm-intelligence-engine",
-        "tags": [
-          "Claude Code",
-          "Next.js",
-          "Three.js",
-          "Framer Motion"
+          "Finvolv Gulf launch"
         ]
       }
     },
     {
       "id": "project:voice-journal::chunk-0",
-      "text": "Voice Journal. Description: AI-Powered Voice-to-Text Journaling App with Transcription, Summaries & Weekly Insights. Tech: React Native, Expo, SQLite, OpenAI Whisper, GPT-4o-mini, TypeScript. 🔍 The Problem Journaling is powerful, but **typing on a phone kills the flow**. Thoughts come fastest when you're walking, commuting, or lying in bed, moments when a keyboard is the last thing you want. Voice memos solve the capture problem but create a new one: recordings pile up, unsearchable and unreviewed. You end up with hundreds of audio files and zero actionable insights. 💡 The Solution A mobile-first voice journal that turns speech into structured, searchable entries through an AI pipeline: **Record → Transcribe → Summarize → Tag → Analyze**.",
+      "text": "Joydeep built a voice journaling app that saves audio immediately and runs AI transcription, summaries and tags in the background.",
       "metadata": {
         "sourceType": "project",
         "slug": "voice-journal",
         "title": "Voice Journal",
         "href": "/projects/voice-journal",
         "tags": [
-          "React Native",
-          "Expo",
-          "SQLite",
-          "OpenAI Whisper",
-          "GPT-4o-mini",
-          "TypeScript"
+          "Voice Journal"
         ]
       }
     },
     {
-      "id": "project:voice-journal::chunk-1",
-      "text": "speech into structured, searchable entries through an AI pipeline: **Record → Transcribe → Summarize → Tag → Analyze**.",
+      "id": "project:milestone-perk-tracker::chunk-0",
+      "text": "A personal fintech app tracks spending milestones and card benefits on device.",
       "metadata": {
         "sourceType": "project",
-        "slug": "voice-journal",
-        "title": "Voice Journal",
-        "href": "/projects/voice-journal",
+        "slug": "milestone-perk-tracker",
+        "title": "Milestone and Perk Tracker",
+        "href": "/projects/milestone-perk-tracker",
         "tags": [
-          "React Native",
-          "Expo",
-          "SQLite",
-          "OpenAI Whisper",
-          "GPT-4o-mini",
-          "TypeScript"
+          "Milestone and Perk Tracker"
         ]
       }
     },
     {
-      "id": "project:voice-journal::chunk-2",
-      "text": "Every entry gets an AI-generated summary, mood tag, and topic classification, making weeks of thoughts instantly searchable and reviewable through weekly insight reports. 🛠️ Technical Implementation 🎙️ Recording Engine Built on Expo AV for cross-platform audio capture Pause/resume support for natural, unstructured thoughts Background recording with lock-screen controls Configurable audio quality and format settings 🧠 AI Processing Pipeline **Step 1 - Transcription:** OpenAI Whisper API converts audio to text with high accuracy **Step 2 - Summarization:** GPT-4o-mini condenses transcripts into concise journal entries **Step 3 - Auto-Tagging:** AI extracts topics, people, and themes from content **Step 4 - Mood Detection:** Sentiment analysis classifies emotional tone per entry 💾 SQLite Schema & Migrations Normalized schema: entries, tags, entry_tags, weekly_summaries Version-tracked migrations for safe schema evolution Full-text search index on transcripts and summaries Efficient pagination for large journal histories 🔐 Privacy & Security Biometric authentication (Face ID / fingerprint) on app launch All data stored locally on-device via SQLite Audio files encrypted at rest Zero cloud dependency, no account required 🎯 Key Features 🎙️ **Voice Recording:** Tap-to-record with pause/resume and waveform visualization 📝 **AI Transcription:** Whisper-powered speech-to-text with punctuation and formatting 📋 **Smart Summaries:** GPT-4o-mini distills rambling thoughts into clear entries 🏷️ **Auto-Tagging:** Topics, people, and themes extracted automatically 😊 **Mood Detection:** Emotional tone tracked across entries for pattern recognition 🔍 **Full-Text Search:** Find any thought by keyword across all entries 📊 **Weekly Insights:** AI-generated analytics on mood trends, top topics, and journaling streaks 📴 **Offline-First:** Works without internet; AI processing queues until connected 📊 Technical Highlights | Metric | Detail | |:-------|:-------| | 🧠 AI Pipeline Steps | **4** (Transcribe → Summarize → Tag → Mood) | | 💾 Database Tables | **4** (entries, tags, entry_tags, weekly_summaries) | | 🔍 Search Latency | ** 🎯 Why This Matters This project demonstrates: 📱 **Mobile Development:** Production React Native with Expo, handling audio, background tasks, and native APIs 🤖 **AI Integration:** Multi-step pipeline chaining Whisper and GPT-4o-mini for structured output 💾 **Local-First Architecture:** SQLite with migrations, FTS indexing, and encrypted storage 🎨 **Custom Design System:** Purpose-built UI components for a journaling experience 🔒 **Privacy Engineering:** Zero-cloud architecture with biometric auth and on-device encryption 🔧 Stack **React Native / Expo:** Cross-platform mobile framework **TypeScript:** Type-safe development across the entire codebase **SQLite:** Local-first storage with full-text search **OpenAI Whisper:** Speech-to-text transcription API **GPT-4o-mini:** Summarization, tagging, and mood analysis **Expo AV:** Audio recording and playback engine",
+      "id": "project:projects::chunk-0",
+      "text": "Other projects include an AI product management intelligence engine and a podcast MCP server.",
       "metadata": {
         "sourceType": "project",
-        "slug": "voice-journal",
-        "title": "Voice Journal",
-        "href": "/projects/voice-journal",
+        "slug": "projects",
+        "title": "Independent builds",
+        "href": "/projects",
         "tags": [
-          "React Native",
-          "Expo",
-          "SQLite",
-          "OpenAI Whisper",
-          "GPT-4o-mini",
-          "TypeScript"
+          "Independent builds"
         ]
       }
     },
     {
-      "id": "case-study:acme-neobank::chunk-0",
-      "text": "Business Banking for D2C. Problem: Design neo-bank platform for the $100Bn D2C market segment. Tags: Banking, Market Entry.",
+      "id": "case-study:case-studies::chunk-0",
+      "text": "Independent analyses include smallcase conversion, business banking, BNPL growth and collections. These are proposals and do not represent employment or shipped results.",
       "metadata": {
         "sourceType": "case-study",
-        "slug": "acme-neobank",
-        "title": "Business Banking for D2C",
-        "href": "/case-studies/acme-neobank",
+        "slug": "case-studies",
+        "title": "Independent product teardowns",
+        "href": "/case-studies",
         "tags": [
-          "Banking",
-          "Market Entry"
+          "Independent product teardowns"
         ]
       }
     },
     {
-      "id": "case-study:acme-neobank::chunk-1",
-      "text": "Market Opportunity D2C market in India: $100Bn+ at 25% CAGR 800+ funded D2C brands, 50,000+ bootstrapped Traditional banks ill-equipped for D2C financial patterns D2C Pain Points Cash flow volatility (revenue spikes, consistent expenses) Multi-channel reconciliation (Shopify, Amazon, social) Working capital timing (30-60 day cycles) Compliance complexity (GST, TDS, marketplace deductions) Product Solution Core Platform **Smart Business Account** - Zero-balance, multi-signatory, API integration **Unified Commerce Dashboard** - Shopify, Amazon integrations, auto-reconciliation **Working Capital Suite** - Invoice financing, receivables financing **Compliance Autopilot** - Automated GST, TDS tracking, audit-ready reports **Expense Management** - Corporate cards, spend controls, vendor automation Business Model Float income from balances Interchange from card transactions Credit spread on working capital SaaS fees for premium features",
-      "metadata": {
-        "sourceType": "case-study",
-        "slug": "acme-neobank",
-        "title": "Business Banking for D2C",
-        "href": "/case-studies/acme-neobank",
-        "tags": [
-          "Banking",
-          "Market Entry"
-        ]
-      }
-    },
-    {
-      "id": "case-study:cred-collections::chunk-0",
-      "text": "E2E Collections Product Suite. Problem: Build end-to-end collection product suite for PL, CC, and BNPL segments. Tags: Lending, System Design. Challenge This independent teardown looks at the collections infrastructure a company like CRED would need across Personal Loans, Credit Cards, and BNPL. The goal is a unified system handling different collection scenarios while maintaining excellent UX.",
-      "metadata": {
-        "sourceType": "case-study",
-        "slug": "cred-collections",
-        "title": "E2E Collections Product Suite",
-        "href": "/case-studies/cred-collections",
-        "tags": [
-          "Lending",
-          "System Design"
-        ]
-      }
-    },
-    {
-      "id": "case-study:cred-collections::chunk-1",
-      "text": "The 4 A's Framework **Acquire** - Debt portfolio acquisition and management **Analyze** - Customer segmentation and risk profiling **Act** - Multi-channel engagement strategies **Assess** - Performance monitoring and optimization Solution Architecture Core Modules **Debt Management Engine:** Portfolio ingestion, automated aging, real-time sync **Customer Intelligence:** Behavioral segmentation, propensity-to-pay scoring **Engagement Orchestrator:** Omnichannel (SMS, Push, WhatsApp, IVR, Email) **Settlement & Resolution:** Flexible payment plans, dispute management Build vs Buy Analysis | Component | Decision | Rationale | |-----------|----------|-----------| | Collections Engine | Build | Competitive differentiator | | Communication Gateway | Buy + Customize | Gupshup/Kaleyra APIs | | Payment Processing | Leverage Existing | CRED infrastructure | | Analytics Layer | Build | Proprietary insights | Projected Impact 85%+ collection efficiency 40% reduction in manual interventions 3x improvement in customer response rates",
-      "metadata": {
-        "sourceType": "case-study",
-        "slug": "cred-collections",
-        "title": "E2E Collections Product Suite",
-        "href": "/case-studies/cred-collections",
-        "tags": [
-          "Lending",
-          "System Design"
-        ]
-      }
-    },
-    {
-      "id": "case-study:juspay-bnpl::chunk-0",
-      "text": "BNPL Growth Strategy. Problem: Grow BNPL transactions from 5% to 30% MoM in 6 months. Tags: Growth, Strategy. Challenge MoreSimpl was stagnant at 5% MoM growth. Target: accelerate to 30% MoM within 6 months while maintaining credit quality.",
-      "metadata": {
-        "sourceType": "case-study",
-        "slug": "juspay-bnpl",
-        "title": "BNPL Growth Strategy",
-        "href": "/case-studies/juspay-bnpl",
-        "tags": [
-          "Growth",
-          "Strategy"
-        ]
-      }
-    },
-    {
-      "id": "case-study:juspay-bnpl::chunk-1",
-      "text": "Multi-Pronged Strategy Lever 1: Checkout Visibility (+8%) Dynamic placement based on cart value vs credit limit Clear value proposition messaging Trust signals (RBI regulated, secure) Lever 2: Smart Activation (+7%) Cohort-based activation sequences First-transaction incentives Merchant-funded offers Lever 3: Dynamic Credit Limits (+6%) Real-time limit refresh based on repayment Category-specific allocation Limit increase as activation incentive Lever 4: Category Expansion (+5%) Priority: Groceries, Healthcare, Education, Subscriptions Lever 5: Personalization (+4%) Purchase frequency patterns Category preferences Repayment reliability score Target Plan These are planned targets for this teardown, not reported results. | Metric | Baseline | Target | |--------|----------|--------| | MoM Growth | 5% | 30% | | Activation Rate | 15% | 40% | | Credit Utilization | 25% | 50% |",
-      "metadata": {
-        "sourceType": "case-study",
-        "slug": "juspay-bnpl",
-        "title": "BNPL Growth Strategy",
-        "href": "/case-studies/juspay-bnpl",
-        "tags": [
-          "Growth",
-          "Strategy"
-        ]
-      }
-    },
-    {
-      "id": "case-study:smallcase-conversion::chunk-0",
-      "text": "Conversion Optimization. Problem: Improve user conversion rate on an investing platform. Tags: Growth, Activation. Funnel Analysis Drop-off points identified: Signup → KYC: 40% drop (friction) Browse → Select: 35% drop (decision paralysis) Select → Invest: 25% drop (hesitation) Proposed Solutions Solution 1: Progressive KYC (+15%) Allow browsing without KYC Mini KYC (Aadhaar OTP) at first investment Full KYC post first transaction Solution 2: Risk-Based Recommendations (+12%) 3-question risk assessment Personalized top 5 recommendations Clear risk-return visualization Solution 3: First Investment Confidence (+10%) Micro-investment option (₹100 minimum) Paper portfolio simulation First investment cashback (₹50) Prioritization | Solution | Impact | Effort | Priority | |----------|--------|--------|----------| | Risk-based Reco | High | Medium | P0 | | Micro-investment | Medium | Low | P0 | | Progressive KYC | High | High | P1 |",
-      "metadata": {
-        "sourceType": "case-study",
-        "slug": "smallcase-conversion",
-        "title": "Conversion Optimization",
-        "href": "/case-studies/smallcase-conversion",
-        "tags": [
-          "Growth",
-          "Activation"
-        ]
-      }
-    },
-    {
-      "id": "case-study:smallcase-conversion::chunk-1",
-      "text": "| Risk-based Reco | High | Medium | P0 | | Micro-investment | Medium | Low | P0 | | Progressive KYC | High | High | P1 |",
-      "metadata": {
-        "sourceType": "case-study",
-        "slug": "smallcase-conversion",
-        "title": "Conversion Optimization",
-        "href": "/case-studies/smallcase-conversion",
-        "tags": [
-          "Growth",
-          "Activation"
-        ]
-      }
-    },
-    {
-      "id": "thread:home-loan-not-really-yours::chunk-0",
-      "text": "Why Your Home Loan Isn't Really 'Yours'. Tags: Lending, Home Loans, RBI. Excerpt: Understanding the complex ownership structures behind your housing loan and what it means for borrowers. When you take a home loan, you assume the bank that approved it will service it throughout. But the reality of modern lending is far more complex. The Hidden Journey of Your Loan Your home loan might travel through multiple institutions during its lifetime: **Origination** - The lender who approves your loan **Servicing** - The entity collecting your EMIs **Ownership** - The actual holder of your debt These can be three different entities. Why This Matters Understanding loan ownership helps you: Know who to contact for issues Understand why terms might change Navigate prepayment and foreclosure Protect yourself during disputes The Co-Lending Angle With RBI's co-lending guidelines, this complexity is increasing.",
+      "id": "thread:threads::chunk-0",
+      "text": "Joydeep has written about home loan ownership and implementing co-lending directions.",
       "metadata": {
         "sourceType": "thread",
-        "slug": "home-loan-not-really-yours",
-        "title": "Why Your Home Loan Isn't Really 'Yours'",
-        "href": "https://www.linkedin.com/posts/joydeepsarkar1987_%F0%9D%97%AA%F0%9D%97%B5%F0%9D%98%86-%F0%9D%97%AC%F0%9D%97%BC%F0%9D%98%82%F0%9D%97%BF-%F0%9D%97%9B%F0%9D%97%BC%F0%9D%97%BA%F0%9D%97%B2-%F0%9D%97%9F%F0%9D%97%BC%F0%9D%97%AE%F0%9D%97%BB-%F0%9D%97%9C%F0%9D%98%80%F0%9D%97%BB%F0%9D%98%81-activity-7371830965737844736-jAdj",
+        "slug": "threads",
+        "title": "Writing",
+        "href": "/threads",
         "tags": [
-          "Lending",
-          "Home Loans",
-          "RBI"
-        ]
-      }
-    },
-    {
-      "id": "thread:home-loan-not-really-yours::chunk-1",
-      "text": "e Protect yourself during disputes The Co-Lending Angle With RBI's co-lending guidelines, this complexity is increasing. Banks and NBFCs now jointly originate loans, splitting both risk and return. For borrowers, this means: Multiple parties involved in your loan Different servicing experiences Complex escalation paths What You Can Do Always get the loan agreement reviewed Understand the servicing arrangement upfront Keep records of all communication Know your rights under RBI guidelines",
-      "metadata": {
-        "sourceType": "thread",
-        "slug": "home-loan-not-really-yours",
-        "title": "Why Your Home Loan Isn't Really 'Yours'",
-        "href": "https://www.linkedin.com/posts/joydeepsarkar1987_%F0%9D%97%AA%F0%9D%97%B5%F0%9D%98%86-%F0%9D%97%AC%F0%9D%97%BC%F0%9D%98%82%F0%9D%97%BF-%F0%9D%97%9B%F0%9D%97%BC%F0%9D%97%BA%F0%9D%97%B2-%F0%9D%97%9F%F0%9D%97%BC%F0%9D%97%AE%F0%9D%97%BB-%F0%9D%97%9C%F0%9D%98%80%F0%9D%97%BB%F0%9D%98%81-activity-7371830965737844736-jAdj",
-        "tags": [
-          "Lending",
-          "Home Loans",
-          "RBI"
-        ]
-      }
-    },
-    {
-      "id": "thread:implementing-rbi-colending::chunk-0",
-      "text": "Implementing RBI's Co lending Directions. Tags: Co-lending, RBI, Technical. Excerpt: A technical deep-dive into building co-lending systems that comply with RBI's regulatory framework. Co-lending is one of the most significant regulatory innovations in Indian lending. Here's how to build systems that work.",
-      "metadata": {
-        "sourceType": "thread",
-        "slug": "implementing-rbi-colending",
-        "title": "Implementing RBI's Co lending Directions",
-        "href": "https://www.linkedin.com/posts/joydeepsarkar1987_implementing-rbis-colending-directions-activity-7365090123878756353-RMIE",
-        "tags": [
-          "Co-lending",
-          "RBI",
-          "Technical"
-        ]
-      }
-    },
-    {
-      "id": "thread:implementing-rbi-colending::chunk-1",
-      "text": "Understanding Co-lending RBI's co-lending model allows banks and NBFCs to jointly originate loans: **Bank share:** Minimum 20% of the loan **NBFC share:** Maximum 80% of the loan **Risk sharing:** Proportional to contribution Technical Architecture Considerations Loan Origination Single application, dual underwriting Unified customer experience Split disbursement handling Servicing Complexity Single EMI collection Proportional distribution Unified customer communication Default Management NPA recognition alignment Collection coordination Recovery sharing Key Implementation Challenges **Data synchronization** between bank and NBFC systems **Reconciliation** of daily transactions **Regulatory reporting** for both entities **Customer service** coordination Our Approach at M2P We built the co-lending orchestration module to handle: Real-time loan allocation Automated compliance checks Unified servicing layer Transparent reporting Results 5 enterprise accounts onboarded $50M+ loan volume processed Zero compliance issues",
-      "metadata": {
-        "sourceType": "thread",
-        "slug": "implementing-rbi-colending",
-        "title": "Implementing RBI's Co lending Directions",
-        "href": "https://www.linkedin.com/posts/joydeepsarkar1987_implementing-rbis-colending-directions-activity-7365090123878756353-RMIE",
-        "tags": [
-          "Co-lending",
-          "RBI",
-          "Technical"
+          "Writing"
         ]
       }
     }

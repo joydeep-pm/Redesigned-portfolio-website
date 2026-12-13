@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "npm run rag:index && next build",
+    "build": "npm run rag:index && next build --webpack",
     "start": "next start",
     "lint": "next lint",
     "rag:index": "node --import tsx scripts/build-rag-index.ts"

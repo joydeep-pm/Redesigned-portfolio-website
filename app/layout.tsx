@@ -1,12 +1,33 @@
 import type { Metadata } from 'next';
 import { PortfolioChatWidget } from '@/components/PortfolioChatWidget';
-import { Bricolage_Grotesque, DM_Sans } from 'next/font/google';
+import { Bricolage_Grotesque, DM_Sans, Newsreader } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/next';
-import { CHAT_ENABLED, SAME_AS, SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from '@/lib/site';
+import {
+  CHAT_ENABLED,
+  SAME_AS,
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TITLE,
+  SITE_URL,
+} from '@/lib/site';
 import './globals.css';
 
-const display = Bricolage_Grotesque({ subsets: ['latin'], variable: '--font-display', weight: ['500', '700', '800'] });
-const body = DM_Sans({ subsets: ['latin'], variable: '--font-dm', weight: ['400', '500', '700'] });
+const display = Bricolage_Grotesque({
+  subsets: ['latin'],
+  variable: '--font-display',
+  weight: ['500', '700', '800'],
+});
+const serif = Newsreader({
+  subsets: ['latin'],
+  style: 'italic',
+  weight: '500',
+  variable: '--serif',
+});
+const body = DM_Sans({
+  subsets: ['latin'],
+  variable: '--font-dm',
+  weight: ['400', '500', '700'],
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -38,13 +59,22 @@ const personJsonLd = {
   sameAs: SAME_AS,
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable}`}>
+    <html
+      lang="en"
+      className={`${display.variable} ${body.variable} ${serif.variable}`}
+    >
       <body className="bg-bg-primary text-text-primary font-sans antialiased">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd).replace(/</g, '\\u003c') }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(personJsonLd).replace(/</g, '\\u003c'),
+          }}
         />
         {children}
         {CHAT_ENABLED && <PortfolioChatWidget />}

@@ -8,17 +8,22 @@ import { SubShell } from '@/components/site/SubShell';
 import { PageHero } from '@/components/site/PageHero';
 
 const DESCRIPTION =
-  'A logistics-native BNPL built with Finvolv for Aramex: the loan is created when the parcel is delivered, not at checkout. Launched across Saudi Arabia, the UAE and Nigeria.';
+  'A logistics-native BNPL built with Finvolv for Aramex: the loan is created when the parcel is delivered, not at checkout. Launched across Saudi Arabia and the UAE.';
 
 export const metadata: Metadata = {
   title: 'Aramex SMART',
   description: DESCRIPTION,
   alternates: { canonical: '/work/aramex-smart' },
-  openGraph: { title: 'Aramex SMART | Joydeep Sarkar', description: DESCRIPTION, type: 'article', url: '/work/aramex-smart' },
+  openGraph: {
+    title: 'Aramex SMART | Joydeep Sarkar',
+    description: DESCRIPTION,
+    type: 'article',
+    url: '/work/aramex-smart',
+  },
 };
 
 const stats = [
-  { n: '500K+', l: 'users across 3 markets' },
+  { n: '500K+', l: 'Aramex SMART users' },
   { n: '5mn SAR', l: 'live portfolio' },
   { n: '35+', l: 'merchants onboarded' },
   { n: '+45%', l: 'approval rate lift' },
@@ -26,13 +31,16 @@ const stats = [
 ];
 
 export default function AramexSmartPage() {
-  const source = fs.readFileSync(path.join(process.cwd(), 'content', 'pages', 'aramex-smart.mdx'), 'utf8');
+  const source = fs.readFileSync(
+    path.join(process.cwd(), 'content', 'pages', 'aramex-smart.mdx'),
+    'utf8',
+  );
 
   return (
     <SubShell>
       <PageHero
         tone="sun"
-        eyebrow="Finvolv for Aramex · KSA, UAE, Nigeria"
+        eyebrow="Finvolv for Aramex · Saudi Arabia & UAE"
         title={['Aramex ', { mark: 'SMART' }, '.']}
         lead={DESCRIPTION}
       >
@@ -52,7 +60,10 @@ export default function AramexSmartPage() {
             ))}
           </dl>
           <div className="prose prose-wrap">
-            <MDXRemote source={source} options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }} />
+            <MDXRemote
+              source={source}
+              options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
+            />
           </div>
           <Link href="/work" className="more">
             Back to all work &rarr;
