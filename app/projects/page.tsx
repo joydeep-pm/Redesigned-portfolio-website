@@ -5,6 +5,20 @@ export const metadata = {
   title: 'Independent builds',
   description:
     'Personal projects in fintech, AI, automation and product discovery.',
+  openGraph: {
+    title: 'Independent builds',
+    description:
+      'Personal projects in fintech, AI, automation and product discovery.',
+    url: '/projects',
+    images: ['/art/sections/projects.webp'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Independent builds',
+    description:
+      'Personal projects in fintech, AI, automation and product discovery.',
+    images: ['/art/sections/projects.webp'],
+  },
   alternates: { canonical: '/projects' },
 };
 export default function Builds() {

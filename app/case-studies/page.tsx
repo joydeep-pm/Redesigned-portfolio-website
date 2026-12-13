@@ -5,6 +5,20 @@ export const metadata = {
   title: 'Product teardowns',
   description:
     'Independent product proposals for banking, payments, collections and investing.',
+  openGraph: {
+    title: 'Product teardowns',
+    description:
+      'Independent product proposals for banking, payments, collections and investing.',
+    url: '/case-studies',
+    images: ['/art/sections/case-studies.webp'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Product teardowns',
+    description:
+      'Independent product proposals for banking, payments, collections and investing.',
+    images: ['/art/sections/case-studies.webp'],
+  },
   alternates: { canonical: '/case-studies' },
 };
 export default function Teardowns() {
@@ -33,7 +47,13 @@ export default function Teardowns() {
         </p>
         {studies().map((s, i) => (
           <a className="indexRow" key={s.slug} href={'/case-studies/' + s.slug}>
-            <img src={s.thumbnail} alt="" />
+            <img
+              src={s.thumbnail}
+              alt=""
+              width={768}
+              height={512}
+              loading="lazy"
+            />
             <div>
               <span className="cap">
                 0{i + 1} / {s.company}

@@ -175,15 +175,31 @@ export default function Home() {
             .slice(0, 2)
             .map((t) => (
               <a
-                className="lineitem"
+                className="lineitem noteThumb"
                 href={t.externalUrl || '/threads'}
                 key={t.slug}
               >
-                {t.title} <ArrowUpRight />
+                <img
+                  width={108}
+                  height={72}
+                  loading="lazy"
+                  src={'/art/writing/' + t.slug + '.webp'}
+                  alt=""
+                />
+                <span>
+                  {t.title} <ArrowUpRight />
+                </span>
               </a>
             ))}
-          <a className="lineitem" id="teardowns" href="/case-studies">
-            Independent product teardowns →
+          <a className="lineitem noteThumb" id="teardowns" href="/case-studies">
+            <img
+              width={108}
+              height={57}
+              loading="lazy"
+              src="/art/sections/case-studies.webp"
+              alt=""
+            />
+            <span>Independent product teardowns →</span>
           </a>
           <a href="/threads" className="morelink">
             All writing →

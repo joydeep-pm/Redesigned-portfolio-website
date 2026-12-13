@@ -7,6 +7,18 @@ import { ArrowUpRight } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Writing',
   description: 'Writing on Indian lending, co-lending and fintech product.',
+  openGraph: {
+    title: 'Writing',
+    description: 'Writing on Indian lending, co-lending and fintech product.',
+    url: '/threads',
+    images: ['/art/sections/threads.webp'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Writing',
+    description: 'Writing on Indian lending, co-lending and fintech product.',
+    images: ['/art/sections/threads.webp'],
+  },
   alternates: { canonical: '/threads' },
 };
 
@@ -55,15 +67,22 @@ export default function ThreadsPage() {
         <p className="cap">Published on LinkedIn</p>
         {threads.map((t, i) => (
           <article className="noteRow" key={t.slug}>
-            <div className="cap">
-              {new Date(t.publishedAt).toLocaleDateString('en-US', {
-                month: 'long',
-                year: 'numeric',
-                timeZone: 'UTC',
-              })}{' '}
-              · {t.readingTime} min
-            </div>
+            <img
+              src={'/art/writing/' + t.slug + '.webp'}
+              width={768}
+              height={512}
+              alt=""
+              loading="lazy"
+            />
             <div>
+              <div className="cap">
+                {new Date(t.publishedAt).toLocaleDateString('en-US', {
+                  month: 'long',
+                  year: 'numeric',
+                  timeZone: 'UTC',
+                })}{' '}
+                · {t.readingTime} min
+              </div>
               <h2>
                 <a
                   href={t.externalUrl}

@@ -62,19 +62,20 @@
 .ed .plate3 {
   background-position: right bottom;
 }
-.ed .mergeArt {
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  align-content: center;
-  aspect-ratio: 2;
-  color: var(--teal);
-  font-size: 14px;
-  font-weight: bold;
-}
-.ed .mergeArt svg {
+.ed .mergeArt,
+.ed .walkthroughArt,
+.ed .noteRow img {
   width: 100%;
-  display: block;
+  height: auto;
+  mix-blend-mode: multiply;
+  filter: brightness(1.075);
+}
+.ed .mergeArt {
+  aspect-ratio: 2;
+  object-fit: contain;
+}
+.ed .studyArt .picture > button > img {
+  filter: brightness(1.075);
 }
 .ed .cap {
   color: var(--teal);
@@ -139,10 +140,6 @@
 .ed .casegrid :is(.etch, .mergeArt) {
   margin-bottom: 32px;
   width: 100%;
-}
-.ed .casegrid :is(.etch, .mergeArt) > svg {
-  width: 100%;
-  max-height: 76%;
 }
 .ed .casegrid h3,
 .ed .indexRow h3 {
@@ -502,8 +499,8 @@ dialog.edViewer button:focus-visible {
   margin-top: 8px;
 }
 .ed .noteRow {
-  grid-template-columns: 23% minmax(0, 740px);
-  align-items: baseline;
+  grid-template-columns: 27% minmax(0, 740px);
+  align-items: center;
   padding: 50px 0;
   border-bottom: 1px solid var(--rule);
 }
@@ -649,5 +646,14 @@ dialog.edViewer button:focus-visible {
   }
   .ed .article .lab {
     font-size: 16px;
+  }
+}
+
+.ed .noteRow .cap {
+  margin-bottom: 14px;
+}
+@media (max-width: 780px) {
+  .ed .noteRow img {
+    max-width: 260px;
   }
 }

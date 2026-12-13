@@ -782,3 +782,16 @@
     font-size: 10.3vw;
   }
 }
+
+.folio .lineitem.noteThumb {
+  display: grid;
+  grid-template-columns: clamp(78px, 8vw, 108px) 1fr;
+  gap: 18px;
+  align-items: center;
+}
+.folio .noteThumb img {
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+  filter: brightness(1.075);
+}

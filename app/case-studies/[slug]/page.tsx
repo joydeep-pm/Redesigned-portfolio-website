@@ -25,6 +25,12 @@ export async function generateMetadata({ params }: Props) {
     title,
     description: item.summary,
     alternates: { canonical: url },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description: item.summary,
+      images: item.thumbnail ? [item.thumbnail] : undefined,
+    },
     openGraph: {
       title,
       description: item.summary,
@@ -41,10 +47,6 @@ export default async function Entry({ params }: Props) {
   if (i === -1) notFound();
   const p = all[i],
     next = all[(i + 1) % all.length];
-  const source = p.content.replace(
-    /^!\[.*?\]\(\/images\/case-studies\/.*?\)$/gm,
-    '',
-  );
   return (
     <Edition section={section}>
       <Header
@@ -54,14 +56,14 @@ export default async function Entry({ params }: Props) {
         title={p.title}
         lead={p.summary}
         art={
-          <div className="productArt">
-            <Picture src={p.thumbnail} alt={p.title + ' overview'} />
+          <div className="productArt studyArt">
+            <Picture src={p.thumbnail} alt={p.title + ' illustration'} />
           </div>
         }
       >
         <Tags list={p.tags} />
       </Header>
-      <Reader links={headings(source)}>
+      <Reader links={headings(p.content)}>
         <div className="inset">
           <span className="cap">Where I’d start</span>
           <p>{p.idea}</p>
@@ -70,7 +72,7 @@ export default async function Entry({ params }: Props) {
             assumptions for this proposal.
           </small>
         </div>
-        <Body source={source} />
+        <Body source={p.content} />
       </Reader>
       <NextPage
         href={'/' + section + '/' + next.slug}

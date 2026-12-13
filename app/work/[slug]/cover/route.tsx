@@ -15,7 +15,10 @@ export async function GET(
   const i = stories.findIndex((x) => x.slug === slug);
   if (i < 0) return new Response(null, { status: 404 });
   const source = await readFile(
-    process.cwd() + '/public/art/' + (i === 3 ? 'profile' : 'cases') + '.webp',
+    process.cwd() +
+      '/public/art/' +
+      (i === 3 ? 'work/unified-release' : 'cases') +
+      '.webp',
   );
   const img =
     'data:image/png;base64,' +
@@ -55,7 +58,7 @@ export async function GET(
         style={{
           display: 'flex',
           width: 540,
-          height: i === 3 ? 540 : 270,
+          height: i === 3 ? 284 : 270,
           overflow: 'hidden',
           position: 'relative',
         }}
@@ -64,7 +67,7 @@ export async function GET(
           alt=""
           src={img}
           width={540}
-          height={i === 3 ? 540 : 810}
+          height={i === 3 ? 284 : 810}
           style={{ position: 'absolute', top: i === 3 ? 0 : -270 * i }}
         />
       </div>

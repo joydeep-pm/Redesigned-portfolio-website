@@ -13,6 +13,20 @@ export const metadata = {
   title: 'Work & career',
   description:
     'Product decisions and career history across banking, lending infrastructure and embedded credit.',
+  openGraph: {
+    title: 'Work & career',
+    description:
+      'Product decisions and career history across banking, lending infrastructure and embedded credit.',
+    url: '/work',
+    images: ['/art/sections/work.webp'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Work & career',
+    description:
+      'Product decisions and career history across banking, lending infrastructure and embedded credit.',
+    images: ['/art/sections/work.webp'],
+  },
   alternates: { canonical: '/work' },
 };
 export default function Work() {

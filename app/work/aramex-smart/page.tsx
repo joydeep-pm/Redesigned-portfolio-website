@@ -4,7 +4,6 @@ import type { Metadata } from 'next';
 import {
   Edition,
   Header,
-  StoryArt,
   Body,
   Reader,
   headings,
@@ -17,7 +16,14 @@ export const metadata: Metadata = {
   title: 'Aramex SMART',
   description: DESCRIPTION,
   alternates: { canonical: '/work/aramex-smart' },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Aramex SMART',
+    description: DESCRIPTION,
+    images: ['/art/work/aramex-smart.webp'],
+  },
   openGraph: {
+    images: ['/art/work/aramex-smart.webp'],
     title: 'Aramex SMART | Joydeep Sarkar',
     description: DESCRIPTION,
     type: 'article',
@@ -51,7 +57,15 @@ export default function AramexSmartPage() {
         }
         kicker="Finvolv · Saudi Arabia & UAE"
         lead={DESCRIPTION}
-        art={<StoryArt i={2} />}
+        art={
+          <img
+            className="walkthroughArt"
+            src="/art/work/aramex-smart.webp"
+            width={768}
+            height={512}
+            alt="Delivery confirmation on a phone beside a parcel and a courier van"
+          />
+        }
       >
         <div className="actions">
           <a className="pill" href="#signed-off-screens">

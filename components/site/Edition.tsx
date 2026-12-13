@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
-import { Frame, Illustration, Motif } from '@/components/Portfolio';
+import { Frame, Illustration } from '@/components/Portfolio';
 import { MDXRemote } from 'next-mdx-remote/rsc';
 import remarkGfm from 'remark-gfm';
 import { Picture, Contents } from './Reader';
@@ -33,11 +33,13 @@ export function StoryArt({ i }: { i: number }) {
   return i < 3 ? (
     <Illustration i={i} />
   ) : (
-    <div className="mergeArt" aria-hidden="true">
-      <Motif i={0} />
-      <span>50+ codebases</span>
-      <span>One release</span>
-    </div>
+    <img
+      className="mergeArt"
+      src="/art/work/unified-release.webp"
+      alt="Separate codebases feeding into a shared mainframe"
+      width={1024}
+      height={538}
+    />
   );
 }
 export function Header({
