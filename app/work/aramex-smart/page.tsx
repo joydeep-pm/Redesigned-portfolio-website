@@ -1,14 +1,17 @@
 import fs from 'fs';
 import path from 'path';
-import Link from 'next/link';
 import type { Metadata } from 'next';
-import { MDXRemote } from 'next-mdx-remote/rsc';
-import remarkGfm from 'remark-gfm';
-import { SubShell } from '@/components/site/SubShell';
-import { PageHero } from '@/components/site/PageHero';
-
+import {
+  Edition,
+  Header,
+  StoryArt,
+  Body,
+  Reader,
+  headings,
+  NextPage,
+} from '@/components/site/Edition';
 const DESCRIPTION =
-  'A logistics-native BNPL built with Finvolv for Aramex: the loan is created when the parcel is delivered, not at checkout. Launched across Saudi Arabia and the UAE.';
+  'How we tied credit to proof of delivery and launched Aramex SMART in Saudi Arabia and the UAE.';
 
 export const metadata: Metadata = {
   title: 'Aramex SMART',
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
 
 const stats = [
   { n: '500K+', l: 'Aramex SMART users' },
-  { n: '5mn SAR', l: 'live portfolio' },
+  { n: 'SAR 5M', l: 'live portfolio' },
   { n: '35+', l: 'merchants onboarded' },
   { n: '+45%', l: 'approval rate lift' },
   { n: '6 months', l: 'inception to go-live' },
@@ -37,39 +40,41 @@ export default function AramexSmartPage() {
   );
 
   return (
-    <SubShell>
-      <PageHero
-        tone="sun"
-        eyebrow="Finvolv for Aramex · Saudi Arabia & UAE"
-        title={['Aramex ', { mark: 'SMART' }, '.']}
+    <Edition section="work">
+      <Header
+        section="work"
+        detail
+        title={
+          <>
+            Aramex <em>SMART.</em>
+          </>
+        }
+        kicker="Finvolv · Saudi Arabia & UAE"
         lead={DESCRIPTION}
+        art={<StoryArt i={2} />}
       >
-        <Link href="/work" className="back">
-          &larr; All work
-        </Link>
-      </PageHero>
-
-      <section className="psec" style={{ paddingTop: 50 }}>
-        <div className="wrap">
-          <dl className="astats">
-            {stats.map((s) => (
-              <div key={s.l}>
-                <dt>{s.n}</dt>
-                <dd>{s.l}</dd>
-              </div>
-            ))}
-          </dl>
-          <div className="prose prose-wrap">
-            <MDXRemote
-              source={source}
-              options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
-            />
-          </div>
-          <Link href="/work" className="more">
-            Back to all work &rarr;
-          </Link>
+        <div className="actions">
+          <a className="pill" href="#signed-off-screens">
+            View screens ↓
+          </a>
+          <a href="/work/checkout-credit">Try the delivery example →</a>
         </div>
-      </section>
-    </SubShell>
+      </Header>
+      <dl className="bound metrics">
+        {stats.map((s) => (
+          <div key={s.n}>
+            <dt>{s.n}</dt>
+            <dd>{s.l}</dd>
+          </div>
+        ))}
+      </dl>
+      <Reader links={headings(source)}>
+        <Body source={source} />
+      </Reader>
+      <NextPage
+        href="/work/co-lending"
+        title="One loan. Two lenders. Three repayment schedules."
+      />
+    </Edition>
   );
 }

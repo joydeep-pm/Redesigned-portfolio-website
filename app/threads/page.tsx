@@ -1,17 +1,20 @@
 import { getAllThreads } from '@/lib/content';
 import type { Metadata } from 'next';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
-import { SubShell } from '@/components/site/SubShell';
-import { PageHero } from '@/components/site/PageHero';
+import { Edition, Header, NextPage } from '@/components/site/Edition';
+import { ArrowUpRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Threads',
+  title: 'Writing',
   description: 'Writing on Indian lending, co-lending and fintech product.',
   alternates: { canonical: '/threads' },
 };
 
 export default function ThreadsPage() {
-  const threads = getAllThreads().sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
+  const threads = getAllThreads().sort(
+    (a, b) =>
+      new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime(),
+  );
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -31,49 +34,67 @@ export default function ThreadsPage() {
   };
 
   return (
-    <SubShell>
+    <Edition section="threads">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c'),
+        }}
       />
-      <PageHero
-        eyebrow="Writing"
-        title={['Notes I ', { mark: 'published' }, '.']}
-        lead="Thoughts on product strategy, fintech regulation, and technical learnings."
+      <Header
+        section="threads"
+        kicker="Writing"
+        title={
+          <>
+            Field <em>notes.</em>
+          </>
+        }
+        lead="I write about what happens after a loan is approved, from the borrower’s first repayment to the accounting decisions behind it."
       />
-      <section className="psec">
-        <div className="wrap">
-          {threads.length === 0 ? (
-            <div className="empty">
-              <p>I&apos;m preparing new pieces on digital lending regulation and co-lending orchestration. More writing will be published soon.</p>
+      <section className="bound stack">
+        <p className="cap">Published on LinkedIn</p>
+        {threads.map((t, i) => (
+          <article className="noteRow" key={t.slug}>
+            <div className="cap">
+              {new Date(t.publishedAt).toLocaleDateString('en-US', {
+                month: 'long',
+                year: 'numeric',
+                timeZone: 'UTC',
+              })}{' '}
+              · {t.readingTime} min
             </div>
-          ) : (
             <div>
-              {threads.map((thread) => (
+              <h2>
                 <a
-                  key={thread.slug}
-                  className="wrow in"
-                  data-cursor="Read"
-                  href={thread.externalUrl || '/threads'}
-                  {...(thread.externalUrl ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                  href={t.externalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
-                  <span className="y">
-                    {new Date(thread.publishedAt).toLocaleDateString('en-US', {
-                      month: 'short',
-                      year: 'numeric',
-                      timeZone: 'UTC',
-                    })}
-                    {thread.readingTime ? ` · ${thread.readingTime} min` : ''}
-                  </span>
-                  <h3>{thread.title}</h3>
-                  <p>{thread.excerpt}</p>
-                  <i>↗</i>
+                  {t.title} <ArrowUpRight />
                 </a>
-              ))}
+              </h2>
+              <p>
+                {i === 0
+                  ? 'The bank that approves a mortgage, the company that collects the instalments and the institution that owns the loan can be three different entities. Who should a borrower call?'
+                  : 'One borrower makes a payment. Two lenders need to agree on what happened. I explore how product teams can turn co-lending rules into working repayment and settlement flows.'}
+              </p>
+              <a
+                className="morelink"
+                href={t.externalUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Read on LinkedIn <ArrowUpRight size={16} />
+              </a>
             </div>
-          )}
-        </div>
+          </article>
+        ))}
       </section>
-    </SubShell>
+      <NextPage
+        title="How we synchronised three repayment schedules"
+        href="/work/co-lending"
+        label="Related case study"
+      />
+    </Edition>
   );
 }

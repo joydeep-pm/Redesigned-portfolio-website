@@ -1,29 +1,26 @@
-import Link from 'next/link';
-import { SubShell } from '@/components/site/SubShell';
-
+import { Edition, Header, NextPage } from '@/components/site/Edition';
 export default function NotFound() {
   return (
-    <SubShell>
-      <section className="nf">
-        <div className="wrap">
-          <p className="eyebrow">Page not found</p>
-          <h1>
-            4<mark>0</mark>4.
-          </h1>
-          <p>That page does not exist. It may have moved. Try the teardowns or builds instead.</p>
-          <div className="row">
-            <Link className="btn solid" href="/">
-              Home <i>&rarr;</i>
-            </Link>
-            <Link className="btn" href="/case-studies">
-              Teardowns
-            </Link>
-            <Link className="btn" href="/projects">
-              Builds
-            </Link>
-          </div>
+    <Edition section="work">
+      <Header
+        section="work"
+        kicker="404 / Page not found"
+        title={
+          <>
+            A missing <em>page.</em>
+          </>
+        }
+        lead="This link may have moved. You can find the latest case studies in Work."
+        art={<div className="plate plate2" />}
+      >
+        <div className="actions">
+          <a className="pill" href="/">
+            Home →
+          </a>
+          <a href="/work">Browse work →</a>
         </div>
-      </section>
-    </SubShell>
+      </Header>
+      <NextPage href="/projects" title="Independent builds" />
+    </Edition>
   );
 }

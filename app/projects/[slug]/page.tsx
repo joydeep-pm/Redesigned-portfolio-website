@@ -1,82 +1,87 @@
-import { getAllProjects, getProjectBySlug } from '@/lib/content';
 import { notFound } from 'next/navigation';
-import { MDXRemote } from 'next-mdx-remote/rsc';
-import Link from 'next/link';
-import remarkGfm from 'remark-gfm';
-import type { Metadata } from 'next';
-import { SubShell } from '@/components/site/SubShell';
-
-export async function generateStaticParams() {
-  const projects = getAllProjects();
-  return projects.map((p) => ({ slug: p.slug }));
+import {
+  Edition,
+  Header,
+  Body,
+  Reader,
+  Tags,
+  headings,
+  NextPage,
+  Outside,
+} from '@/components/site/Edition';
+import { Picture } from '@/components/site/Reader';
+import { builds as items } from '@/lib/editions';
+const section = 'projects';
+type Props = { params: Promise<{ slug: string }> };
+export function generateStaticParams() {
+  return items().map(({ slug }) => ({ slug }));
 }
-
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
-  const project = getProjectBySlug(slug);
-  if (!project) return {};
+  const item = items().find((p) => p.slug === slug);
+  if (!item) notFound();
+  const title = item.title;
+  const url = '/' + section + '/' + slug;
   return {
-    title: project.title,
-    description: project.description,
-    alternates: { canonical: `/projects/${slug}` },
-    openGraph: { title: project.title, description: project.description, url: `/projects/${slug}` },
+    title,
+    description: item.summary,
+    alternates: { canonical: url },
+    openGraph: {
+      title,
+      description: item.summary,
+      type: 'article',
+      url,
+      images: item.thumbnail ? [item.thumbnail] : undefined,
+    },
   };
 }
-
-export default async function ProjectPage({ params }: { params: Promise<{ slug: string }> }) {
+export default async function Entry({ params }: Props) {
   const { slug } = await params;
-  const project = getProjectBySlug(slug);
-  if (!project) notFound();
-
+  const all = items(),
+    i = all.findIndex((p) => p.slug === slug);
+  if (i === -1) notFound();
+  const p = all[i],
+    next = all[(i + 1) % all.length];
+  const source = p.content.replace(
+    /^!\[.*?\]\(\/images\/case-studies\/.*?\)$/gm,
+    '',
+  );
   return (
-    <SubShell>
-      <section className="phero sun">
-        <div className="wrap">
-          <Link href="/projects" className="back">
-            &larr; All builds
-          </Link>
-          <p className="eyebrow">Build &middot; {project.status}</p>
-          <h1 style={{ letterSpacing: '-.05em' }}>{project.title}</h1>
-          <p className="lead">{project.description}</p>
-          {(project.demoUrl || project.repoUrl) && (
-            <div className="row">
-              {project.demoUrl && (
-                <a className="btn solid" href={project.demoUrl} target="_blank" rel="noopener noreferrer">
-                  Live demo <i>↗</i>
-                </a>
-              )}
-              {project.repoUrl && (
-                <a className="btn" href={project.repoUrl} target="_blank" rel="noopener noreferrer">
-                  View code
-                </a>
-              )}
-            </div>
-          )}
-        </div>
-      </section>
-
-      <section className="psec" style={{ paddingTop: 70 }}>
-        <div className="wrap">
-          {project.tech && project.tech.length > 0 && (
-            <div style={{ marginBottom: 56 }}>
-              <p className="sublabel" style={{ marginTop: 0 }}>
-                Built with
-              </p>
-              <div className="techgrid">
-                {project.tech.map((t) => (
-                  <span key={t}>{t}</span>
-                ))}
-              </div>
-            </div>
-          )}
-          <div className="prose prose-wrap">
-            <MDXRemote source={project.content} options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }} />
+    <Edition section={section}>
+      <Header
+        detail
+        section={section}
+        kicker={p.category + ' · ' + p.status}
+        title={p.title}
+        lead={p.summary}
+        art={
+          <div className="productArt">
+            <Picture src={p.thumbnail} alt={p.title + ' overview'} />
           </div>
-          <Link href="/projects" className="more">
-            More builds &rarr;
-          </Link>
-        </div>
-      </section>
-    </SubShell>
+        }
+      >
+        {(p.demoUrl || p.repoUrl) && (
+          <div className="actions">
+            {p.demoUrl && <Outside url={p.demoUrl} label="Live demo" />}
+            {p.repoUrl && <Outside url={p.repoUrl} label="View code" />}
+          </div>
+        )}
+      </Header>
+      <Reader links={headings(source)}>
+        {p.learned && (
+          <div className="inset">
+            <span className="cap">What I learned</span>
+            <p>{p.learned}</p>
+          </div>
+        )}
+        <Tags list={p.tech} />
+        <Body source={source} />
+      </Reader>
+      <NextPage
+        href={'/' + section + '/' + next.slug}
+        label="Next build"
+        title={next.title}
+      />
+    </Edition>
   );
 }

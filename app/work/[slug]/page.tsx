@@ -1,6 +1,12 @@
 import { notFound } from 'next/navigation';
 import { Lab } from '@/components/Explorers';
-import { Frame, Illustration } from '@/components/Portfolio';
+import {
+  Edition,
+  Header,
+  StoryArt,
+  Reader,
+  NextPage,
+} from '@/components/site/Edition';
 import { stories } from '@/lib/stories';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -31,47 +37,100 @@ export default async function Case({ params }: Props) {
   const s = stories.find((item) => item.slug === slug);
   if (!s) notFound();
   const next = stories[(stories.indexOf(s) + 1) % stories.length];
+  const i = stories.indexOf(s);
   return (
-    <Frame>
-      <article className="bound blockspace reading">
-        <a href="/#work">← Selected work</a>
-        <p className="cap">
-          {s.company} · {s.period}
-        </p>
-        <h1>{s.title}</h1>
-        <p className="lead">{s.role}</p>
-        {stories.indexOf(s) < 3 && <Illustration i={stories.indexOf(s)} />}
-        <h2>{s.question}</h2>
+    <Edition section="work">
+      <Header
+        section="work"
+        detail
+        title={s.title}
+        kicker={s.company + ' · ' + s.period}
+        lead={s.brief}
+        art={<StoryArt i={i} />}
+      >
+        <div className="actions">
+          <a className="pill" href="#example">
+            {i === 3 ? 'Release timeline' : 'Try the example'} ↓
+          </a>
+          <a href="#results">Results ↓</a>
+        </div>
+      </Header>
+      <Reader
+        links={[
+          ['role', 'My role'],
+          ['problem', 'The problem'],
+          ['choice', 'The decision'],
+          ['example', i === 3 ? 'Release timeline' : 'Interactive example'],
+          ['results', 'Results'],
+          ['lesson', 'What I learned'],
+        ]}
+      >
+        <section id="role" className="inset">
+          <p className="cap">My role</p>
+          <p>{s.role}</p>
+        </section>
+        <h2 id="problem">{s.question}</h2>
         <p>{s.context}</p>
-        <h3>The decision</h3>
+        <h2 id="choice">The decision</h2>
         <p>{s.choice}</p>
-        <ol className="trio">
-          {s.steps.map(([label, text], i) => (
-            <li key={label}>
-              <span className="cap">0{i + 1}</span>
-              <strong>{label}</strong>
-              {text}
+        <ol className="process">
+          {s.steps.map(([t, line], j) => (
+            <li key={t}>
+              <span>0{j + 1}</span>
+              <div>
+                <strong>{t}</strong>
+                <p>{line}</p>
+              </div>
             </li>
           ))}
         </ol>
-        <Lab slug={slug} />
-        {slug === 'checkout-credit' && (
-          <a className="morelink" href="/work/aramex-smart">
-            See the original product screens and Gulf rollout →
+        <div id="example">
+          {i === 3 ? (
+            <section className="inset">
+              <p className="cap">June → October 2026</p>
+              <p>
+                The June release answered the engineering question. By October,
+                four lenders were using it. The next question was which
+                client-specific rules still needed validation before the next
+                migration.
+              </p>
+            </section>
+          ) : (
+            <Lab slug={slug} />
+          )}
+        </div>
+        {i === 2 && (
+          <a href="/work/aramex-smart" className="morelink">
+            See product screens and the Gulf rollout →
           </a>
         )}
-        <h3>Results</h3>
-        <p>{s.outcome}</p>
-        <details>
+        <section className="impact" id="results">
+          <p className="cap">Results</p>
+          <h2>
+            {i === 3 ? (
+              <>
+                4 customers <em>on the shared release</em>
+              </>
+            ) : (
+              <>
+                {s.metric} <em>{s.label}</em>
+              </>
+            )}
+          </h2>
+          <p>{s.outcome}</p>
+        </section>
+        <details className="scope">
           <summary>Scope and measurement</summary>
           <p>{s.detail}</p>
         </details>
-        <h3>What I’d carry forward</h3>
-        <p>{s.lesson}</p>
-        <a className="morelink" href={'/work/' + next.slug}>
-          Next · {next.title} →
-        </a>
-      </article>
-    </Frame>
+        <h2 id="lesson">What I learned</h2>
+        <blockquote>{s.lesson}</blockquote>
+      </Reader>
+      <NextPage
+        href={'/work/' + next.slug}
+        title={next.title}
+        label={'Next case · ' + next.company}
+      />
+    </Edition>
   );
 }

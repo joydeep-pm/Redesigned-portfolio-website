@@ -1,67 +1,56 @@
-import { getAllCaseStudies } from '@/lib/content';
-import Link from 'next/link';
-import Image from 'next/image';
-import type { Metadata } from 'next';
-import { SubShell } from '@/components/site/SubShell';
-import { PageHero } from '@/components/site/PageHero';
-
-export const metadata: Metadata = {
-  title: 'Case Studies',
-  description: 'Independent fintech product teardowns: problem and approach.',
+import { studies } from '@/lib/editions';
+import { Edition, Header, NextPage, Tags } from '@/components/site/Edition';
+import { ArrowUpRight } from 'lucide-react';
+export const metadata = {
+  title: 'Product teardowns',
+  description:
+    'Independent product proposals for banking, payments, collections and investing.',
   alternates: { canonical: '/case-studies' },
 };
-
-export default function CaseStudiesPage() {
-  const caseStudies = getAllCaseStudies();
-
+export default function Teardowns() {
   return (
-    <SubShell>
-      <PageHero
-        eyebrow="Independent teardowns"
-        title={['Product ', { mark: 'teardowns' }, '.']}
-        lead="Product teardowns across lending, payments, neobanking, and conversion-led growth. Independent analysis, not delivered work."
-      />
-      <section className="psec">
-        <div className="wrap">
-          <div className="bgrid" style={{ marginTop: 0 }}>
-            {caseStudies.map((cs, index) => (
-              <article className="bcard in" key={cs.slug} data-cursor="Open">
-                <div
-                  className={`bimg${cs.thumbnail ? '' : ' ph'}`}
-                  style={cs.thumbnailBg ? { backgroundColor: cs.thumbnailBg } : undefined}
-                >
-                  {cs.thumbnail ? (
-                    <Image
-                      src={cs.thumbnail}
-                      alt={cs.title}
-                      fill
-                      sizes="(min-width: 860px) 560px, 100vw"
-                      priority={index < 2}
-                    />
-                  ) : (
-                    cs.company
-                  )}
-                </div>
-                <div className="bbody">
-                  <span className="k">{cs.company}</span>
-                  <h3>
-                    <Link href={`/case-studies/${cs.slug}`}>{cs.title}</Link>
-                  </h3>
-                  <p>{cs.problem}</p>
-                  <div className="chips">
-                    {cs.tags.slice(0, 3).map((tag) => (
-                      <span key={tag}>{tag}</span>
-                    ))}
-                  </div>
-                  <Link href={`/case-studies/${cs.slug}`} className="go">
-                    Read the teardown &rarr;
-                  </Link>
-                </div>
-              </article>
-            ))}
-          </div>
+    <Edition section="case-studies">
+      <Header
+        section="case-studies"
+        title={
+          <>
+            Product <em>teardowns.</em>
+          </>
+        }
+        kicker="Independent analysis"
+        lead="Four product problems I explored independently. Each piece lays out what I’d change, why I’d start there and which outcomes I’d measure."
+      >
+        <div className="actions">
+          <a className="pill" href="#library">
+            Browse analyses ↓
+          </a>
+          <a href="/work">See shipped work →</a>
         </div>
+      </Header>
+      <section className="bound stack" id="library">
+        <p className="cap">
+          Independent proposals · All figures are illustrative
+        </p>
+        {studies().map((s, i) => (
+          <a className="indexRow" key={s.slug} href={'/case-studies/' + s.slug}>
+            <img src={s.thumbnail} alt="" />
+            <div>
+              <span className="cap">
+                0{i + 1} / {s.company}
+              </span>
+              <h3>{s.title}</h3>
+              <p>{s.summary}</p>
+              <Tags list={s.tags} />
+            </div>
+            <ArrowUpRight />
+          </a>
+        ))}
       </section>
-    </SubShell>
+      <NextPage
+        href="/threads"
+        label="Field notes"
+        title="Writing on lending"
+      />
+    </Edition>
   );
 }

@@ -5,7 +5,13 @@ import { ArrowUpRight, ArrowRight, Download } from 'lucide-react';
 import { ClickTracker } from './ClickTracker';
 import './portfolio.css';
 
-export function Frame({ children }: { children: ReactNode }) {
+export function Frame({
+  children,
+  section,
+}: {
+  children: ReactNode;
+  section?: string;
+}) {
   return (
     <div className="folio" id="top">
       <a className="skiplink" href="#main">
@@ -16,14 +22,34 @@ export function Frame({ children }: { children: ReactNode }) {
         <a href="/" className="wordmark">
           Joydeep Sarkar<span>.</span>
         </a>
-        <nav aria-label="Portfolio">
-          <a href="/#work">Work</a>
-          <a href="/#scale">Scale</a>
-          <a href="/#markets">Markets</a>
-          <a href="/#leadership">Leadership</a>
-          <a href="/#builds">Builds</a>
-          <a href="/#about">About</a>
-        </nav>
+        {section ? (
+          <nav className="sectionLinks" aria-label="Portfolio">
+            {Object.entries({
+              '/': 'Home',
+              '/work': 'Work',
+              '/projects': 'Builds',
+              '/case-studies': 'Teardowns',
+              '/threads': 'Writing',
+            }).map(([path, name]) => (
+              <a
+                key={path}
+                href={path}
+                aria-current={path === '/' + section ? 'page' : undefined}
+              >
+                {name}
+              </a>
+            ))}
+          </nav>
+        ) : (
+          <nav aria-label="Portfolio">
+            <a href="/#work">Work</a>
+            <a href="/#scale">Scale</a>
+            <a href="/#markets">Markets</a>
+            <a href="/#leadership">Leadership</a>
+            <a href="/#builds">Builds</a>
+            <a href="/#about">About</a>
+          </nav>
+        )}
         <a className="file" href="/resume.pdf">
           Résumé <Download size={15} />
         </a>
