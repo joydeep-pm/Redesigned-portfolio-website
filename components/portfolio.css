@@ -1,0 +1,71 @@
+.folio{--ink:#152c2b;--gold:#ffd36b;--teal:#095c54;--rule:#15333338;color:var(--ink);background:#faf7ee;line-height:1.55;font-size:17px}
+.folio .bound{width:min(1160px,89%);margin:auto}
+.folio :focus-visible{outline:3px solid #ce622c;outline-offset:4px}
+.folio .skiplink{position:absolute;top:-100px;background:white;padding:10px;z-index:4}
+.folio .skiplink:focus{top:0}
+.folio .rail,.folio nav,.folio .actions,.folio .file,.folio .pill,.folio .kicker,.folio .storytile strong{display:flex;align-items:center;gap:12px}
+.folio .rail,.folio .kicker{justify-content:space-between}
+.folio .rail{padding:19px 0;border-bottom:1px solid var(--rule);font-weight:700;font-size:15px}
+.folio nav,.folio .actions{gap:clamp(18px,2.5vw,38px)}
+.folio .wordmark{font:800 30px/1 var(--font-display),sans-serif;letter-spacing:-.06em}
+.folio .wordmark span{color:#cb5827}
+.folio .file{border:1px solid;border-radius:32px;padding:9px 18px}
+.folio .intro{display:grid;grid-template-columns:1.65fr 1fr;align-items:center;gap:5%;padding:clamp(46px,5vw,84px) 0}
+.folio .cap,.folio .figures small{font:700 12px/1.55 var(--font-dm),sans-serif;text-transform:uppercase;letter-spacing:.105em}
+.folio h1,.folio h2,.folio h3,.folio .figures b{font-weight:800;line-height:1.02;letter-spacing:-.055em;text-wrap:balance}
+.folio h1{font-size:clamp(46px,5.25vw,77px);margin:22px 0}
+.folio em{font:inherit;background:linear-gradient(transparent 74%,var(--gold) 74% 92%,transparent 92%)}
+.folio .lead{font-size:clamp(18px,1.5vw,21px);max-width:55ch;line-height:1.55}
+.folio .actions{flex-wrap:wrap;margin-top:30px;font-weight:700;font-size:16px}
+.folio .pill{background:var(--ink);padding:15px 23px;border-radius:40px;color:white}
+.folio figure{position:relative;isolation:isolate;overflow:hidden;border-radius:48% 48% 15% 15%}
+.folio figure:before{content:"";position:absolute;inset:7% 0 0;border-radius:50%;background:repeating-radial-gradient(circle at 45% 60%,transparent 0 30px,#fff6 31px 32px),var(--gold);z-index:-1}
+.folio figure img{width:95%;margin:auto;height:auto}
+.folio .figures,.folio .trio,.folio .duo{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.folio .figures{border-block:1px solid var(--rule);padding:25px 0}
+.folio .figures a{display:flex;align-items:center;gap:16px;font-size:15px;line-height:1.3;font-weight:700}
+.folio .figures b{font-size:clamp(36px,4vw,58px);color:var(--teal);font-family:var(--font-display),sans-serif}
+.folio .figures small{display:block;margin-top:6px;font-size:10px}
+.folio .blockspace,.folio footer{padding-block:clamp(56px,6.5vw,104px)}
+.folio h2{font-size:clamp(36px,4vw,58px);margin:12px 0 32px}
+.folio .storytile,.folio .reading li{background:#c7e5d8;padding:clamp(20px,2vw,32px);border-radius:20px;display:flex;flex-direction:column;gap:14px}
+.folio .storytile:nth-child(2),.folio .reading li:nth-child(2){background:#d7e5fa}
+.folio .storytile:nth-child(3),.folio .reading li:nth-child(3){background:#ffdfbc}
+.folio .kicker,.folio .morelink{font-weight:700}
+.folio .storytile>svg{margin:18px 0;width:100%}
+.folio h3{font-size:clamp(27px,2.5vw,38px);line-height:1.1}
+.folio .storytile strong{margin-top:auto;padding-top:22px}
+.folio .duo{grid-template-columns:1fr 1fr;gap:8%}
+.folio .forest,.folio footer{background:var(--ink);color:#faf7ee;--rule:#ffffff50}
+.folio .forest .cap,.folio footer .cap{color:var(--gold)}
+.folio footer .pill{background:var(--gold);color:var(--ink)}
+.folio details,.folio .lineitem,.folio .bio{border-top:1px solid var(--rule)}
+.folio summary,.folio .lineitem{display:flex;justify-content:space-between;cursor:pointer;font-weight:700;font-size:21px;letter-spacing:-.025em;padding:19px 0;line-height:1.3}
+.folio summary::-webkit-details-marker{display:none}
+.folio summary:after{content:'+'}
+.folio details[open] summary:after{content:'−'}
+.folio details p{padding-bottom:24px}
+.folio .lineitem{display:block}
+.folio .lineitem small{display:block;margin-top:7px;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:0}
+.folio .morelink{display:inline-block;margin-top:22px;border-bottom:1px solid}
+.folio .ask{margin-top:30px;font-weight:700}
+.folio .ask button{display:block;font-weight:500;text-align:left;padding:9px 0;text-decoration:underline}
+.folio .reading{max-width:850px;font-size:19px}
+.folio .reading .cap,.folio .reading h3,.folio .reading h2{margin:48px 0 16px}
+.folio .reading ol,.folio .reading details{margin-top:32px}
+.folio .reading li{gap:8px;font-size:16px}
+.folio .reading li .cap{margin:0}
+.folio .reading strong{font-size:21px}
+.folio .reading .morelink{margin-top:56px}
+@media(hover:hover){.folio a:hover,.folio summary:hover{text-decoration:underline;text-underline-offset:4px}.folio .storytile:hover{text-decoration:none;box-shadow:inset 0 0 0 2px var(--ink)}}
+@media(max-width:960px){.folio .figures a{display:grid;gap:6px}.folio .intro{grid-template-columns:1.5fr 1fr}.folio .trio{gap:12px}}
+@media(max-width:780px){
+.folio .rail{flex-wrap:wrap;padding:14px 0}.folio nav{order:3;width:100%;justify-content:space-between;gap:4px;font-size:14px}
+.folio .file{padding:6px 13px}.folio .intro{display:block;position:relative;padding:34px 0}.folio figure{position:absolute;width:72px;top:22px;right:0}
+.folio .intro .cap{max-width:calc(100% - 83px);min-height:56px;display:flex;align-items:center}
+.folio h1{font-size:clamp(38px,9.6vw,60px)}.folio .actions{font-size:15px;gap:18px}.folio .pill{padding:13px 17px}
+.folio .duo,.folio .trio,.folio .figures{grid-template-columns:1fr;gap:20px}.folio .duo{gap:38px}
+.folio .figures a{grid-template-columns:105px 1fr;gap:12px}.folio .figures small{margin-top:2px}
+.folio .storytile>svg{max-height:102px}.folio .storytile strong{padding-top:8px}.folio footer{padding-bottom:115px}
+}
+@media(prefers-reduced-motion:reduce){html:has(.folio){scroll-behavior:auto}}

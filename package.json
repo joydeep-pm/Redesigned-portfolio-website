@@ -4,10 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "npm run rag:index && next build",
     "start": "next start",
     "lint": "next lint",
-    "rag:index": "tsx scripts/build-rag-index.ts"
+    "rag:index": "node --import tsx scripts/build-rag-index.ts"
   },
   "dependencies": {
     "@fontsource/outfit": "^5.2.8",

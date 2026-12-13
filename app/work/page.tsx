@@ -1,3 +1,4 @@
+import { stories } from '@/lib/stories';
 import { getAllWork } from '@/lib/content';
 import { TimelineEntry } from '@/components';
 import { SubShell } from '@/components/site/SubShell';
@@ -21,6 +22,10 @@ export default function WorkPage() {
         title={['Proof of ', { mark: 'work' }, '.']}
         lead="15+ years across engineering, banking, lending operations, and fintech product."
       />
+      <section className="psec"><div className="wrap">
+        <h2>Selected product decisions</h2>
+        {stories.map(s => <p key={s.slug}><a className="more" href={'/work/'+s.slug}>{s.company} · {s.title} →</a></p>)}
+      </div></section>
       <section className="psec">
         <div className="wrap">
           {works.map((work, i) => (
