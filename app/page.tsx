@@ -45,11 +45,6 @@ export default function Home() {
             the team behind <strong>10.1 million active loans</strong> at peak.
             Today I lead product for M2P’s Core Lending Suite.
           </p>
-          <p className="market-link">
-            <a href="#markets">
-              Explore all eight markets <ArrowUpRight size={16} />
-            </a>
-          </p>
           <div className="actions">
             <a className="pill" href="#work">
               Explore my work <ArrowRight size={18} />

@@ -257,15 +257,6 @@
   color: var(--teal);
   background: none;
 }
-.folio .market-link {
-  margin-top: 14px;
-  max-width: 52ch;
-}
-.folio .market-link a {
-  color: var(--teal);
-  font-weight: 700;
-  white-space: nowrap;
-}
 .folio a svg:not(.badge svg) {
   display: inline-block;
   vertical-align: middle;
@@ -649,7 +640,6 @@
     margin: 0 auto 20px;
   }
   .folio .intro .lead,
-  .folio .intro .market-link,
   .folio .intro .actions {
     order: 1;
   }
