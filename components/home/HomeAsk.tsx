@@ -1,8 +1,8 @@
 'use client';
 
 const prompts = [
-  'What did he ship in co-lending?',
-  'Which teardown should I read first?',
+  'How did M2P consolidate 50+ codebases?',
+  'How did Paytm shorten the billing cycle?',
   'Which projects show hands-on AI work?',
 ];
 

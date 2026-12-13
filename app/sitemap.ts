@@ -1,9 +1,10 @@
+import { stories } from '@/lib/stories';
 import type { MetadataRoute } from 'next';
 import { getAllCaseStudies, getAllProjects } from '@/lib/content';
 import { SITE_URL } from '@/lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticRoutes = ['', '/work', '/work/aramex-smart', '/case-studies', '/projects', '/threads'].map((path) => ({
+  const staticRoutes = ['', ...stories.map(s=>'/work/'+s.slug), '/work', '/work/aramex-smart', '/case-studies', '/projects', '/threads'].map((path) => ({
     url: `${SITE_URL}${path}`,
   }));
 

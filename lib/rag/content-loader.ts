@@ -1,3 +1,4 @@
+import { stories, leadership } from '../stories';
 import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
@@ -69,7 +70,7 @@ function buildProfileDocument(): RagRawDocument {
   const text = stripMdx(`
     Joydeep Sarkar is a fintech product leader and lending infrastructure specialist.
     He builds scalable financial products bridging traditional banking and modern technology.
-    Key metrics include: $200M+ customer portfolio supported at M2P Fintech, 4x YoY loan disbursal growth at Paytm, 40+ institutions on M2P's Core Lending Suite, and $50M+ co-lending volume across 5 enterprise accounts at M2P.
+    Key metrics include: $200M+ customer portfolio supported at M2P Fintech, 4x YoY loan disbursal growth at Paytm, and $50M+ co-lending volume across 5 enterprise accounts at M2P.
     He has 15+ years of experience spanning Infosys, SBI, AdiFi, Finvolv, Paytm, and M2P.
     Core strengths include lending infrastructure, co-lending partnerships, product strategy and growth, and AI automation.
     He led the lender integration platform that onboarded 5 lending partners at Paytm (₹1,500Cr monthly disbursement capacity), and led the design and rollout of M2P's co-lending module.
@@ -91,6 +92,14 @@ function buildProfileDocument(): RagRawDocument {
 export function loadRagDocuments(): RagRawDocument[] {
   const docs = [
     buildProfileDocument(),
+    ...stories.map((s): RagRawDocument => ({
+      id: 'work:' + s.slug, sourceType: 'work', slug: s.slug,
+      title: s.company + ' · ' + s.title, href: '/work/' + s.slug, tags: [s.company, s.theme],
+      text: [s.role, s.question, s.context, s.choice, s.outcome, s.detail, s.lesson].join(' '),
+    })),
+    { id: 'profile:leadership', sourceType: 'profile' as const, slug: 'leadership',
+      title: 'Product leadership at M2P', href: '/#leadership', tags: ['team', 'planning'],
+      text: leadership.flat().join(' ') },
     ...readMdxDocuments('work', 'work'),
     ...readMdxDocuments('pages', 'work').map((doc) => ({ ...doc, href: `/work/${doc.slug}`, title: 'Aramex SMART' })),
     ...readMdxDocuments('projects', 'project'),
