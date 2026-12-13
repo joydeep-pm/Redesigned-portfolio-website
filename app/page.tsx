@@ -4,7 +4,7 @@ import { Frame, Selected, Leadership, Motif } from '@/components/Portfolio';
 import { Library, Markets, Lifecycle } from '@/components/Explorers';
 import { HomeAsk } from '@/components/home/HomeAsk';
 import { CHAT_ENABLED } from '@/lib/site';
-import { getAllThreads } from '@/lib/content';
+import { getAllProjects, getAllThreads } from '@/lib/content';
 
 const roles = [
   ['Infosys', 'infosys.png', '2009', 'Systems engineering'],
@@ -20,16 +20,15 @@ const builds = [
     'voice-journal',
     'Voice Journal',
     'I wanted recording to feel instant, even when transcription was slow. The app saves a local copy and queues AI summaries in the background.',
-    'voice-journal.webp',
   ],
   [
     'milestone-perk-tracker',
     'Milestone & Perk Tracker',
     'Which card gets me closer to a benefit? I built an on-device tracker for spending thresholds and reward milestones.',
-    'card-optimizer/hero.webp',
   ],
 ];
 export default function Home() {
+  const covers = new Map(getAllProjects().map((p) => [p.slug, p.thumbnail]));
   return (
     <Frame>
       <section className="intro bound">
@@ -144,14 +143,15 @@ export default function Home() {
         <p className="cap">06 / The workshop</p>
         <h2>What I build outside work</h2>
         <div className="duo">
-          {builds.map(([slug, title, copy, file]) => (
+          {builds.map(([slug, title, copy]) => (
             <a key={slug} href={'/projects/' + slug}>
               <div className="shot">
-                <Image
-                  src={'/images/projects/' + file}
-                  alt={title + ' product screenshot'}
-                  fill
-                  sizes="(max-width:780px) 90vw, 540px"
+                <img
+                  src={covers.get(slug)}
+                  alt=""
+                  width={1024}
+                  height={512}
+                  loading="lazy"
                 />
               </div>
               <h3>

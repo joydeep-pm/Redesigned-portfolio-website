@@ -164,23 +164,15 @@
   flex: none;
 }
 .ed .showcase {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  aspect-ratio: 1.95;
-  gap: 4%;
   width: 100%;
   margin-bottom: 28px;
-  overflow: hidden;
+  mix-blend-mode: multiply;
 }
-.ed .demo0 img {
-  width: 24%;
-  height: auto;
-  border-radius: 10%;
-}
-.ed .demo1 img {
+.ed .showcase img,
+.ed .buildCover .picture > button > img {
   width: 100%;
-  border-radius: 10px;
+  aspect-ratio: 2;
+  filter: brightness(1.075);
 }
 .ed .indexRow {
   grid-template-columns: 26% minmax(0, 1fr) auto;

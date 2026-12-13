@@ -26,6 +26,12 @@ export async function generateMetadata({ params }: Props) {
     title,
     description: item.summary,
     alternates: { canonical: url },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description: item.summary,
+      images: item.thumbnail ? [item.thumbnail] : undefined,
+    },
     openGraph: {
       title,
       description: item.summary,
@@ -55,8 +61,8 @@ export default async function Entry({ params }: Props) {
         title={p.title}
         lead={p.summary}
         art={
-          <div className="productArt">
-            <Picture src={p.thumbnail} alt={p.title + ' overview'} />
+          <div className="productArt buildCover">
+            <Picture src={p.thumbnail} alt={p.title + ' illustration'} />
           </div>
         }
       >

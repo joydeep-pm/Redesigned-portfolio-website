@@ -32,26 +32,10 @@ export default function Builds() {
         <p className="cap">01 / Featured builds</p>
         <h2>Two everyday problems</h2>
         <div className="casegrid projects">
-          {all.slice(0, 2).map((p, i) => (
+          {all.slice(0, 2).map((p) => (
             <a href={'/projects/' + p.slug} key={p.slug}>
-              <div className={'showcase demo' + i}>
-                {i === 0 ? (
-                  <>
-                    {[
-                      'home-ios.png',
-                      'entry-playback-ios.webp',
-                      'insights-ios.webp',
-                    ].map((file) => (
-                      <img
-                        key={file}
-                        alt=""
-                        src={'/images/projects/voice-journal/' + file}
-                      />
-                    ))}
-                  </>
-                ) : (
-                  <img alt="" src="/images/projects/card-optimizer/hero.webp" />
-                )}
+              <div className="showcase">
+                <img src={p.thumbnail} alt="" width={1024} height={512} />
               </div>
               <span className="cap">{p.category}</span>
               <h3>{p.title}</h3>

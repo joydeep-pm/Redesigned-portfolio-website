@@ -463,9 +463,11 @@
   overflow: hidden;
   border-radius: 14px;
   margin-bottom: 24px;
-  background: #fff;
+  mix-blend-mode: multiply;
 }
 .folio .shot img {
+  width: 100%;
+  filter: brightness(1.075);
   object-fit: contain;
 }
 .folio #builds h3 {
