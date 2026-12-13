@@ -41,7 +41,7 @@ export default function Work() {
           </>
         }
         kicker="Work & career"
-        lead="Managing a small-business loan book at SBI taught me to start with exceptions. At Paytm and M2P, I had to design for those exceptions across millions of loans."
+        lead="At SBI, I managed a small-business loan book. At Paytm, I led the team that turned repayments into lender invoices. At M2P, I decide which lender requests belong on the shared roadmap."
       >
         <div className="actions">
           <a className="pill" href="#decisions">

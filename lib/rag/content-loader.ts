@@ -7,13 +7,13 @@ const directory: [RagSourceType, string, string, string][] = [
     'profile',
     '/',
     'Joydeep Sarkar',
-    'Joydeep Sarkar is a Senior Director leading product for M2P Fintech’s Core Lending Suite. His career spans engineering at Infosys, SME banking at SBI, IIM Bangalore, AdiFi, Finvolv, Paytm and M2P. Based in Bengaluru, he is interested in product and platform leadership roles across India, Southeast Asia and MENA.',
+    'Joydeep Sarkar is a Senior Director leading product for M2P Fintech’s Core Lending Suite. His career spans engineering at Infosys, SME banking at SBI, IIM Bangalore, AdiFi, Finvolv, Paytm and M2P. Based in Bengaluru, he is interested in product leadership roles in AI, financial infrastructure and banking platforms across India, Southeast Asia and MENA.',
   ],
   [
     'profile',
     '/#leadership',
     'Product leadership',
-    'At Paytm Joydeep led three product managers. At M2P his work includes the lending roadmap, team capacity, product goals and decisions on which client requirements to reuse across lenders.',
+    'Joydeep became Senior Director in September 2026. He leads product managers who manage teams. Across Paytm and M2P he hired six people and three earned promotions on his teams. He reviews commercial terms, pricing inputs and implementation effort. He led work on the lending manual and introduced AI-assisted product workflows. At M2P his work includes the lending roadmap, team capacity, product goals and decisions on which client requirements to reuse across lenders.',
   ],
   [
     'work',
@@ -25,7 +25,7 @@ const directory: [RagSourceType, string, string, string][] = [
     'work',
     '/work/unified-release',
     'M2P unified release',
-    'The lending organisation moved more than 50 customer codebases into a shared release with engineering. Adoption was phased. The case distinguishes engineering consolidation from actual customer migrations.',
+    'Engineering led consolidation of 50+ customer codebases. Product tracked adoption and lender readiness. Adoption was phased. The case distinguishes engineering consolidation from actual customer migrations.',
   ],
   [
     'work',

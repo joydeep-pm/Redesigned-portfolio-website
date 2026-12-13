@@ -40,9 +40,9 @@ export default function Home() {
             <em>Platform</em> Leader.
           </h1>
           <p className="lead">
-            At SBI, I managed a loan book for small businesses. At Paytm, I led
-            the team behind <strong>10.1 million active loans</strong> at peak.
-            Today I lead product for M2P’s Core Lending Suite.
+            I lead product for M2P’s Core Lending Suite. At Paytm, I led the
+            team behind <strong>10.1 million active loans</strong> at peak.
+            Today I’m bringing AI into how we build and run lending platforms.
           </p>
           <div className="actions">
             <a className="pill" href="#work">
@@ -116,7 +116,7 @@ export default function Home() {
                   'Average scheduled job performance in Q2 FY27, with engineering',
                 ],
                 ['90%', 'BNPL test automation across 5,500+ test cases'],
-                ['4.6%', 'Net infrastructure savings in Q1 FY27'],
+                ['4.6%', 'Net infrastructure savings led by engineering in Q1 FY27'],
               ].map(([n, label]) => (
                 <div key={n}>
                   <strong>{n}</strong>
