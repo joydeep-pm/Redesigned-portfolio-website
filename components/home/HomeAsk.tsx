@@ -3,7 +3,7 @@
 const prompts = [
   'How did M2P consolidate 50+ codebases?',
   'How did Paytm shorten the billing cycle?',
-  'What did Joydeep launch in Saudi Arabia and the UAE?',
+  'Where is Joydeep open to product leadership roles?',
 ];
 
 export function HomeAsk() {

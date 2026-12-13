@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "createdAt": "2026-12-13T14:19:57.581Z",
+  "createdAt": "2026-12-13T14:28:49.050Z",
   "embeddingModel": "keyword-bm25",
   "dimensions": 0,
   "chunks": [
     {
       "id": "profile:joydeep-sarkar::chunk-0",
-      "text": "Joydeep Sarkar is a Senior Director leading product for M2P Fintech’s Core Lending Suite. His career spans engineering at Infosys, SME banking at SBI, IIM Bangalore, AdiFi, Finvolv, Paytm and M2P. Based in Bengaluru, he is interested in product and platform leadership roles in MENA, especially Saudi Arabia and the UAE.",
+      "text": "Joydeep Sarkar is a Senior Director leading product for M2P Fintech’s Core Lending Suite. His career spans engineering at Infosys, SME banking at SBI, IIM Bangalore, AdiFi, Finvolv, Paytm and M2P. Based in Bengaluru, he is interested in product and platform leadership roles across India, Southeast Asia and MENA.",
       "metadata": {
         "sourceType": "profile",
         "slug": "joydeep-sarkar",

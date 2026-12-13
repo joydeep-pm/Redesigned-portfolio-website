@@ -257,11 +257,11 @@
   color: var(--teal);
   background: none;
 }
-.folio .gulf {
+.folio .market-link {
   margin-top: 14px;
   max-width: 52ch;
 }
-.folio .gulf a {
+.folio .market-link a {
   color: var(--teal);
   font-weight: 700;
   white-space: nowrap;
@@ -649,7 +649,7 @@
     margin: 0 auto 20px;
   }
   .folio .intro .lead,
-  .folio .intro .gulf,
+  .folio .intro .market-link,
   .folio .intro .actions {
     order: 1;
   }

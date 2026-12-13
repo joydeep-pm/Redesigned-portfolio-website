@@ -32,11 +32,10 @@ export function Frame({ children }: { children: ReactNode }) {
       <footer id="contact">
         <div className="bound">
           <p className="cap">Contact · Bengaluru, India</p>
-          <h2>Let’s talk about lending in MENA.</h2>
+          <h2>Let’s talk product.</h2>
           <p className="lead">
-            I’m based in Bengaluru and interested in product leadership roles
-            across the Middle East and North Africa, especially Saudi Arabia and
-            the UAE.
+            I’m open to product and platform leadership roles across India,
+            Southeast Asia and MENA.
           </p>
           <div className="actions">
             <a className="pill" href="mailto:joytdh@gmail.com">

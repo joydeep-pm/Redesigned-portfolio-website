@@ -189,19 +189,22 @@ const markets: [string, number, number, string, string][] = [
     'The team launched point-of-sale finance onboarding and later added automatic repayments.',
   ],
 ];
+markets.sort(([a], [b]) => a.localeCompare(b, 'en'));
 export function Markets() {
-  const [active, select] = useState(0);
+  const [active, select] = useState(-1);
   const m = markets[active];
   return (
     <section className="bound blockspace" id="markets">
       <p className="cap">03 / Markets</p>
-      <h2>From the Gulf to Southeast Asia</h2>
+      <h2>Eight markets, two product teams</h2>
       <div className="duo maprow">
         <div
           className="chart"
           role="img"
           aria-label={
-            'Eight markets across two roles. Selected market: ' + m[0]
+            m
+              ? 'Selected market: ' + m[0]
+              : 'Eight markets across M2P and Aramex SMART'
           }
         >
           {markets.map(([country, x, y], i) => (
@@ -217,9 +220,9 @@ export function Markets() {
         </div>
         <div>
           <p>
-            My work on Aramex SMART took me into Saudi Arabia and the UAE. At
-            M2P, I share product leadership for a lending suite with deployments
-            in six other countries.
+            At M2P, I share product leadership for a lending suite deployed in
+            six countries. At Finvolv, I led Aramex SMART in Saudi Arabia and
+            the UAE.
           </p>
           <div className="filters">
             {markets.map(([country], i) => (
@@ -233,10 +236,16 @@ export function Markets() {
             ))}
           </div>
           <div aria-live="polite">
-            <strong>
-              {m[0]} · {m[3]}
-            </strong>
-            <p>{m[4]}</p>
+            {m ? (
+              <>
+                <strong>
+                  {m[0]} · {m[3]}
+                </strong>
+                <p>{m[4]}</p>
+              </>
+            ) : (
+              <p>Select a country to see what we shipped there.</p>
+            )}
           </div>
         </div>
       </div>

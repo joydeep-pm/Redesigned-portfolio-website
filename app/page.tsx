@@ -45,10 +45,9 @@ export default function Home() {
             the team behind <strong>10.1 million active loans</strong> at peak.
             Today I lead product for M2P’s Core Lending Suite.
           </p>
-          <p className="gulf">
-            I also built Aramex SMART for Saudi Arabia and the UAE.{' '}
+          <p className="market-link">
             <a href="#markets">
-              Explore my work in MENA <ArrowUpRight size={16} />
+              Explore all eight markets <ArrowUpRight size={16} />
             </a>
           </p>
           <div className="actions">
@@ -62,7 +61,7 @@ export default function Home() {
           <Image
             src="/art/profile.webp"
             unoptimized
-            alt="Joydeep Sarkar, illustrated with a bank, a mobile app and a Gulf delivery van"
+            alt="Joydeep Sarkar, illustrated with a bank, a mobile app and a delivery van"
             width={880}
             height={880}
             priority
