@@ -623,13 +623,11 @@
     margin: 18px 0;
   }
   .folio .intro figure {
-    order: 0;
     width: min(68vw, 305px);
-    margin: 0 auto 20px;
+    margin: 24px auto 0;
   }
-  .folio .intro .lead,
   .folio .intro .actions {
-    order: 1;
+    margin-top: 20px;
   }
   .folio .intro .cap {
     font-size: 11px;

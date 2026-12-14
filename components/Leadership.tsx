@@ -6,6 +6,15 @@ import styles from './Leadership.module.css';
 
 const principles = [
   {
+    label: 'Ownership',
+    title: 'Grow people through ownership.',
+    belief: 'Across M2P and Paytm, I hired six people and three earned promotions on my teams. I mentored an intern who went on to become an associate product manager.',
+    practice: 'When a PM proposes a fee waiver, I ask them to follow it through the borrower’s balance, the lender’s invoice and the accounting entry. That’s how I teach ownership.',
+    pushback: 'Judging a PM’s growth by the number of features shipped.',
+    link: 'Follow a repayment through Paytm billing',
+    href: '/work/lending-revenue',
+  },
+  {
     label: 'Exceptions',
     title: 'Start with what can go wrong.',
     belief: 'An order arrives in two parcels. The customer refuses one. If we opened the loan at checkout, how much do they owe now?',
@@ -31,15 +40,6 @@ const principles = [
     pushback: 'Creating a separate version of the product for every enterprise contract.',
     link: 'See how two lenders share a repayment',
     href: '/work/co-lending',
-  },
-  {
-    label: 'Ownership',
-    title: 'Grow people through ownership.',
-    belief: 'When a PM proposes a fee waiver, I ask them to follow it through the borrower’s balance, the lender’s invoice and the accounting entry. That’s how I teach ownership.',
-    practice: 'Across M2P and Paytm, I hired six people and three earned promotions on my teams. I mentored an intern into an associate product manager role and set expectations for PMs at each career stage.',
-    pushback: 'Judging a PM’s growth by the number of features shipped.',
-    link: 'Follow a repayment through Paytm billing',
-    href: '/work/lending-revenue',
   },
   {
     label: 'Building',
