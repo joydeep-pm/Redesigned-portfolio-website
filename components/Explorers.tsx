@@ -253,38 +253,52 @@ export function Markets() {
   );
 }
 
+// Stable problem IDs, one per category, complement the selected cases above.
+const highlights = [3, 5, 9, 11];
+const libraryFilters = ['Highlights', 'Build', 'Platform', 'Scale', 'Lead', 'All'];
+
 export function Library() {
-  const [tag, set] = useState('All');
+  const [tag, set] = useState('Highlights');
+  const [target, setTarget] = useState<number | null>(null);
   useEffect(() => {
     const show = () => {
-      if (!location.hash.startsWith('#problem-')) return;
-      set('All');
-      requestAnimationFrame(() => {
-        const el = document.getElementById(location.hash.slice(1));
-        if (el instanceof HTMLDetailsElement) {
-          el.open = true;
-          el.scrollIntoView();
-        }
-      });
+      const match = location.hash.match(/^#problem-(\d+)$/);
+      if (!match) return;
+      const index = Number(match[1]);
+      if (!problems[index]) return;
+      set(problems[index][0]);
+      setTarget(index);
     };
     show();
     window.addEventListener('hashchange', show);
     return () => window.removeEventListener('hashchange', show);
   }, []);
+  useEffect(() => {
+    if (target === null) return;
+    const el = document.getElementById('problem-' + target);
+    if (el instanceof HTMLDetailsElement) {
+      el.open = true;
+      el.scrollIntoView({ block: 'center' });
+    }
+    setTarget(null);
+  }, [target]);
+  function matches(filter: string, kind: string, i: number) {
+    return filter === 'Highlights' ? highlights.includes(i) : filter === 'All' || filter === kind;
+  }
   return (
     <section className="bound blockspace bio" id="library">
       <p className="cap">04 / Product library</p>
       <h2>Problems I’ve worked on</h2>
       <div className="filters">
-        {['All', 'Build', 'Platform', 'Scale', 'Lead'].map((x) => (
+        {libraryFilters.map((x) => (
           <button key={x} onClick={() => set(x)} aria-pressed={tag === x}>
-            {x} · {problems.filter((p) => x === 'All' || p[0] === x).length}
+            {x} · {problems.filter((p, i) => matches(x, p[0], i)).length}
           </button>
         ))}
       </div>
       {problems.map(([kind, org, q, a, outcome, url], i) =>
-        tag === 'All' || tag === kind ? (
-          <details key={q} id={'problem-' + i}>
+        matches(tag, kind, i) ? (
+          <details name="product-library" key={q} id={'problem-' + i}>
             <summary>
               <span className="cap">
                 {org} / {kind}
