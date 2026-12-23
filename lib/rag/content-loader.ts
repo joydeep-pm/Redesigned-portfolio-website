@@ -7,7 +7,7 @@ const directory: [RagSourceType, string, string, string][] = [
     'profile',
     '/',
     'Joydeep Sarkar',
-    'Joydeep Sarkar is a Senior Director leading product for M2P Fintech’s Core Lending Suite. His career spans engineering at Infosys, SME banking at SBI, IIM Bangalore, AdiFi, Finvolv, Paytm and M2P. Based in Bengaluru, he is interested in product leadership roles in AI, financial infrastructure and banking platforms across India, Southeast Asia and MENA.',
+    'Joydeep Sarkar is a Senior Director leading product for M2P Fintech’s Core Lending Suite. His career spans engineering at Infosys, SME banking at SBI, IIM Bangalore, AdiFi, Finvolv, Paytm and M2P. Based in Bengaluru, he is interested in conversations about AI, financial infrastructure and building products at scale across India, Southeast Asia and MENA.',
   ],
   [
     'profile',

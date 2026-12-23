@@ -1,3 +1,4 @@
+import { SiteNav } from './SiteNav';
 import type { ReactNode } from 'react';
 import { SAME_AS } from '@/lib/site';
 import { stories } from '@/lib/stories';
@@ -18,49 +19,14 @@ export function Frame({
         Skip to content
       </a>
       <ClickTracker />
-      <header className="rail bound">
-        <a href="/" className="wordmark">
-          Joydeep Sarkar<span>.</span>
-        </a>
-        {section ? (
-          <nav className="sectionLinks" aria-label="Portfolio">
-            {Object.entries({
-              '/': 'Home',
-              '/work': 'Work',
-              '/projects': 'Builds',
-              '/case-studies': 'Teardowns',
-              '/threads': 'Writing',
-            }).map(([path, name]) => (
-              <a
-                key={path}
-                href={path}
-                aria-current={path === '/' + section ? 'page' : undefined}
-              >
-                {name}
-              </a>
-            ))}
-          </nav>
-        ) : (
-          <nav aria-label="Portfolio">
-            <a href="/#work">Work</a>
-            <a href="/#scale">Scale</a>
-            <a href="/#markets">Markets</a>
-            <a href="/#leadership">Leadership</a>
-            <a href="/#builds">Builds</a>
-            <a href="/#about">About</a>
-          </nav>
-        )}
-        <a className="file" href="/resume.pdf">
-          Résumé <Download size={15} />
-        </a>
-      </header>
+      <SiteNav section={section} />
       <main id="main">{children}</main>
       <footer id="contact">
         <div className="bound">
           <p className="cap">Contact · Bengaluru, India</p>
           <h2>Let’s talk product.</h2>
           <p className="lead">
-            I’m open to product leadership roles in AI, financial infrastructure and banking platforms across India,
+            I’m interested in conversations about AI, financial infrastructure and building products at scale across India,
             Southeast Asia and MENA.
           </p>
           <div className="actions">
@@ -89,6 +55,12 @@ export function Frame({
             </a>
           </div>
         </div>
+        <nav className="bound footerLinks" aria-label="More from Joydeep">
+          <a href="/work">Work</a>
+          <a href="/projects">Builds</a>
+          <a href="/threads">Writing</a>
+          <a href="/case-studies">Teardowns</a>
+        </nav>
       </footer>
     </div>
   );

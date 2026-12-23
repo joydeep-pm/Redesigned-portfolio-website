@@ -9,7 +9,7 @@ import type { ChatResponseBody } from '@/lib/rag/types';
 const SESSION_PULSE_KEY = 'portfolio-chat-pulsed-v1';
 
 const defaultPrompts = [
-  'What kind of product leadership roles is Joydeep best suited for?',
+  'How does Joydeep develop product managers?',
   'Summarize Joydeep\'s fintech and lending experience.',
   'What RBI / lending infrastructure work has he done?',
   'Which projects show hands-on AI/automation experience?',
