@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-23T05:37:06.269Z",
+  "createdAt": "2026-12-23T14:09:09.803Z",
   "embeddingModel": "keyword-bm25",
   "dimensions": 0,
   "chunks": [
@@ -71,7 +71,7 @@
     },
     {
       "id": "work:checkout-credit::chunk-0",
-      "text": "At Finvolv, Joydeep led Aramex SMART in Saudi Arabia (KSA) and the United Arab Emirates (UAE). Eligibility was decided at checkout and proof of delivery created the loan. The case explains split shipments with an interactive example.",
+      "text": "Joydeep was Senior Functional Consultant at Finvolv from November 2019 to November 2021 and Lead Product Manager from December 2021 to October 2022. As Senior Functional Consultant he led Aramex SMART in Saudi Arabia (KSA) and the United Arab Emirates (UAE). Eligibility was decided at checkout and proof of delivery created the loan. The case explains split shipments with an interactive example.",
       "metadata": {
         "sourceType": "work",
         "slug": "checkout-credit",
