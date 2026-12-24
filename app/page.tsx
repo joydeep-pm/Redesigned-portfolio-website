@@ -91,7 +91,7 @@ export default function Home() {
       <Selected />
       <section className="forest" id="scale">
         <div className="bound blockspace">
-          <p className="cap">02 / Platform &amp; scale · M2P Fintech</p>
+          <p className="cap">M2P Fintech</p>
           <h2>What changes as a platform grows?</h2>
           <div className="duo">
             <div>
@@ -148,7 +148,6 @@ export default function Home() {
       <Library />
       <Leadership />
       <section id="builds" className="bound blockspace">
-        <p className="cap">06 / The workshop</p>
         <h2>What I build outside work</h2>
         <div className="duo">
           {builds.map(([slug, title, copy]) => (
@@ -171,7 +170,6 @@ export default function Home() {
       </section>
       <section className="bound duo blockspace bio" id="writing">
         <div>
-          <p className="cap">07 / Writing</p>
           <h2>Field notes</h2>
         </div>
         <div>
@@ -197,7 +195,6 @@ export default function Home() {
         </div>
       </section>
       <section className="bound blockspace bio" id="about">
-        <p className="cap">08 / About me</p>
         <h2>From branch banking to platforms</h2>
         <div className="track">
           {roles.map(([name, , year, role]) => (

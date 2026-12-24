@@ -14,41 +14,26 @@
 .tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 20px;
+  gap: 4px clamp(20px, 3vw, 44px);
+  border-bottom: 1px solid var(--rule);
 }
 .tabs button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  min-height: 44px;
-  border: 1px solid var(--rule);
-  border-radius: 32px;
-  padding: 10px 20px;
-  color: #faf7ee;
-  font-size: 15px;
+  min-height: 48px;
+  margin-bottom: -1px;
+  border-bottom: 3px solid transparent;
+  color: #c5d6ce;
+  font-size: 17px;
   font-weight: 700;
 }
-.tabs button span {
-  color: var(--gold);
-  font: 600 12px/1 var(--font-dm), sans-serif;
-  letter-spacing: .05em;
-}
-.tabs button:hover { border-color: var(--gold); }
+.tabs button:hover { color: #faf7ee; }
 .tabs button[aria-selected=true] {
-  background: var(--gold);
-  color: var(--ink);
   border-color: var(--gold);
+  color: #faf7ee;
 }
-.tabs button[aria-selected=true] span { color: inherit; }
 .panel {
-  background: #1d3936;
-  border: 1px solid #faf7ee33;
-  border-radius: 22px;
-  padding: clamp(22px, 3vw, 42px);
+  padding-top: clamp(28px, 3.2vw, 46px);
 }
-.panel h3 { margin: 12px 0; }
+.panel h3 { margin: 0 0 12px; }
 .belief {
   max-width: 76ch;
   font-size: clamp(17px, 1.45vw, 20px);
@@ -87,12 +72,9 @@
 @media (max-width: 960px) {
   .intro { flex-direction: column; align-items: flex-start; margin-bottom: 22px; }
   .intro p { max-width: 64ch; }
-  .tabs { gap: 8px; }
-  .tabs button { font-size: 14px; padding-inline: 13px; gap: 6px; }
 }
 @media (max-width: 720px) {
-  .tabs button { flex: 1 0 auto; padding-inline: 11px; }
-  .panel { padding: 22px 18px; border-radius: 16px; }
+  .tabs button { font-size: 16px; }
   .split { grid-template-columns: 1fr; margin: 20px 0; padding-top: 18px; font-size: 16px; }
   .split > div + div { padding-left: 0; border: 0; }
 }

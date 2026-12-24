@@ -117,7 +117,10 @@
 }
 .folio h2 {
   font-size: clamp(36px, 4vw, 58px);
-  margin: 12px 0 32px;
+  margin: 0 0 32px;
+}
+.folio .cap + h2 {
+  margin-top: 12px;
 }
 .folio .reading li {
   background: #c7e5d8;
@@ -368,24 +371,39 @@
 }
 .folio .filters {
   display: flex;
-  gap: 8px;
+  gap: 4px clamp(18px, 2.2vw, 30px);
   flex-wrap: wrap;
   margin: 20px 0;
 }
 .folio .filters button {
+  min-height: 44px;
+  border-bottom: 3px solid transparent;
+  font-size: 16px;
+  font-weight: 700;
+  color: #48605c;
+}
+.folio .filters button[aria-pressed='true'] {
+  border-color: #cb5827;
+  color: var(--ink);
+}
+.folio .forest .filters button {
+  color: #c5d6ce;
+}
+.folio .forest .filters button[aria-pressed='true'] {
+  border-color: var(--gold);
+  color: #faf7ee;
+}
+.folio .lab .filters {
+  gap: 8px;
+}
+.folio .lab .filters button {
   padding: 9px 15px;
   border: 1px solid var(--rule);
   border-radius: 40px;
-  font-size: 15px;
-  font-weight: 700;
 }
-.folio .filters button[aria-pressed='true'] {
+.folio .lab .filters button[aria-pressed='true'] {
   background: var(--ink);
   color: white;
-}
-.folio .forest .filters button[aria-pressed='true'] {
-  background: var(--gold);
-  color: var(--ink);
 }
 .folio .chart {
   aspect-ratio: 696/426;
@@ -542,7 +560,7 @@
     text-decoration-thickness: 2px;
   }
   .folio .filters button:hover {
-    border-color: currentColor;
+    color: inherit;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -671,10 +689,6 @@
   }
   .folio .reading {
     font-size: 17px;
-  }
-  .folio .filters button {
-    padding: 9px 12px;
-    font-size: 14px;
   }
   .folio footer {
     padding-bottom: 118px;
