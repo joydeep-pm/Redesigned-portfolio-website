@@ -2,6 +2,7 @@ import lens from '@/components/Lens.module.css';
 import Image from 'next/image';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { Leadership } from '@/components/Leadership';
+import { Milestones } from '@/components/CaseVisual';
 import { Frame, Selected, Motif } from '@/components/Portfolio';
 import { Library, Markets, Lifecycle } from '@/components/Explorers';
 import { HomeAsk } from '@/components/home/HomeAsk';
@@ -34,7 +35,6 @@ const screens: Record<string, string[]> = {
     'voice-journal/home-ios.png',
     'voice-journal/insights-ios.webp',
   ],
-  'milestone-perk-tracker': ['card-optimizer/how-it-works.webp'],
 };
 export default function Home() {
   return (
@@ -154,9 +154,9 @@ export default function Home() {
           {builds.map(([slug, title, copy]) => (
             <a key={slug} href={'/projects/' + slug}>
               <div className={'shot ' + slug}>
-                {screens[slug].map((src) => (
+                {screens[slug]?.map((src) => (
                   <img key={src} src={'/images/projects/' + src} alt="" loading="lazy" />
-                ))}
+                )) ?? <Milestones />}
               </div>
               <h3>
                 {title} <ArrowUpRight />
@@ -179,30 +179,16 @@ export default function Home() {
             .slice(0, 2)
             .map((t) => (
               <a
-                className="lineitem noteThumb"
+                className="lineitem"
                 href={t.externalUrl || '/threads'}
                 key={t.slug}
               >
-                <img
-                  width={108}
-                  height={72}
-                  loading="lazy"
-                  src={'/art/writing/' + t.slug + '.webp'}
-                  alt=""
-                />
                 <span>
                   {t.title} <ArrowUpRight />
                 </span>
               </a>
             ))}
-          <a className="lineitem noteThumb" id="teardowns" href="/case-studies">
-            <img
-              width={108}
-              height={57}
-              loading="lazy"
-              src="/art/sections/case-studies.webp"
-              alt=""
-            />
+          <a className="lineitem" id="teardowns" href="/case-studies">
             <span>Independent product teardowns →</span>
           </a>
           <a href="/threads" className="morelink">

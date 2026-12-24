@@ -42,6 +42,36 @@ function Invoice() {
   );
 }
 
+/* Spending against reward thresholds. No amounts: this shows the idea, not data. */
+export function Milestones() {
+  const cards = [
+    { y: 84, spent: 392, marks: [150, 290, 430] },
+    { y: 180, spent: 214, marks: [200, 430] },
+    { y: 276, spent: 96, marks: [130, 260, 345, 430] },
+  ];
+  return (
+    <svg viewBox="0 0 560 360" aria-hidden="true">
+      {cards.map(({ y, spent, marks }) => (
+        <g key={y}>
+          <rect x="65" y={y - 9} width="430" height="18" fill="#152c2b" opacity=".16" />
+          <rect x="65" y={y - 9} width={spent} height="18" fill="#152c2b" />
+          {marks.map((m) => (
+            <circle
+              key={m}
+              cx={65 + m}
+              cy={y}
+              r="17"
+              fill={m <= spent ? '#ffd36b' : '#e9a13b'}
+              stroke="#152c2b"
+              strokeWidth="4"
+            />
+          ))}
+        </g>
+      ))}
+    </svg>
+  );
+}
+
 export function CaseVisual({ i }: { i: number }) {
   return (
     <div className={`${styles.field} ${styles['f' + i]}`}>
