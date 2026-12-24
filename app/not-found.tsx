@@ -11,6 +11,7 @@ export default function NotFound() {
           </>
         }
         lead="This link may have moved. You can find the latest case studies in Work."
+        art={<div className="plate plate2" />}
       >
         <div className="actions">
           <a className="pill" href="/">

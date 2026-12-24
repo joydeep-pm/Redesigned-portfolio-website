@@ -1,7 +1,6 @@
 import type { ReactNode } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
-import { Frame } from '@/components/Portfolio';
-import { CaseVisual } from '@/components/CaseVisual';
+import { Frame, Illustration } from '@/components/Portfolio';
 import { MDXRemote } from 'next-mdx-remote/rsc';
 import remarkGfm from 'remark-gfm';
 import { Picture, Contents } from './Reader';
@@ -27,8 +26,21 @@ export function Edition({
     </Frame>
   );
 }
+export function Plate({ index }: { index: number }) {
+  return <div className={'plate plate' + index} aria-hidden="true" />;
+}
 export function StoryArt({ i }: { i: number }) {
-  return <CaseVisual i={i} />;
+  return i < 3 ? (
+    <Illustration i={i} />
+  ) : (
+    <img
+      className="mergeArt"
+      src="/art/work/unified-release.webp"
+      alt="Separate codebases feeding into a shared mainframe"
+      width={1024}
+      height={538}
+    />
+  );
 }
 export function Header({
   section,
@@ -60,7 +72,7 @@ export function Header({
         <p className="lead">{lead}</p>
         {children}
       </div>
-      {art}
+      {art ?? <Plate index={Object.keys(sections).indexOf(section)} />}
     </header>
   );
 }

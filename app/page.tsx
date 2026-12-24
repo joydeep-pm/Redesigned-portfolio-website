@@ -2,13 +2,11 @@ import lens from '@/components/Lens.module.css';
 import Image from 'next/image';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { Leadership } from '@/components/Leadership';
-import { BuildVisual } from '@/components/CaseVisual';
-import { Frame, Selected } from '@/components/Portfolio';
-import { Motif } from '@/components/Motif';
+import { Frame, Selected, Motif } from '@/components/Portfolio';
 import { Library, Markets, Lifecycle } from '@/components/Explorers';
 import { HomeAsk } from '@/components/home/HomeAsk';
 import { CHAT_ENABLED } from '@/lib/site';
-import { getAllThreads } from '@/lib/content';
+import { getAllProjects, getAllThreads } from '@/lib/content';
 
 const roles = [
   ['Infosys', 'infosys.png', '2009', 'Systems engineering'],
@@ -32,6 +30,7 @@ const builds = [
   ],
 ];
 export default function Home() {
+  const covers = new Map(getAllProjects().map((p) => [p.slug, p.thumbnail]));
   return (
     <Frame>
       <section className="intro bound">
@@ -86,7 +85,7 @@ export default function Home() {
       <Selected />
       <section className="forest" id="scale">
         <div className="bound blockspace">
-          <p className="cap">M2P Fintech</p>
+          <p className="cap">02 / Platform &amp; scale · M2P Fintech</p>
           <h2>What changes as a platform grows?</h2>
           <div className="duo">
             <div>
@@ -143,11 +142,20 @@ export default function Home() {
       <Library />
       <Leadership />
       <section id="builds" className="bound blockspace">
+        <p className="cap">06 / The workshop</p>
         <h2>What I build outside work</h2>
         <div className="duo">
           {builds.map(([slug, title, copy]) => (
             <a key={slug} href={'/projects/' + slug}>
-              <BuildVisual slug={slug} />
+              <div className="shot">
+                <img
+                  src={covers.get(slug)}
+                  alt=""
+                  width={1024}
+                  height={512}
+                  loading="lazy"
+                />
+              </div>
               <h3>
                 {title} <ArrowUpRight />
               </h3>
@@ -161,6 +169,7 @@ export default function Home() {
       </section>
       <section className="bound duo blockspace bio" id="writing">
         <div>
+          <p className="cap">07 / Writing</p>
           <h2>Field notes</h2>
         </div>
         <div>
@@ -168,16 +177,30 @@ export default function Home() {
             .slice(0, 2)
             .map((t) => (
               <a
-                className="lineitem"
+                className="lineitem noteThumb"
                 href={t.externalUrl || '/threads'}
                 key={t.slug}
               >
+                <img
+                  width={108}
+                  height={72}
+                  loading="lazy"
+                  src={'/art/writing/' + t.slug + '.webp'}
+                  alt=""
+                />
                 <span>
                   {t.title} <ArrowUpRight />
                 </span>
               </a>
             ))}
-          <a className="lineitem" id="teardowns" href="/case-studies">
+          <a className="lineitem noteThumb" id="teardowns" href="/case-studies">
+            <img
+              width={108}
+              height={57}
+              loading="lazy"
+              src="/art/sections/case-studies.webp"
+              alt=""
+            />
             <span>Independent product teardowns →</span>
           </a>
           <a href="/threads" className="morelink">
@@ -186,6 +209,7 @@ export default function Home() {
         </div>
       </section>
       <section className="bound blockspace bio" id="about">
+        <p className="cap">08 / About me</p>
         <h2>From branch banking to platforms</h2>
         <div className="track">
           {roles.map(([name, , year, role]) => (

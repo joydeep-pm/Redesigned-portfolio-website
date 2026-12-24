@@ -47,6 +47,13 @@ export default function Teardowns() {
         </p>
         {studies().map((s, i) => (
           <a className="indexRow" key={s.slug} href={'/case-studies/' + s.slug}>
+            <img
+              src={s.thumbnail}
+              alt=""
+              width={768}
+              height={512}
+              loading="lazy"
+            />
             <div>
               <span className="cap">
                 0{i + 1} / {s.company}

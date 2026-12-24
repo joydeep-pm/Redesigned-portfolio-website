@@ -117,10 +117,7 @@
 }
 .folio h2 {
   font-size: clamp(36px, 4vw, 58px);
-  margin: 0 0 32px;
-}
-.folio .cap + h2 {
-  margin-top: 12px;
+  margin: 12px 0 32px;
 }
 .folio .reading li {
   background: #c7e5d8;
@@ -260,11 +257,12 @@
   color: var(--teal);
   background: none;
 }
-.folio a svg {
+.folio a svg:not(.badge svg) {
   display: inline-block;
   vertical-align: middle;
 }
 .folio figure,
+.folio .etch,
 .folio .logorow {
   mix-blend-mode: multiply;
 }
@@ -295,13 +293,31 @@
   padding: 58px 0;
   border-top: 1px solid var(--rule);
 }
-.folio .chapter:nth-of-type(even) > :last-child {
+.folio .chapter:nth-of-type(even) .etch {
   grid-row: 1;
   grid-column: 1;
 }
 .folio .chapter h3 {
-  margin: 14px 0 14px;
+  margin: 22px 0 14px;
   font-size: clamp(34px, 3.55vw, 52px);
+}
+.folio .badge {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.folio .badge svg {
+  width: 70px;
+  flex: none;
+  border-radius: 8px;
+  padding: 6px;
+  background: #bfdfd0;
+}
+.folio .chapter:nth-of-type(2) .badge svg {
+  background: #d3e5f0;
+}
+.folio .chapter:nth-of-type(3) .badge svg {
+  background: #ffe2b5;
 }
 .folio .result {
   display: flex;
@@ -315,6 +331,21 @@
   font: 700 30px/1.1 var(--font-display);
   letter-spacing: -0.04em;
   color: var(--teal);
+}
+.folio .etch {
+  width: 100%;
+  aspect-ratio: 2;
+  background: url('/art/cases.webp') center top/100% auto no-repeat;
+}
+.folio .etch1 {
+  background-position: center center;
+}
+.folio .etch2 {
+  background-position: center bottom;
+}
+.folio .reading .etch {
+  margin: 32px auto 0;
+  max-width: 600px;
 }
 .folio .converge {
   display: grid;
@@ -355,39 +386,24 @@
 }
 .folio .filters {
   display: flex;
-  gap: 8px clamp(18px, 2.2vw, 30px);
+  gap: 8px;
   flex-wrap: wrap;
   margin: 20px 0;
 }
 .folio .filters button {
-  min-height: 44px;
-  border-bottom: 3px solid var(--rule);
-  font-size: 16px;
-  font-weight: 700;
-  color: #48605c;
-}
-.folio .filters button[aria-pressed='true'] {
-  border-color: #cb5827;
-  color: var(--ink);
-}
-.folio .forest .filters button {
-  color: #c5d6ce;
-}
-.folio .forest .filters button[aria-pressed='true'] {
-  border-color: var(--gold);
-  color: #faf7ee;
-}
-.folio .lab .filters {
-  gap: 8px;
-}
-.folio .lab .filters button {
   padding: 9px 15px;
   border: 1px solid var(--rule);
   border-radius: 40px;
+  font-size: 15px;
+  font-weight: 700;
 }
-.folio .lab .filters button[aria-pressed='true'] {
+.folio .filters button[aria-pressed='true'] {
   background: var(--ink);
   color: white;
+}
+.folio .forest .filters button[aria-pressed='true'] {
+  background: var(--gold);
+  color: var(--ink);
 }
 .folio .chart {
   aspect-ratio: 696/426;
@@ -427,8 +443,20 @@
 .folio .answer a {
   text-decoration: underline;
 }
+.folio .shot {
+  aspect-ratio: 2;
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  margin-bottom: 24px;
+  mix-blend-mode: multiply;
+}
+.folio .shot img {
+  width: 100%;
+  filter: brightness(1.075);
+  object-fit: contain;
+}
 .folio #builds h3 {
-  margin-top: 24px;
   margin-bottom: 14px;
 }
 .folio #builds .morelink {
@@ -515,10 +543,16 @@
     text-decoration-thickness: 2px;
   }
   .folio .filters button:hover {
-    color: inherit;
+    border-color: currentColor;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
+  .folio .chapter .etch {
+    transition: transform 0.4s;
+  }
+  .folio .chapter:hover .etch {
+    transform: translateY(-6px);
+  }
   .folio .converge path {
     stroke-dasharray: 360;
     animation: trace 1.3s ease-out both;
@@ -625,8 +659,8 @@
     gap: 22px;
     padding: 32px 0;
   }
-  .folio .chapter > :last-child {
-    width: 100%;
+  .folio .chapter .etch {
+    max-width: 440px;
   }
   .folio #library summary {
     grid-template-columns: 1fr 20px;
@@ -645,6 +679,10 @@
   .folio .reading {
     font-size: 17px;
   }
+  .folio .filters button {
+    padding: 9px 12px;
+    font-size: 14px;
+  }
   .folio footer {
     padding-bottom: 118px;
   }
@@ -654,7 +692,8 @@
     scroll-behavior: auto;
   }
 }
-.folio figure img {
+.folio figure img,
+.folio .etch {
   filter: brightness(1.075);
 }
 .folio .intro h1 em {
@@ -713,6 +752,19 @@
   .folio .intro h1 {
     font-size: 10.3vw;
   }
+}
+
+.folio .lineitem.noteThumb {
+  display: grid;
+  grid-template-columns: clamp(78px, 8vw, 108px) 1fr;
+  gap: 18px;
+  align-items: center;
+}
+.folio .noteThumb img {
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+  filter: brightness(1.075);
 }
 
 .folio .siteRail {

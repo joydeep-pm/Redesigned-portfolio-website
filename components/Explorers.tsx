@@ -195,6 +195,7 @@ export function Markets() {
   const m = markets[active];
   return (
     <section className="bound blockspace" id="markets">
+      <p className="cap">03 / Markets</p>
       <h2>Eight markets, two product teams</h2>
       <div className="duo maprow">
         <div
@@ -286,6 +287,7 @@ export function Library() {
   }
   return (
     <section className="bound blockspace bio" id="library">
+      <p className="cap">04 / Product library</p>
       <h2>Problems I’ve worked on</h2>
       <div className="filters">
         {libraryFilters.map((x) => (

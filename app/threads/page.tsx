@@ -67,15 +67,22 @@ export default function ThreadsPage() {
         <p className="cap">Published on LinkedIn</p>
         {threads.map((t, i) => (
           <article className="noteRow" key={t.slug}>
-            <div className="cap">
-              {new Date(t.publishedAt).toLocaleDateString('en-US', {
-                month: 'long',
-                year: 'numeric',
-                timeZone: 'UTC',
-              })}{' '}
-              · {t.readingTime} min
-            </div>
+            <img
+              src={'/art/writing/' + t.slug + '.webp'}
+              width={768}
+              height={512}
+              alt=""
+              loading="lazy"
+            />
             <div>
+              <div className="cap">
+                {new Date(t.publishedAt).toLocaleDateString('en-US', {
+                  month: 'long',
+                  year: 'numeric',
+                  timeZone: 'UTC',
+                })}{' '}
+                · {t.readingTime} min
+              </div>
               <h2>
                 <a
                   href={t.externalUrl}

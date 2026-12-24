@@ -51,6 +51,7 @@ export default function Work() {
         </div>
       </Header>
       <section className="bound stack" id="decisions">
+        <p className="cap">01 / Selected work</p>
         <h2>Four product decisions</h2>
         <div className="casegrid">
           {stories.map((s, i) => (
@@ -73,6 +74,7 @@ export default function Work() {
         </div>
       </section>
       <section id="timeline" className="bound stack">
+        <p className="cap">02 / Experience & education</p>
         <h2>Career timeline</h2>
         {roles.map((r, i) => (
           <details className="role" key={r.slug} open={i === 0}>

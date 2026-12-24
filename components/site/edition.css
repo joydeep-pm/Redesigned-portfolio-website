@@ -42,14 +42,37 @@
     serif;
   background: none;
 }
+.ed .plate,
+.ed .etch,
 .ed .productArt {
   mix-blend-mode: multiply;
 }
-.ed .walkthroughArt {
+.ed .plate {
+  width: 100%;
+  aspect-ratio: 1.5;
+  background: url('/art/sections.webp') left top / 200% auto no-repeat;
+  filter: brightness(1.065);
+}
+.ed .plate1 {
+  background-position: right top;
+}
+.ed .plate2 {
+  background-position: left bottom;
+}
+.ed .plate3 {
+  background-position: right bottom;
+}
+.ed .mergeArt,
+.ed .walkthroughArt,
+.ed .noteRow img {
   width: 100%;
   height: auto;
   mix-blend-mode: multiply;
   filter: brightness(1.075);
+}
+.ed .mergeArt {
+  aspect-ratio: 2;
+  object-fit: contain;
 }
 .ed .studyArt .picture > button > img {
   filter: brightness(1.075);
@@ -114,14 +137,9 @@
 .ed .casegrid > a:nth-child(4) {
   background: #f5efd5;
 }
-.ed .casegrid > a {
-  overflow: hidden;
-}
-.ed .casegrid > a > div:first-child {
-  --pad: clamp(20px, 2.5vw, 38px);
-  width: calc(100% + 2 * var(--pad));
-  margin: calc(-1 * var(--pad)) calc(-1 * var(--pad)) 28px;
-  border-radius: 0;
+.ed .casegrid :is(.etch, .mergeArt) {
+  margin-bottom: 32px;
+  width: 100%;
 }
 .ed .casegrid h3,
 .ed .indexRow h3 {
@@ -154,10 +172,16 @@
   filter: brightness(1.075);
 }
 .ed .indexRow {
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: 26% minmax(0, 1fr) auto;
   gap: 5%;
   padding: 40px 0;
   border-bottom: 1px solid var(--rule);
+}
+.ed .indexRow > img {
+  mix-blend-mode: multiply;
+  filter: brightness(1.08);
+  width: 100%;
+  border-radius: 10px;
 }
 .ed .indexRow:last-child {
   border: 0;
@@ -476,7 +500,7 @@ dialog.edViewer button:focus-visible {
 }
 .ed .noteRow {
   grid-template-columns: 27% minmax(0, 740px);
-  align-items: baseline;
+  align-items: center;
   padding: 50px 0;
   border-bottom: 1px solid var(--rule);
 }
@@ -546,9 +570,16 @@ dialog.edViewer button:focus-visible {
     width: 100%;
     margin: auto;
   }
+  .ed .edHead > .plate {
+    max-width: 320px;
+  }
   .ed .indexRow {
     position: relative;
     padding-block: 33px;
+  }
+  .ed .indexRow > img {
+    width: 70%;
+    max-width: 300px;
   }
   .ed .indexRow > svg {
     position: absolute;
@@ -624,24 +655,5 @@ dialog.edViewer button:focus-visible {
 @media (max-width: 780px) {
   .ed .noteRow img {
     max-width: 260px;
-  }
-}
-
-.ed .edHead:not(:has(> :nth-child(2))) {
-  grid-template-columns: minmax(0, 1fr);
-  min-height: 0;
-}
-@media (min-width: 781px) {
-  .ed .indexRow > div {
-    display: grid;
-    grid-template-columns: 26% minmax(0, 1fr);
-    column-gap: 5%;
-    align-items: baseline;
-  }
-  .ed .indexRow > div > :not(.cap) {
-    grid-column: 2;
-  }
-  .ed .indexRow h3 {
-    margin-top: 0;
   }
 }
