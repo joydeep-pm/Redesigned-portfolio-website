@@ -4,6 +4,7 @@ import { SAME_AS } from '@/lib/site';
 import { stories } from '@/lib/stories';
 import { ArrowUpRight, ArrowRight, Download } from 'lucide-react';
 import { ClickTracker } from './ClickTracker';
+import { CaseVisual } from './CaseVisual';
 import './portfolio.css';
 
 export function Frame({
@@ -139,7 +140,7 @@ export function Selected() {
               Read the case <ArrowRight size={16} />
             </span>
           </div>
-          <Illustration i={i} />
+          <CaseVisual i={i} />
         </a>
       ))}
     </section>

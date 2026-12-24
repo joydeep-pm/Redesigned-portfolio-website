@@ -293,7 +293,7 @@
   padding: 58px 0;
   border-top: 1px solid var(--rule);
 }
-.folio .chapter:nth-of-type(even) .etch {
+.folio .chapter:nth-of-type(even) > :last-child {
   grid-row: 1;
   grid-column: 1;
 }
@@ -547,12 +547,6 @@
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .folio .chapter .etch {
-    transition: transform 0.4s;
-  }
-  .folio .chapter:hover .etch {
-    transform: translateY(-6px);
-  }
   .folio .converge path {
     stroke-dasharray: 360;
     animation: trace 1.3s ease-out both;
@@ -659,8 +653,8 @@
     gap: 22px;
     padding: 32px 0;
   }
-  .folio .chapter .etch {
-    max-width: 440px;
+  .folio .chapter > :last-child {
+    width: 100%;
   }
   .folio #library summary {
     grid-template-columns: 1fr 20px;
