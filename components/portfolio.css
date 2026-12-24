@@ -433,11 +433,11 @@
 }
 .folio .shot.voice-journal {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 1fr 1fr;
   align-items: start;
-  gap: 4%;
-  padding: 7% 7% 0;
-  background: #cfdcae;
+  gap: 6%;
+  padding: 8% 17% 0;
+  background: #55702f;
 }
 .folio .voice-journal img {
   width: 100%;
@@ -445,12 +445,14 @@
   border-radius: 10px;
 }
 .folio .voice-journal img:nth-child(2) {
-  margin-top: 22%;
+  margin-top: 26%;
 }
 .folio .milestone-perk-tracker img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transform: scale(2.05);
+  transform-origin: 88% 52%;
 }
 .folio #builds h3 {
   margin-bottom: 14px;

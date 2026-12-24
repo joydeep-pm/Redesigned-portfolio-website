@@ -32,10 +32,9 @@ const builds = [
 const screens: Record<string, string[]> = {
   'voice-journal': [
     'voice-journal/home-ios.png',
-    'voice-journal/entry-detail-ios.webp',
     'voice-journal/insights-ios.webp',
   ],
-  'milestone-perk-tracker': ['card-optimizer/hero.webp'],
+  'milestone-perk-tracker': ['card-optimizer/how-it-works.webp'],
 };
 export default function Home() {
   return (
