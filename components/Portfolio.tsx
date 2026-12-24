@@ -119,7 +119,6 @@ export function Illustration({ i }: { i: number }) {
 export function Selected() {
   return (
     <section id="work" className="bound blockspace">
-      <p className="cap">01 / Selected work</p>
       <h2>Decisions behind the products</h2>
       {stories.slice(0, 3).map((s, i) => (
         <a className="chapter" key={s.slug} href={'/work/' + s.slug}>

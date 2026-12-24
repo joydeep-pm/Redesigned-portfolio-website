@@ -73,7 +73,6 @@ export function Leadership() {
   return (
     <section id="leadership" className="forest" aria-labelledby="principles-title">
       <div className="bound blockspace">
-        <p className="cap">05 / How I lead</p>
         <div className={styles.intro}>
           <h2 id="principles-title">Operating <em>principles.</em></h2>
           <p>Five principles I come back to when I review a design, commit to a roadmap, coach a PM or build something myself.</p>
@@ -84,14 +83,13 @@ export function Leadership() {
               role="tab" aria-selected={active === i} aria-controls={'principle-' + i}
               tabIndex={active === i ? 0 : -1}
               onClick={() => setActive(i)} onKeyDown={event => navigate(event, i)}>
-              <span aria-hidden="true">0{i + 1}</span>{label}
+              {label}
             </button>
           ))}
         </div>
         {principles.map((p, i) => (
           <div className={styles.panel} key={p.label} id={'principle-' + i}
             role="tabpanel" aria-labelledby={'principle-tab-' + i} hidden={active !== i} tabIndex={0}>
-            <p className="cap">Principle 0{i + 1} / 05</p>
             <h3>{p.title}</h3>
             <p className={styles.belief}>{p.belief}</p>
             <div className={styles.split}>
