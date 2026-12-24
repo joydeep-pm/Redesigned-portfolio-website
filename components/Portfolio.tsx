@@ -57,6 +57,7 @@ export function Frame({
         </div>
         <nav className="bound footerLinks" aria-label="More from Joydeep">
           <a href="/work">Work</a>
+          <a href="/problems">Problems</a>
           <a href="/projects">Builds</a>
           <a href="/threads">Writing</a>
           <a href="/case-studies">Teardowns</a>
@@ -138,6 +139,9 @@ export function Selected() {
           <Illustration i={i} />
         </a>
       ))}
+      <a className="morelink" href="/problems">
+        Problems I’ve worked on →
+      </a>
     </section>
   );
 }

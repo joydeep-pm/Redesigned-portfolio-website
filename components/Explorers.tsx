@@ -254,10 +254,10 @@ export function Markets() {
 
 // Stable problem IDs, one per category, complement the selected cases above.
 const highlights = [3, 5, 9, 11];
-const libraryFilters = ['Highlights', 'Build', 'Platform', 'Scale', 'Lead', 'All'];
+const libraryFilters = ['All', 'Highlights', 'Build', 'Platform', 'Scale', 'Lead'];
 
 export function Library() {
-  const [tag, set] = useState('Highlights');
+  const [tag, set] = useState('All');
   const [target, setTarget] = useState<number | null>(null);
   useEffect(() => {
     const show = () => {
@@ -285,8 +285,7 @@ export function Library() {
     return filter === 'Highlights' ? highlights.includes(i) : filter === 'All' || filter === kind;
   }
   return (
-    <section className="bound blockspace bio" id="library">
-      <h2>Problems I’ve worked on</h2>
+    <>
       <div className="filters">
         {libraryFilters.map((x) => (
           <button key={x} onClick={() => set(x)} aria-pressed={tag === x}>
@@ -313,7 +312,7 @@ export function Library() {
           </details>
         ) : null,
       )}
-    </section>
+    </>
   );
 }
 
@@ -337,7 +336,7 @@ export function Lifecycle() {
           </button>
         ))}
       </div>
-      <a aria-live="polite" href={'#problem-' + cycle[i][2]}>
+      <a aria-live="polite" href={'/problems#problem-' + cycle[i][2]}>
         {cycle[i][1]} →
       </a>
     </div>

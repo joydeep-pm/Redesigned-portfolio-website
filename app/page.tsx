@@ -2,7 +2,7 @@ import Image from 'next/image';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { Leadership } from '@/components/Leadership';
 import { Frame, Selected, Motif } from '@/components/Portfolio';
-import { Library, Markets, Lifecycle } from '@/components/Explorers';
+import { Markets, Lifecycle } from '@/components/Explorers';
 import { HomeAsk } from '@/components/home/HomeAsk';
 import { CHAT_ENABLED } from '@/lib/site';
 import { getAllProjects, getAllThreads } from '@/lib/content';
@@ -126,7 +126,6 @@ export default function Home() {
         </div>
       </section>
       <Markets />
-      <Library />
       <Leadership />
       <section id="builds" className="bound blockspace">
         <h2>What I build outside work</h2>

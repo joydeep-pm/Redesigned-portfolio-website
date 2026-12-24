@@ -54,8 +54,8 @@ const directory: [RagSourceType, string, string, string][] = [
   [
     'project',
     '/projects/milestone-perk-tracker',
-    'Milestone and Perk Tracker',
-    'A personal fintech app tracks spending milestones and card benefits on device.',
+    'Card Optimizer',
+    'An Android app and website, built with AI, that compare the credit cards a person already owns and track spending milestones. The ranking is a calculation. Formerly called Milestone and Perk Tracker.',
   ],
   [
     'project',

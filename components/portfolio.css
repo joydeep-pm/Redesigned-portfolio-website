@@ -856,3 +856,13 @@
 .folio .noteThumb span {
   text-wrap: balance;
 }
+
+.folio #library h1 {
+  font-size: clamp(44px, 5.65vw, 80px);
+  margin: 26px 0 30px;
+}
+.folio .libraryBack {
+  margin: 0;
+  border: 0;
+  font-size: 15px;
+}

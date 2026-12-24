@@ -1,6 +1,6 @@
 ---
 title: "Card Optimizer"
-description: "Secure, Local-First Fintech Android App + Marketing Website for Credit Card Optimization"
+description: "An Android app and website that compare the credit cards you already own, built with AI"
 status: active
 tech: ["React Native", "Expo", "SQLite", "Cursor", "Claude Code", "Lovable", "React 19", "Vite", "Three.js", "Framer Motion"]
 demoUrl: https://optimizer-website-seven.vercel.app/
@@ -25,6 +25,10 @@ A fully local, privacy-first Android app that:
 - Tracks spend progress toward 1L/2L/5L milestone bonuses
 - Recommends the optimal card for any transaction in under 200ms
 - Stores everything on-device with zero cloud dependency
+
+## 🤖 How I used AI
+
+I built Card Optimizer with AI: Lovable for the first screens, Cursor for the database and search, and Claude Code for the refactoring and Android builds. AI doesn't pick the card. The ranking is a calculation you can check.
 
 ## 🛠️ The 6-Phase Build Journey
 
@@ -76,17 +80,17 @@ A fully local, privacy-first Android app that:
 - Sub-200ms transaction recommendations
 - Zero privacy compromise
 
-### 🌐 Phase 6: The Marketing Website (React 19 + Three.js)
-**Goal:** Build a premium marketing site to showcase the app
+### 🌐 Phase 6: The Website (React 19 + Three.js)
+**Goal:** Let people compare their own cards without installing the app
 
-- **React 19 + Vite:** Modern SPA with blazing-fast HMR and build times
-- **Three.js 3D Card Carousel:** Interactive rotating credit card models as the hero section
-- **Framer Motion:** Scroll-triggered animations, page transitions, and micro-interactions
-- **Lenis Smooth Scroll:** Buttery smooth scrolling experience across all sections
-- **Waitlist Form:** Email capture with validation for early access signups
-- **Responsive Design:** Pixel-perfect across mobile, tablet, and desktop
+- Search a catalogue of 247 cards, or add your own. 73 of them have an estimated reward rate.
+- Enter an amount and how you're paying. The site ranks your top three cards after fees, caps and exclusions.
+- See whether one purchase crosses a reward or fee-waiver threshold.
+- The wallet is saved in the browser. No card numbers, SMS access or bank login.
 
-**Outcome:** A visually striking landing page that matches the premium feel of the app itself—deployed on Vercel at [optimizer-website-seven.vercel.app](https://optimizer-website-seven.vercel.app/)
+**What it doesn't do yet:** reward rates are estimates from February 2026, no live bank or merchant offers are connected, and it doesn't sync with the Android app. The app is in private beta, with registration closed.
+
+Try it at [optimizer-website-seven.vercel.app](https://optimizer-website-seven.vercel.app/).
 
 ![Card Optimizer home page, with six credit cards fanned out below the headline](/images/projects/card-optimizer/home-dec-2026.webp)
 
@@ -100,7 +104,7 @@ A fully local, privacy-first Android app that:
 | 💾 Storage | SQLite (Local-First) |
 | 🔐 Security | SQLCipher-ready, Biometric Auth hooks |
 | ⚡ Logic | Custom ERR Algorithm |
-| 🌐 Marketing Website | React 19, Vite, Three.js, Framer Motion, Lenis |
+| 🌐 Website | React 19, Vite, Three.js, Framer Motion, Lenis |
 | 🔧 Dev Pipeline | Lovable → GitHub → Cursor → Warp → Claude Code |
 
 ## 🎯 Key Features

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-23T14:09:09.803Z",
+  "createdAt": "2026-12-24T20:39:41.740Z",
   "embeddingModel": "keyword-bm25",
   "dimensions": 0,
   "chunks": [
@@ -110,14 +110,14 @@
     },
     {
       "id": "project:milestone-perk-tracker::chunk-0",
-      "text": "A personal fintech app tracks spending milestones and card benefits on device.",
+      "text": "An Android app and website, built with AI, that compare the credit cards a person already owns and track spending milestones. The ranking is a calculation. Formerly called Milestone and Perk Tracker.",
       "metadata": {
         "sourceType": "project",
         "slug": "milestone-perk-tracker",
-        "title": "Milestone and Perk Tracker",
+        "title": "Card Optimizer",
         "href": "/projects/milestone-perk-tracker",
         "tags": [
-          "Milestone and Perk Tracker"
+          "Card Optimizer"
         ]
       }
     },
