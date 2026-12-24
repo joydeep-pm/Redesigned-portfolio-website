@@ -27,9 +27,6 @@ export function Edition({
     </Frame>
   );
 }
-export function Plate({ index }: { index: number }) {
-  return <div className={'plate plate' + index} aria-hidden="true" />;
-}
 export function StoryArt({ i }: { i: number }) {
   return <CaseVisual i={i} />;
 }
@@ -63,7 +60,7 @@ export function Header({
         <p className="lead">{lead}</p>
         {children}
       </div>
-      {art ?? <Plate index={Object.keys(sections).indexOf(section)} />}
+      {art}
     </header>
   );
 }

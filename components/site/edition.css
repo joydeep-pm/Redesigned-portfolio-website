@@ -42,24 +42,8 @@
     serif;
   background: none;
 }
-.ed .plate,
 .ed .productArt {
   mix-blend-mode: multiply;
-}
-.ed .plate {
-  width: 100%;
-  aspect-ratio: 1.5;
-  background: url('/art/sections.webp') left top / 200% auto no-repeat;
-  filter: brightness(1.065);
-}
-.ed .plate1 {
-  background-position: right top;
-}
-.ed .plate2 {
-  background-position: left bottom;
-}
-.ed .plate3 {
-  background-position: right bottom;
 }
 .ed .walkthroughArt {
   width: 100%;
@@ -170,16 +154,10 @@
   filter: brightness(1.075);
 }
 .ed .indexRow {
-  grid-template-columns: 26% minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   gap: 5%;
   padding: 40px 0;
   border-bottom: 1px solid var(--rule);
-}
-.ed .indexRow > img {
-  mix-blend-mode: multiply;
-  filter: brightness(1.08);
-  width: 100%;
-  border-radius: 10px;
 }
 .ed .indexRow:last-child {
   border: 0;
@@ -568,16 +546,9 @@ dialog.edViewer button:focus-visible {
     width: 100%;
     margin: auto;
   }
-  .ed .edHead > .plate {
-    max-width: 320px;
-  }
   .ed .indexRow {
     position: relative;
     padding-block: 33px;
-  }
-  .ed .indexRow > img {
-    width: 70%;
-    max-width: 300px;
   }
   .ed .indexRow > svg {
     position: absolute;
@@ -653,5 +624,24 @@ dialog.edViewer button:focus-visible {
 @media (max-width: 780px) {
   .ed .noteRow img {
     max-width: 260px;
+  }
+}
+
+.ed .edHead:not(:has(> :nth-child(2))) {
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 0;
+}
+@media (min-width: 781px) {
+  .ed .indexRow > div {
+    display: grid;
+    grid-template-columns: 26% minmax(0, 1fr);
+    column-gap: 5%;
+    align-items: baseline;
+  }
+  .ed .indexRow > div > :not(.cap) {
+    grid-column: 2;
+  }
+  .ed .indexRow h3 {
+    margin-top: 0;
   }
 }
