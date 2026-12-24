@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
-import { Frame, Illustration } from '@/components/Portfolio';
+import { Frame } from '@/components/Portfolio';
+import { CaseVisual } from '@/components/CaseVisual';
 import { MDXRemote } from 'next-mdx-remote/rsc';
 import remarkGfm from 'remark-gfm';
 import { Picture, Contents } from './Reader';
@@ -31,7 +32,7 @@ export function Plate({ index }: { index: number }) {
 }
 export function StoryArt({ i }: { i: number }) {
   return i < 3 ? (
-    <Illustration i={i} />
+    <CaseVisual i={i} />
   ) : (
     <img
       className="mergeArt"
