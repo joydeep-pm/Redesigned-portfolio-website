@@ -1,4 +1,3 @@
-import lens from '@/components/Lens.module.css';
 import Image from 'next/image';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { Leadership } from '@/components/Leadership';
@@ -16,18 +15,6 @@ const roles = [
   ['Finvolv', 'finvolv.jpg', '2019', 'Embedded credit'],
   ['Paytm', 'paytm.png', '2022', 'Consumer lending'],
   ['M2P Fintech', 'm2p.png', '2024', 'Platform leadership'],
-];
-const builds = [
-  [
-    'voice-journal',
-    'Voice Journal',
-    'I wanted recording to feel instant, even when transcription was slow. The app saves a local copy and queues AI summaries in the background.',
-  ],
-  [
-    'milestone-perk-tracker',
-    'Milestone & Perk Tracker',
-    'Which card gets me closer to a benefit? I built an on-device tracker for spending thresholds and reward milestones.',
-  ],
 ];
 export default function Home() {
   const covers = new Map(getAllProjects().map((p) => [p.slug, p.thumbnail]));
@@ -143,25 +130,39 @@ export default function Home() {
       <Leadership />
       <section id="builds" className="bound blockspace">
         <h2>What I build outside work</h2>
-        <div className="duo">
-          {builds.map(([slug, title, copy]) => (
-            <a key={slug} href={'/projects/' + slug}>
-              <div className="shot">
-                <img
-                  src={covers.get(slug)}
-                  alt=""
-                  width={1024}
-                  height={512}
-                  loading="lazy"
-                />
-              </div>
-              <h3>
-                {title} <ArrowUpRight />
-              </h3>
-              <p>{copy}</p>
-            </a>
-          ))}
+        <div className="flagship">
+          <a className="shot" href="/projects/milestone-perk-tracker" tabIndex={-1} aria-hidden="true">
+            <img src={covers.get('milestone-perk-tracker')} alt="" width={1024} height={512} loading="lazy" />
+          </a>
+          <div>
+            <h3>Card Optimizer</h3>
+            <p className="lead">
+              Which card gets me closer to a benefit? I built an on-device
+              tracker for spending thresholds and reward milestones.
+            </p>
+            <div className="actions">
+              <a className="pill" href="https://optimizer-website-seven.vercel.app/">
+                Try it live <ArrowUpRight size={18} />
+              </a>
+              <a href="/projects/milestone-perk-tracker">How I built it →</a>
+            </div>
+          </div>
         </div>
+        <a className="second" href="/projects/voice-journal">
+          <div className="shot">
+            <img src={covers.get('voice-journal')} alt="" width={1024} height={512} loading="lazy" />
+          </div>
+          <div>
+            <h3>
+              Voice Journal <ArrowUpRight />
+            </h3>
+            <p>
+              I wanted recording to feel instant, even when transcription was
+              slow. The app saves a local copy and queues AI summaries in the
+              background.
+            </p>
+          </div>
+        </a>
         <a href="/projects" className="morelink">
           All projects →
         </a>
@@ -233,28 +234,6 @@ export default function Home() {
             {CHAT_ENABLED ? <HomeAsk /> : <a href="#contact">Get in touch →</a>}
           </div>
         </div>
-        <section className={lens.lens} aria-labelledby="behind-the-lens">
-          <div>
-            <h3 id="behind-the-lens">Behind the lens</h3>
-            <p>
-              I used to photograph birds with my DSLR. I also tried my hand
-              at macro photography. That’s how the beetle got in here.
-            </p>
-            <a className="morelink" href="https://photos.app.goo.gl/8hTMEriu6So2Wqf79">
-              View more photographs ↗
-            </a>
-          </div>
-          <div className={lens.photos}>
-            <Image src="/images/lens/hover.webp" width={1119} height={612}
-              alt="A pied kingfisher hovering against a pale sky" unoptimized loading="lazy" />
-            <Image src="/images/lens/bee-eater.webp" width={480} height={354}
-              alt="A green bee-eater perched on a curved branch" unoptimized loading="lazy" />
-            <Image src="/images/lens/catch.webp" width={480} height={278}
-              alt="A kingfisher holding a fish in its beak" unoptimized loading="lazy" />
-            <Image src="/images/lens/beetle.webp" width={480} height={327}
-              alt="A metallic blue and gold beetle on a leaf" unoptimized loading="lazy" />
-          </div>
-        </section>
       </section>
     </Frame>
   );

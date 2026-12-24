@@ -123,12 +123,9 @@ export function Selected() {
       {stories.slice(0, 3).map((s, i) => (
         <a className="chapter" key={s.slug} href={'/work/' + s.slug}>
           <div>
-            <div className="badge">
-              <Motif i={i} />
-              <span className="cap">
-                {s.company} · {s.theme}
-              </span>
-            </div>
+            <p className="cap">
+              {s.company} · {s.theme}
+            </p>
             <h3>{s.title}</h3>
             <p>{s.brief}</p>
             <div className="result">

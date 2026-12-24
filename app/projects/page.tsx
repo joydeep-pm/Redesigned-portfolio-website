@@ -43,7 +43,6 @@ export default function Builds() {
         </div>
       </Header>
       <section id="featured" className="bound stack">
-        <p className="cap">01 / Featured builds</p>
         <h2>Two everyday problems</h2>
         <div className="casegrid projects">
           {all.slice(0, 2).map((p) => (
@@ -62,7 +61,6 @@ export default function Builds() {
         </div>
       </section>
       <section id="more" className="bound stack">
-        <p className="cap">02 / More experiments</p>
         <h2>Tools and experiments</h2>
         {all.slice(2).map((p) => (
           <a key={p.slug} href={'/projects/' + p.slug} className="indexRow">

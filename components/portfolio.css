@@ -113,7 +113,7 @@
 }
 .folio .blockspace,
 .folio footer {
-  padding-block: clamp(56px, 6.5vw, 104px);
+  padding-block: clamp(52px, 5.4vw, 84px);
 }
 .folio h2 {
   font-size: clamp(36px, 4vw, 58px);
@@ -260,7 +260,7 @@
   color: var(--teal);
   background: none;
 }
-.folio a svg:not(.badge svg) {
+.folio a svg {
   display: inline-block;
   vertical-align: middle;
 }
@@ -293,7 +293,7 @@
   grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: 8%;
-  padding: 58px 0;
+  padding: 42px 0;
   border-top: 1px solid var(--rule);
 }
 .folio .chapter:nth-of-type(even) .etch {
@@ -301,26 +301,8 @@
   grid-column: 1;
 }
 .folio .chapter h3 {
-  margin: 22px 0 14px;
+  margin: 14px 0 14px;
   font-size: clamp(34px, 3.55vw, 52px);
-}
-.folio .badge {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-.folio .badge svg {
-  width: 70px;
-  flex: none;
-  border-radius: 8px;
-  padding: 6px;
-  background: #bfdfd0;
-}
-.folio .chapter:nth-of-type(2) .badge svg {
-  background: #d3e5f0;
-}
-.folio .chapter:nth-of-type(3) .badge svg {
-  background: #ffe2b5;
 }
 .folio .result {
   display: flex;
@@ -473,6 +455,36 @@
   width: 100%;
   filter: brightness(1.075);
   object-fit: contain;
+}
+.folio .flagship {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  align-items: center;
+  gap: 5%;
+}
+.folio .flagship .shot {
+  margin: 0;
+}
+.folio .flagship h3 {
+  font-size: clamp(36px, 4.4vw, 64px);
+}
+.folio .flagship .lead {
+  margin-bottom: 0;
+}
+.folio .second {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  align-items: center;
+  gap: 32px;
+  margin-top: clamp(28px, 3.4vw, 48px);
+  padding-top: clamp(24px, 2.4vw, 34px);
+  border-top: 1px solid var(--rule);
+}
+.folio .second .shot {
+  margin: 0;
+}
+.folio .second p {
+  max-width: 68ch;
 }
 .folio #builds h3 {
   margin-bottom: 14px;
@@ -671,6 +683,15 @@
     grid-template-columns: 1fr;
     gap: 32px;
   }
+  .folio .flagship {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .folio .second {
+    grid-template-columns: 96px minmax(0, 1fr);
+    align-items: start;
+    gap: 18px;
+  }
   .folio .chapter {
     display: flex;
     flex-direction: column-reverse;
@@ -830,4 +851,7 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .folio .siteRail { transition: none; }
+}
+.folio .noteThumb span {
+  text-wrap: balance;
 }
