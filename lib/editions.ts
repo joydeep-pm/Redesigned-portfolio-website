@@ -7,7 +7,7 @@ const projects: Record<string, [string, string, string]> = {
     'I wanted to save a thought even when the network dropped. The recording stays on the phone while transcription and summaries wait their turn.',
   ],
   'milestone-perk-tracker': [
-    'Milestone & Perk Tracker',
+    'Card Optimizer',
     'Consumer fintech',
     'Which card gets me closer to a reward? I built an Android app that tracks spending thresholds on the device and a site to explain how it works.',
   ],

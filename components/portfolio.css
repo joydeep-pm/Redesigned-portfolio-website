@@ -466,6 +466,7 @@
   margin: 0;
 }
 .folio .flagship h3 {
+  margin-top: 10px;
   font-size: clamp(36px, 4.4vw, 64px);
 }
 .folio .flagship .lead {

@@ -135,6 +135,7 @@ export default function Home() {
             <img src={covers.get('milestone-perk-tracker')} alt="" width={1024} height={512} loading="lazy" />
           </a>
           <div>
+            <p className="cap">Built with AI</p>
             <h3>Card Optimizer</h3>
             <p className="lead">
               Which card gets me closer to a benefit? I built an on-device
