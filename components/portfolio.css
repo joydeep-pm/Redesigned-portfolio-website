@@ -257,7 +257,7 @@
   color: var(--teal);
   background: none;
 }
-.folio a svg:not(.badge svg) {
+.folio a svg {
   display: inline-block;
   vertical-align: middle;
 }
@@ -298,26 +298,8 @@
   grid-column: 1;
 }
 .folio .chapter h3 {
-  margin: 22px 0 14px;
+  margin: 14px 0 14px;
   font-size: clamp(34px, 3.55vw, 52px);
-}
-.folio .badge {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-.folio .badge svg {
-  width: 70px;
-  flex: none;
-  border-radius: 8px;
-  padding: 6px;
-  background: #bfdfd0;
-}
-.folio .chapter:nth-of-type(2) .badge svg {
-  background: #d3e5f0;
-}
-.folio .chapter:nth-of-type(3) .badge svg {
-  background: #ffe2b5;
 }
 .folio .result {
   display: flex;

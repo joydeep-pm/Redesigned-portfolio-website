@@ -9,11 +9,11 @@
   height: 100%;
 }
 .field text {
-  font: 500 17px var(--font-dm), sans-serif;
+  font: 500 20px var(--font-dm), sans-serif;
   fill: #152c2b;
 }
 .field .num {
-  font: 700 25px var(--font-display), sans-serif;
+  font: 700 27px var(--font-display), sans-serif;
   letter-spacing: -0.03em;
 }
 .f0 { background: #d5e8dd; }
