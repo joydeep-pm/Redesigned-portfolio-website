@@ -6,7 +6,7 @@ import { Frame, Selected, Motif } from '@/components/Portfolio';
 import { Library, Markets, Lifecycle } from '@/components/Explorers';
 import { HomeAsk } from '@/components/home/HomeAsk';
 import { CHAT_ENABLED } from '@/lib/site';
-import { getAllProjects, getAllThreads } from '@/lib/content';
+import { getAllThreads } from '@/lib/content';
 
 const roles = [
   ['Infosys', 'infosys.png', '2009', 'Systems engineering'],
@@ -29,8 +29,15 @@ const builds = [
     'Which card gets me closer to a benefit? I built an on-device tracker for spending thresholds and reward milestones.',
   ],
 ];
+const screens: Record<string, string[]> = {
+  'voice-journal': [
+    'voice-journal/home-ios.png',
+    'voice-journal/entry-detail-ios.webp',
+    'voice-journal/insights-ios.webp',
+  ],
+  'milestone-perk-tracker': ['card-optimizer/hero.webp'],
+};
 export default function Home() {
-  const covers = new Map(getAllProjects().map((p) => [p.slug, p.thumbnail]));
   return (
     <Frame>
       <section className="intro bound">
@@ -147,14 +154,10 @@ export default function Home() {
         <div className="duo">
           {builds.map(([slug, title, copy]) => (
             <a key={slug} href={'/projects/' + slug}>
-              <div className="shot">
-                <img
-                  src={covers.get(slug)}
-                  alt=""
-                  width={1024}
-                  height={512}
-                  loading="lazy"
-                />
+              <div className={'shot ' + slug}>
+                {screens[slug].map((src) => (
+                  <img key={src} src={'/images/projects/' + src} alt="" loading="lazy" />
+                ))}
               </div>
               <h3>
                 {title} <ArrowUpRight />
