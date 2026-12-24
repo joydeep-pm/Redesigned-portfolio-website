@@ -1,3 +1,4 @@
+import { BuildVisual } from '@/components/CaseVisual';
 import { builds } from '@/lib/editions';
 import { Edition, Header, Tags, NextPage } from '@/components/site/Edition';
 import { ArrowUpRight } from 'lucide-react';
@@ -48,9 +49,7 @@ export default function Builds() {
         <div className="casegrid projects">
           {all.slice(0, 2).map((p) => (
             <a href={'/projects/' + p.slug} key={p.slug}>
-              <div className="showcase">
-                <img src={p.thumbnail} alt="" width={1024} height={512} />
-              </div>
+              <BuildVisual slug={p.slug} fallback={p.thumbnail} />
               <span className="cap">{p.category}</span>
               <h3>{p.title}</h3>
               <p>{p.summary}</p>

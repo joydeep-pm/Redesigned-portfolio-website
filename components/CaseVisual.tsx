@@ -1,4 +1,5 @@
 import styles from './CaseVisual.module.css';
+import { Motif } from './Motif';
 
 /* Figures match the interactive examples on each case page. */
 function Split() {
@@ -43,7 +44,7 @@ function Invoice() {
 }
 
 /* Spending against reward thresholds. No amounts: this shows the idea, not data. */
-export function Milestones() {
+function Milestones() {
   const cards = [
     { y: 84, spent: 392, marks: [150, 290, 430] },
     { y: 180, spent: 214, marks: [200, 430] },
@@ -79,6 +80,8 @@ export function CaseVisual({ i }: { i: number }) {
         <Split />
       ) : i === 1 ? (
         <Invoice />
+      ) : i === 3 ? (
+        <Motif i={0} />
       ) : (
         <img
           src="/images/aramex/portal-due.webp"
@@ -90,4 +93,23 @@ export function CaseVisual({ i }: { i: number }) {
       )}
     </div>
   );
+}
+
+const screens = ['home-ios.png', 'insights-ios.webp'];
+export function BuildVisual({ slug, fallback }: { slug: string; fallback?: string }) {
+  if (slug === 'voice-journal')
+    return (
+      <div className={`${styles.field} ${styles.phones}`}>
+        {screens.map((src) => (
+          <img key={src} src={'/images/projects/voice-journal/' + src} alt="" loading="lazy" />
+        ))}
+      </div>
+    );
+  if (slug === 'milestone-perk-tracker')
+    return (
+      <div className={`${styles.field} ${styles.marks}`}>
+        <Milestones />
+      </div>
+    );
+  return fallback ? <img src={fallback} alt="" loading="lazy" /> : null;
 }

@@ -31,17 +31,7 @@ export function Plate({ index }: { index: number }) {
   return <div className={'plate plate' + index} aria-hidden="true" />;
 }
 export function StoryArt({ i }: { i: number }) {
-  return i < 3 ? (
-    <CaseVisual i={i} />
-  ) : (
-    <img
-      className="mergeArt"
-      src="/art/work/unified-release.webp"
-      alt="Separate codebases feeding into a shared mainframe"
-      width={1024}
-      height={538}
-    />
-  );
+  return <CaseVisual i={i} />;
 }
 export function Header({
   section,

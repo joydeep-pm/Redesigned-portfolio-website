@@ -1,4 +1,5 @@
 .field {
+  width: 100%;
   overflow: hidden;
   border-radius: 14px;
   aspect-ratio: 14 / 9;
@@ -26,3 +27,20 @@
   height: auto;
   border-radius: 10px 0 0 0;
 }
+.f3 { background: #152c2b; color: #b5e7ce; padding: 0 9%; }
+.marks { background: #e9a13b; }
+.phones {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 6%;
+  padding: 8% 17% 0;
+  background: #55702f;
+}
+.phones img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+.phones img:nth-child(2) { margin-top: 26%; }

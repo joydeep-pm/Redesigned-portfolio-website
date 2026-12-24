@@ -43,7 +43,6 @@
   background: none;
 }
 .ed .plate,
-.ed .etch,
 .ed .productArt {
   mix-blend-mode: multiply;
 }
@@ -62,17 +61,11 @@
 .ed .plate3 {
   background-position: right bottom;
 }
-.ed .mergeArt,
-.ed .walkthroughArt,
-.ed .noteRow img {
+.ed .walkthroughArt {
   width: 100%;
   height: auto;
   mix-blend-mode: multiply;
   filter: brightness(1.075);
-}
-.ed .mergeArt {
-  aspect-ratio: 2;
-  object-fit: contain;
 }
 .ed .studyArt .picture > button > img {
   filter: brightness(1.075);
@@ -137,9 +130,14 @@
 .ed .casegrid > a:nth-child(4) {
   background: #f5efd5;
 }
-.ed .casegrid :is(.etch, .mergeArt) {
-  margin-bottom: 32px;
-  width: 100%;
+.ed .casegrid > a {
+  overflow: hidden;
+}
+.ed .casegrid > a > div:first-child {
+  --pad: clamp(20px, 2.5vw, 38px);
+  width: calc(100% + 2 * var(--pad));
+  margin: calc(-1 * var(--pad)) calc(-1 * var(--pad)) 28px;
+  border-radius: 0;
 }
 .ed .casegrid h3,
 .ed .indexRow h3 {
@@ -500,7 +498,7 @@ dialog.edViewer button:focus-visible {
 }
 .ed .noteRow {
   grid-template-columns: 27% minmax(0, 740px);
-  align-items: center;
+  align-items: baseline;
   padding: 50px 0;
   border-bottom: 1px solid var(--rule);
 }

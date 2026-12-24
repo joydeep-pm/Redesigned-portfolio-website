@@ -2,8 +2,9 @@ import lens from '@/components/Lens.module.css';
 import Image from 'next/image';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { Leadership } from '@/components/Leadership';
-import { Milestones } from '@/components/CaseVisual';
-import { Frame, Selected, Motif } from '@/components/Portfolio';
+import { BuildVisual } from '@/components/CaseVisual';
+import { Frame, Selected } from '@/components/Portfolio';
+import { Motif } from '@/components/Motif';
 import { Library, Markets, Lifecycle } from '@/components/Explorers';
 import { HomeAsk } from '@/components/home/HomeAsk';
 import { CHAT_ENABLED } from '@/lib/site';
@@ -30,12 +31,6 @@ const builds = [
     'Which card gets me closer to a benefit? I built an on-device tracker for spending thresholds and reward milestones.',
   ],
 ];
-const screens: Record<string, string[]> = {
-  'voice-journal': [
-    'voice-journal/home-ios.png',
-    'voice-journal/insights-ios.webp',
-  ],
-};
 export default function Home() {
   return (
     <Frame>
@@ -152,11 +147,7 @@ export default function Home() {
         <div className="duo">
           {builds.map(([slug, title, copy]) => (
             <a key={slug} href={'/projects/' + slug}>
-              <div className={'shot ' + slug}>
-                {screens[slug]?.map((src) => (
-                  <img key={src} src={'/images/projects/' + src} alt="" loading="lazy" />
-                )) ?? <Milestones />}
-              </div>
+              <BuildVisual slug={slug} />
               <h3>
                 {title} <ArrowUpRight />
               </h3>

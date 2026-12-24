@@ -265,7 +265,6 @@
   vertical-align: middle;
 }
 .folio figure,
-.folio .etch,
 .folio .logorow {
   mix-blend-mode: multiply;
 }
@@ -316,21 +315,6 @@
   font: 700 30px/1.1 var(--font-display);
   letter-spacing: -0.04em;
   color: var(--teal);
-}
-.folio .etch {
-  width: 100%;
-  aspect-ratio: 2;
-  background: url('/art/cases.webp') center top/100% auto no-repeat;
-}
-.folio .etch1 {
-  background-position: center center;
-}
-.folio .etch2 {
-  background-position: center bottom;
-}
-.folio .reading .etch {
-  margin: 32px auto 0;
-  max-width: 600px;
 }
 .folio .converge {
   display: grid;
@@ -443,37 +427,8 @@
 .folio .answer a {
   text-decoration: underline;
 }
-.folio .shot {
-  aspect-ratio: 14 / 9;
-  overflow: hidden;
-  border-radius: 14px;
-  margin-bottom: 24px;
-}
-.folio .shot.voice-journal {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: start;
-  gap: 6%;
-  padding: 8% 17% 0;
-  background: #55702f;
-}
-.folio .voice-journal img {
-  width: 100%;
-  height: auto;
-  border-radius: 10px;
-}
-.folio .voice-journal img:nth-child(2) {
-  margin-top: 26%;
-}
-.folio .shot.milestone-perk-tracker {
-  background: #e9a13b;
-}
-.folio .shot svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
 .folio #builds h3 {
+  margin-top: 24px;
   margin-bottom: 14px;
 }
 .folio #builds .morelink {
@@ -699,8 +654,7 @@
     scroll-behavior: auto;
   }
 }
-.folio figure img,
-.folio .etch {
+.folio figure img {
   filter: brightness(1.075);
 }
 .folio .intro h1 em {
