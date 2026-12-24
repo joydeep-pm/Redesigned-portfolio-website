@@ -1,3 +1,4 @@
+import lens from '@/components/Lens.module.css';
 import Image from 'next/image';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { Leadership } from '@/components/Leadership';
@@ -235,6 +236,28 @@ export default function Home() {
             {CHAT_ENABLED ? <HomeAsk /> : <a href="#contact">Get in touch →</a>}
           </div>
         </div>
+        <section className={lens.lens} aria-labelledby="behind-the-lens">
+          <div>
+            <h3 id="behind-the-lens">Behind the lens</h3>
+            <p>
+              I used to photograph birds with my DSLR. I also tried my hand
+              at macro photography. That’s how the beetle got in here.
+            </p>
+            <a className="morelink" href="https://photos.app.goo.gl/8hTMEriu6So2Wqf79">
+              View more photographs ↗
+            </a>
+          </div>
+          <div className={lens.photos}>
+            <Image src="/images/lens/hover.webp" width={1119} height={612}
+              alt="A pied kingfisher hovering against a pale sky" unoptimized loading="lazy" />
+            <Image src="/images/lens/bee-eater.webp" width={480} height={354}
+              alt="A green bee-eater perched on a curved branch" unoptimized loading="lazy" />
+            <Image src="/images/lens/catch.webp" width={480} height={278}
+              alt="A kingfisher holding a fish in its beak" unoptimized loading="lazy" />
+            <Image src="/images/lens/beetle.webp" width={480} height={327}
+              alt="A metallic blue and gold beetle on a leaf" unoptimized loading="lazy" />
+          </div>
+        </section>
       </section>
     </Frame>
   );
