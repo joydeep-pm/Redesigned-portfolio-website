@@ -371,13 +371,13 @@
 }
 .folio .filters {
   display: flex;
-  gap: 4px clamp(18px, 2.2vw, 30px);
+  gap: 8px clamp(18px, 2.2vw, 30px);
   flex-wrap: wrap;
   margin: 20px 0;
 }
 .folio .filters button {
   min-height: 44px;
-  border-bottom: 3px solid transparent;
+  border-bottom: 3px solid var(--rule);
   font-size: 16px;
   font-weight: 700;
   color: #48605c;
