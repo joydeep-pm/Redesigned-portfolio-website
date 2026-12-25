@@ -147,7 +147,9 @@ interface KingfisherFlightProps {
   /** "mount" for /about route, or "section" to trigger when #about scrolls into view */
   trigger?: "mount" | "section";
   targetId?: string;
-  /** Flip horizontally if the bird in your photo faces left instead of right */
+  /** Which way the bird crosses the screen */
+  direction?: "rtl" | "ltr";
+  /** Mirror the photo, for when the bird in it faces away from the flight direction */
   flipX?: boolean;
   /** Adjust so your bird's diagonal dive beak aligns with the flight curve (degrees) */
   beakAngleOffsetDeg?: number;
@@ -159,6 +161,7 @@ export default function KingfisherFlight({
   imageSrc,
   trigger = "mount",
   targetId = "about",
+  direction = "rtl",
   flipX = false,
   beakAngleOffsetDeg = -32,
   oncePerSession = false,
@@ -285,8 +288,10 @@ export default function KingfisherFlight({
 
         ctx.save();
         ctx.globalAlpha = Math.max(0, alpha);
-        ctx.translate(x, y);
-        ctx.rotate(pathAngle + baseAngleRad);
+        // The path is worked out left to right, then mirrored for a right-to-left flight
+        const heading = direction === "rtl" ? -1 : 1;
+        ctx.translate(heading < 0 ? W - x : x, y);
+        ctx.rotate(heading * (pathAngle + baseAngleRad));
         if (flipX) ctx.scale(-1, 1);
 
         // Only the raised wing flexes, from the shoulder out; head, body and tail stay rigid
@@ -318,7 +323,7 @@ export default function KingfisherFlight({
       cancelAnimationFrame(rafId);
       window.removeEventListener("resize", resize);
     };
-  }, [active, imageSrc, flipX, beakAngleOffsetDeg]);
+  }, [active, imageSrc, direction, flipX, beakAngleOffsetDeg]);
 
   if (!active) return null;
 

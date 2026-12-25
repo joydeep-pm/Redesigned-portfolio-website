@@ -75,7 +75,7 @@ export default function About() {
       <KingfisherFlight
         imageSrc="/images/lens/hover.webp"
         trigger="mount"
-        flipX
+        direction="rtl"
         beakAngleOffsetDeg={-16}
       />
     </Frame>
