@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { Frame } from '@/components/Portfolio';
 import lens from '@/components/Lens.module.css';
+import KingfisherFlight from '@/components/KingfisherFlight';
 import { HomeAsk } from '@/components/home/HomeAsk';
 import { CHAT_ENABLED } from '@/lib/site';
 
@@ -71,6 +72,12 @@ export default function About() {
         </section>
 
       </article>
+      <KingfisherFlight
+        imageSrc="/images/lens/hover.webp"
+        trigger="mount"
+        flipX
+        beakAngleOffsetDeg={-16}
+      />
     </Frame>
   );
 }
