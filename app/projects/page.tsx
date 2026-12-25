@@ -1,14 +1,15 @@
+import s from './Directory.module.css';
 import { builds } from '@/lib/editions';
 import { Edition, Header, Tags, NextPage } from '@/components/site/Edition';
 import { ArrowUpRight } from 'lucide-react';
 export const metadata = {
   title: 'Independent builds',
   description:
-    'Personal projects in fintech, AI, automation and product discovery.',
+    'Card Co-Pilot compares credit card rewards and tracks spending milestones. Explore how I built it and my other projects.',
   openGraph: {
     title: 'Independent builds',
     description:
-      'Personal projects in fintech, AI, automation and product discovery.',
+      'Card Co-Pilot compares credit card rewards and tracks spending milestones. Explore how I built it and my other projects.',
     url: '/projects',
     images: ['/art/sections/projects.webp'],
   },
@@ -16,7 +17,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Independent builds',
     description:
-      'Personal projects in fintech, AI, automation and product discovery.',
+      'Card Co-Pilot compares credit card rewards and tracks spending milestones. Explore how I built it and my other projects.',
     images: ['/art/sections/projects.webp'],
   },
   alternates: { canonical: '/projects' },
@@ -27,29 +28,26 @@ export default function Builds() {
     <Edition section="projects">
       <Header
         section="projects"
-        title={
-          <>
-            Inside the <em>workshop.</em>
-          </>
-        }
-        kicker="Independent builds"
-        lead="I use personal projects to test product decisions in code. Here’s what I learned about offline apps, AI tools and even game design."
+        title={<>Card <em>Co-Pilot</em></>}
+        kicker="Independent builds · In development"
+        lead="Which card should I use? I built an app to compare rewards at checkout and track spending milestones. I used AI to write and test the code, and explicit rules to rank the cards."
       >
         <div className="actions">
-          <a href="#featured" className="pill">
-            Selected builds ↓
-          </a>
-          <a href="#more">More experiments ↓</a>
+          <a href="/projects/card-co-pilot" className="pill">Read the case <ArrowUpRight size={16} /></a>
+          <a href="#featured">Other builds ↓</a>
         </div>
       </Header>
-      <section id="featured" className="bound stack">
-        <p className="cap">01 / Featured builds</p>
-        <h2>Two everyday problems</h2>
+      <section id="featured" className={`bound stack ${s.directory}`}>
+        <div className={s.jump}>
+          <p className="cap">01 / Other builds</p>
+          <a href="#more">Experiments ↓</a>
+        </div>
+        <h2>Voice notes and podcast discovery</h2>
         <div className="casegrid projects">
           {all.slice(0, 2).map((p) => (
             <a href={'/projects/' + p.slug} key={p.slug}>
               <div className="showcase">
-                <img src={p.thumbnail} alt="" width={1024} height={512} />
+                <img src={p.thumbnail} alt="" loading="lazy" decoding="async" width={1024} height={512} />
               </div>
               <span className="cap">{p.category}</span>
               <h3>{p.title}</h3>
@@ -61,7 +59,7 @@ export default function Builds() {
           ))}
         </div>
       </section>
-      <section id="more" className="bound stack">
+      <section id="more" className={`bound stack ${s.directory}`}>
         <p className="cap">02 / More experiments</p>
         <h2>Tools and experiments</h2>
         {all.slice(2).map((p) => (

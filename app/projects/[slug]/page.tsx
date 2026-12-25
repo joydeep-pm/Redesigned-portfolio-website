@@ -66,14 +66,14 @@ export default async function Entry({ params }: Props) {
           </div>
         }
       >
-        {(p.demoUrl || p.repoUrl) && (
-          <div className="actions">
+        <div className="actions">
+            <a href="#build-notes" className="pill">How I built it ↓</a>
             {p.demoUrl && <Outside url={p.demoUrl} label="Live demo" />}
             {p.repoUrl && <Outside url={p.repoUrl} label="View code" />}
-          </div>
-        )}
+        </div>
       </Header>
       <Reader links={headings(source)}>
+        <div id="build-notes">
         {p.learned && (
           <div className="inset">
             <span className="cap">What I learned</span>
@@ -81,6 +81,7 @@ export default async function Entry({ params }: Props) {
           </div>
         )}
         <Tags list={p.tech} />
+        </div>
         <Body source={source} />
       </Reader>
       <NextPage

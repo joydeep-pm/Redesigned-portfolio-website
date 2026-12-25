@@ -32,7 +32,7 @@ export default function Teardowns() {
           </>
         }
         kicker="Independent analysis"
-        lead="Four product problems I explored independently. Each piece lays out what I’d change, why I’d start there and which outcomes I’d measure."
+        lead="Where does a first investment stall? When should a lender stop sending reminders? These are independent proposals. The figures are illustrative."
       >
         <div className="actions">
           <a className="pill" href="#library">

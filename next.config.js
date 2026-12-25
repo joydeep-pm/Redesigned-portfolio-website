@@ -4,6 +4,13 @@ const nextConfig = {
   images: {
     formats: ['image/avif', 'image/webp'],
   },
+  async redirects() {
+    return [{
+      source: '/projects/milestone-perk-tracker',
+      destination: '/projects/card-co-pilot',
+      permanent: true,
+    }];
+  },
   async headers() {
     return [
       {

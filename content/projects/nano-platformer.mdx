@@ -10,17 +10,15 @@ thumbnail: /art/builds/nano-platformer.webp
 
 ## 🔍 The Problem
 
-Wanted to build a **complete game from scratch**—not a tutorial clone, but a fully-featured platformer with real game design: progression systems, enemy AI, boss fights, and player-driven difficulty.
-
-The goal was to learn game development fundamentals by shipping something end-to-end: physics, state machines, animation, game balance, and persistence.
+I wanted to learn what makes a player try a level again. That meant building the movement, enemies and progression together so I could change one rule and see what happened to the rest of the game.
 
 ## 💡 The Solution
 
 A 12-stage 2D platformer with a full campaign arc: escalating enemy types, a shop/upgrade system, a multi-phase boss fight, and an adaptive assist system that adjusts difficulty based on player performance.
 
-Built entirely in Python with Pygame—no game engine, no shortcuts.
+I built the game in Python with Pygame.
 
-![Nano Platformer — Canyon Steps gameplay with platforms, enemies, and collectibles](/images/projects/nano-platformer/gameplay.png)
+![Nano Platformer, Canyon Steps gameplay with platforms, enemies, and collectibles](/images/projects/nano-platformer/gameplay.png)
 
 ## 🛠️ Technical Implementation
 
@@ -45,7 +43,7 @@ Built entirely in Python with Pygame—no game engine, no shortcuts.
 ### 🎚️ Adaptive Difficulty
 - Tracks player deaths per stage and cumulative performance
 - Activates assist mode after repeated failures: extra HP, damage reduction, extended checkpoints
-- Scales back assistance when player improves—never feels patronizing
+- Reduces assistance as the player improves
 
 ### 📁 JSON-Based Level System
 - Each stage defined as a JSON file: platforms, enemy spawns, collectibles, and triggers
@@ -66,34 +64,28 @@ Built entirely in Python with Pygame—no game engine, no shortcuts.
 
 ## 🎯 Key Features
 
-- 🎮 **12-Level Campaign:** Progressive difficulty from tutorial to boss fight
-- 👾 **3 Enemy Types + Boss:** Walkers, shooters, and a multi-phase boss encounter
-- 🛒 **Shop & Upgrades:** 3 upgrade paths (Vitality/Blade/Tempo) with 3 tiers each
-- 🎚️ **Adaptive Assist:** Dynamic difficulty adjustment based on player performance
-- ✅ **Checkpoint/Respawn:** Mid-stage checkpoints with instant respawn
-- 🎨 **Sprite Animation:** AI-generated character and environment assets with frame-by-frame animation
-- 💾 **Persistent Save:** Full progress saved across sessions
+- **12-Level Campaign:** Progressive difficulty from tutorial to boss fight
+- **3 Enemy Types + Boss:** Walkers, shooters, and a multi-phase boss encounter
+- **Shop & Upgrades:** 3 upgrade paths (Vitality/Blade/Tempo) with 3 tiers each
+- **Adaptive Assist:** Dynamic difficulty adjustment based on player performance
+- **Checkpoint/Respawn:** Mid-stage checkpoints with instant respawn
+- **Sprite Animation:** AI-generated character and environment assets with frame-by-frame animation
+- **Persistent Save:** Full progress saved across sessions
 
 ## 📊 Technical Highlights
 
 | Metric | Detail |
 |:-------|:-------|
-| 🎮 Campaign Stages | **12** |
-| 👾 Enemy Types | **3 + Boss** (Walker, Shooter, Boss) |
-| 🛒 Upgrade Paths | **3** (Vitality, Blade, Tempo) |
-| 🎚️ Upgrade Tiers | **3 per path** (9 total) |
-| 💾 Save Format | **JSON** (portable, human-readable) |
-| 🖼️ Art Pipeline | **AI-generated** sprites + manual cleanup |
+| Campaign Stages | **12** |
+| Enemy Types | **3 + Boss** (Walker, Shooter, Boss) |
+| Upgrade Paths | **3** (Vitality, Blade, Tempo) |
+| Upgrade Tiers | **3 per path** (9 total) |
+| Save Format | **JSON** (portable, human-readable) |
+| Art Pipeline | **AI-generated** sprites + manual cleanup |
 
 ## 🎯 Why This Matters
 
-This project demonstrates:
-
-- ⚙️ **Game Physics:** Custom gravity, collision detection, and movement systems from scratch
-- 🤖 **State Machines:** Clean enemy AI architecture with behavior transitions
-- ⚖️ **Game Balance:** Upgrade pricing, enemy scaling, and adaptive difficulty tuning
-- 🎨 **AI Art Pipeline:** Generating game assets with AI tools and integrating into sprite sheets
-- 🏗️ **Systems Design:** Interconnected systems (combat, economy, progression) working together
+An extra jump, a stronger enemy and a cheaper upgrade all affect the same decision. When a player fails, does the next attempt feel worth it? I used adaptive assistance to change difficulty as performance changed.
 
 ## 🔧 Stack
 

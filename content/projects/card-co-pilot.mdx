@@ -1,0 +1,72 @@
+---
+title: Card Co-Pilot
+description: "A credit card comparison app with a local wallet and spending milestone tracker."
+status: in development
+tech: ["React Native", "Expo", "SQLite", "Cursor", "Claude Code", "Lovable"]
+featured: true
+order: 1
+---
+
+## 🔍 The Problem
+
+A card’s reward rate tells me little about how close I am to a spending milestone. I wanted to see the distance to each benefit before choosing a card.
+
+## 💡 The Solution
+
+I built a local wallet for Android. Each card has a progress bar, so I can compare the value of a purchase now with how close it gets me to the next benefit.
+
+## 🛠️ The 6-Phase Build Journey
+
+### 1. Start with the decision
+I used Lovable to prototype a card wallet, milestone progress bars and a suggested card for the next payment.
+
+### 2. Move into the codebase
+I exported the prototype to GitHub so I could work on the data model and mobile app separately.
+
+### 3. Separate offers from spending
+I used Cursor to build the SQLite schema for card offers and spending. Merchant search used an effective reward rate to compare the cards in the wallet.
+
+### 4. Break up the prototype
+I used Claude Code to split the interface into components and automate the Android build through Warp.
+
+### 5. Build the Android app
+I packaged the tracker as an Android APK. Spending data and card rules were available locally.
+
+### 6. Explain the product
+I built a [project website](https://optimizer-website-seven.vercel.app/) with a card carousel, a walkthrough and a waitlist. The screenshots and [website source](https://github.com/joydeep-pm/optimizer-website) show the public site. The app itself is private.
+
+![Card Optimizer, Hero section with 3D card visuals and waitlist signup](/images/projects/card-optimizer/hero.webp)
+
+![Card Optimizer, How it Works: visual flow from spend intent to route decision](/images/projects/card-optimizer/how-it-works.webp)
+
+## 📊 Technical Architecture
+
+| Layer | Technology |
+|:------|:-----------|
+| Mobile App | React Native / Expo |
+| Storage | SQLite (Local-First) |
+| Security | SQLCipher-ready, Biometric Auth hooks |
+| Logic | Custom ERR Algorithm |
+| Marketing Website | React 19, Vite, Three.js, Framer Motion, Lenis |
+| Dev Pipeline | Lovable → GitHub → Cursor → Warp → Claude Code |
+
+## 🎯 Key Features
+
+- **Milestone Tracking:** Visual progress toward 1L/2L/5L spend bonuses
+- **Smart Recommendations:** "Which card for Zomato?" → Instant answer
+- **Card Wallet View:** Card stack for 12+ cards
+- **Offline-First:** The tracker reads spending data locally
+- **Indian Card Database:** Infinia, Magnus, Reserve, Airtel, and more
+
+## 🎯 Why This Matters: Vibe Coding → Systems Engineering
+
+The automated checks passed, but a real Google sign-in failed and the SMS parser misread messages in an actual inbox. I reopened those features. Now I check the provider on a real account and measure false positives before I call a parser ready.
+
+## 🔧 Stack
+
+- **React Native / Expo:** Cross-platform mobile framework
+- **SQLite:** Local-first persistent storage
+- **Lovable:** AI-powered UI prototyping
+- **Cursor:** AI-assisted code development
+- **Claude Code:** Large-scale refactoring and automation
+- **Warp Terminal:** Modern terminal for build orchestration

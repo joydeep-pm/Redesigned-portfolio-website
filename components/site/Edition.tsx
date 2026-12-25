@@ -11,6 +11,7 @@ export const sections = {
   projects: 'Builds',
   'case-studies': 'Teardowns',
   threads: 'Writing',
+  about: 'About',
 };
 export type Section = keyof typeof sections;
 export function Edition({
@@ -142,7 +143,7 @@ const anchor = (s: string) =>
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/-$/, '');
-export function Body({ source }: { source: string }) {
+export function Body({ source, prefix }: { source: string; prefix?: string }) {
   return (
     <div className="proseText">
       <MDXRemote
@@ -150,7 +151,7 @@ export function Body({ source }: { source: string }) {
         options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
         components={{
           h2: ({ children }: { children?: ReactNode }) => (
-            <h2 id={anchor(String(children))}>{children}</h2>
+            <h2 id={(prefix && anchor(String(children)) === 'key-achievements' ? prefix + '-' : '') + anchor(String(children))}>{children}</h2>
           ),
           img: Picture,
           table: ({ children }: { children?: ReactNode }) => (

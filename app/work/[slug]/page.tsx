@@ -48,6 +48,9 @@ export default async function Case({ params }: Props) {
         lead={s.brief}
         art={<StoryArt i={i} />}
       >
+        <p className="caseDecision"><strong>{i === 3 ? 'Four customers' : s.metric}</strong>{' '}
+          {i === 3 ? 'using the shared release by October 2026' : s.label}
+        </p>
         <div className="actions">
           <a className="pill" href="#example">
             {i === 3 ? 'Release timeline' : 'Try the example'} ↓

@@ -1,0 +1,16 @@
+section.directory[id] { scroll-margin-top: 100px }
+.directory.directory > a {
+  padding-block: 20px;
+  grid-template-columns: minmax(100px, 18%) 1fr auto;
+  gap: 4%;
+}
+.directory.directory > a h3 { margin-block: 6px 10px }
+@media(max-width:780px) {
+  .directory.directory > a {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .directory.directory > a > img { width: 130px }
+}
+.jump { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap }
+.jump a { font-size:15px; color:var(--teal); font-weight:700; padding-block:4px }

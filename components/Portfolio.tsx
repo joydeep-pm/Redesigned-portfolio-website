@@ -121,6 +121,7 @@ export function Selected() {
     <section id="work" className="bound blockspace">
       <p className="cap">01 / Selected work</p>
       <h2>Decisions behind the products</h2>
+      <div className="selectedGrid">
       {stories.slice(0, 3).map((s, i) => (
         <a className="chapter" key={s.slug} href={'/work/' + s.slug}>
           <div>
@@ -131,7 +132,7 @@ export function Selected() {
               </span>
             </div>
             <h3>{s.title}</h3>
-            <p>{s.brief}</p>
+            {i === 0 && <p>{s.brief}</p>}
             <div className="result">
               <strong>{s.metric}</strong> {s.label}
             </div>
@@ -142,6 +143,8 @@ export function Selected() {
           <Illustration i={i} />
         </a>
       ))}
+      </div>
+      <a className="morelink" href="/work">All work and career timeline →</a>
     </section>
   );
 }

@@ -20,14 +20,18 @@ export function Picture({
   if (!src) return null;
   return (
     <span className="picture" style={{ width: style?.width }}>
-      <button
-        type="button"
-        onClick={() => setOpened(true)}
+      <a
+        href={src}
+        onClick={(event) => {
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          setOpened(true);
+        }}
         aria-label={'Enlarge ' + alt}
       >
         <img src={src} alt={alt} loading="lazy" />
         <Maximize2 size={16} aria-hidden />
-      </button>
+      </a>
       {opened &&
         createPortal(
           <dialog

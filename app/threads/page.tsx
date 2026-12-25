@@ -58,12 +58,17 @@ export default function ThreadsPage() {
         kicker="Writing"
         title={
           <>
-            Field <em>notes.</em>
+            Writing on <em>lending.</em>
           </>
         }
-        lead="I write about what happens after a loan is approved, from the borrower’s first repayment to the accounting decisions behind it."
-      />
-      <section className="bound stack">
+        lead="Who owns your mortgage? How do two lenders split a single repayment? I write about the parts of lending that borrowers rarely see."
+      >
+        <div className="actions">
+          <a className="pill" href="#articles">Browse articles ↓</a>
+          <a href="/work/co-lending">See the co-lending case →</a>
+        </div>
+      </Header>
+      <section className="bound stack" id="articles">
         <p className="cap">Published on LinkedIn</p>
         {threads.map((t, i) => (
           <article className="noteRow" key={t.slug}>

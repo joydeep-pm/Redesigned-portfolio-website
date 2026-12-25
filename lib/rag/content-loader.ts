@@ -53,9 +53,9 @@ const directory: [RagSourceType, string, string, string][] = [
   ],
   [
     'project',
-    '/projects/milestone-perk-tracker',
-    'Milestone and Perk Tracker',
-    'A personal fintech app tracks spending milestones and card benefits on device.',
+    '/projects/card-co-pilot',
+    'Card Co-Pilot',
+    'Card Co-Pilot is one personal fintech project. Its milestone and perk tracker records eligible spending on the card actually used. Joydeep used AI to develop and test the app. Explicit rules compare card rewards.',
   ],
   [
     'project',

@@ -1,9 +1,9 @@
 ---
 title: Custom MCP for Lenny's Podcast
-description: "Building a Product Intelligence Server for elite PM frameworks"
+description: "Searching podcast transcripts from my editor with a custom MCP server"
 status: completed
 tech: ["Python", "MCP SDK", "Claude Code", "Markdown"]
-repoUrl: https://github.com/joydeepsarkar/lenny-mcp-server
+repoUrl: https://github.com/joydeep-pm/lenny-mcp-server
 featured: true
 order: 1
 thumbnail: /art/builds/custom-mcp-lenny.webp
@@ -11,13 +11,11 @@ thumbnail: /art/builds/custom-mcp-lenny.webp
 
 ## 🔍 The Problem
 
-PM frameworks are trapped in transcripts. The best product advice from interviews with top PMs—pricing strategies, growth tactics, roadmap frameworks—sits buried in hours of podcast content.
-
-Context-switching between IDE and browser to find relevant advice slows down technical drafting. Every time I'm writing a PRD or strategy doc, I'd think "Lenny had a great episode on this..." and lose 20 minutes searching.
+While writing a product specification, I’d remember a conversation from a podcast but rarely the episode. Finding the right passage could take 20 minutes.
 
 ## 💡 The Solution
 
-A custom Model Context Protocol (MCP) server that indexes **320+ Lenny's Podcast transcripts**, allowing an AI agent to search for elite PM advice in real-time—directly from my IDE.
+I indexed **320+ transcripts** from Lenny’s Podcast. A Model Context Protocol (MCP) server lets me search those transcripts from my editor and inspect the passages behind an answer.
 
 ## 🛠️ Technical Implementation
 
@@ -45,29 +43,24 @@ A custom Model Context Protocol (MCP) server that indexes **320+ Lenny's Podcast
 
 **Query:** "What does Shreyas Doshi say about high-agency PMs?"
 
-**Response:** Found 3 relevant excerpts from Shreyas Doshi episodes discussing how high-agency PMs don't wait for permission—they identify the most important problem and start solving it.
+The search returned three passages on taking ownership of a problem without waiting for permission. I could compare the passages before using the idea in a spec.
 
 ## 📊 Impact
 
 | Metric | Result |
 |:-------|:-------|
-| 📚 Transcripts Indexed | **320+** |
-| 📝 Total Content | **2M+ words** |
-| ⚡ Search Latency | **Under 2s** |
-| 🎯 Context Switches Saved | **100%** |
+| Transcripts Indexed | **320+** |
+| Total Content | **2M+ words** |
+| Search Latency | **Under 2s** |
+| Context Switches Saved | **100%** |
 
 ## 🎯 Why This Matters
 
-Transformed a static archive into an **active tool** for:
-
-- 📄 Writing PRDs with real framework references
-- 🧠 Brainstorming technical strategy with expert backing
-- 📈 Learning PM craft through targeted retrieval
-- ⚡ Building "just-in-time" knowledge systems
+Retrieval is useful when I can challenge the answer. A transcript excerpt gives me enough context to decide whether the advice applies to the product I’m working on.
 
 ## 🌐 The Bigger Picture
 
-This project demonstrates the power of MCP for building personal productivity tools. Any knowledge corpus—books, courses, internal docs—can become an AI-accessible resource with the same pattern.
+I can use the same pattern with product documentation or course notes. The first question is which sources I would trust enough to include.
 
 ## 🔧 Stack
 

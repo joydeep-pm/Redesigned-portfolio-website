@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-23T14:09:09.803Z",
+  "createdAt": "2026-12-25T05:53:56.327Z",
   "embeddingModel": "keyword-bm25",
   "dimensions": 0,
   "chunks": [
@@ -109,15 +109,15 @@
       }
     },
     {
-      "id": "project:milestone-perk-tracker::chunk-0",
-      "text": "A personal fintech app tracks spending milestones and card benefits on device.",
+      "id": "project:card-co-pilot::chunk-0",
+      "text": "Card Co-Pilot is one personal fintech project. Its milestone and perk tracker records eligible spending on the card actually used. Joydeep used AI to develop and test the app. Explicit rules compare card rewards.",
       "metadata": {
         "sourceType": "project",
-        "slug": "milestone-perk-tracker",
-        "title": "Milestone and Perk Tracker",
-        "href": "/projects/milestone-perk-tracker",
+        "slug": "card-co-pilot",
+        "title": "Card Co-Pilot",
+        "href": "/projects/card-co-pilot",
         "tags": [
-          "Milestone and Perk Tracker"
+          "Card Co-Pilot"
         ]
       }
     },

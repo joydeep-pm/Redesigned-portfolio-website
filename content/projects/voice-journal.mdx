@@ -11,15 +11,11 @@ learned: "AI is a helper, never a gate: transcription, summaries and tags run in
 
 ## 🔍 The Problem
 
-Journaling is powerful, but **typing on a phone kills the flow**. Thoughts come fastest when you're walking, commuting, or lying in bed, moments when a keyboard is the last thing you want.
-
-Voice memos solve the capture problem but create a new one: recordings pile up, unsearchable and unreviewed. You end up with hundreds of audio files and zero actionable insights.
+I wanted to record a thought while walking and find it weeks later. A voice memo solved the first problem. Finding the right recording still meant listening to several files.
 
 ## 💡 The Solution
 
-A mobile-first voice journal that turns speech into structured, searchable entries through an AI pipeline: **Record → Transcribe → Summarize → Tag → Analyze**.
-
-Every entry gets an AI-generated summary, mood tag, and topic classification, making weeks of thoughts instantly searchable and reviewable through weekly insight reports.
+I save the recording locally before sending anything for transcription. If the network drops, the audio is still there. A background queue handles transcription, summaries and tags when the connection returns.
 
 <div style={{display: 'flex', gap: '1rem', justifyContent: 'center', margin: '2rem 0'}}>
   <img src="/images/projects/voice-journal/home-ios.png" alt="Voice Journal - Home screen with New Recording button and journal entries" style={{width: '30%', borderRadius: '1rem', boxShadow: '0 8px 30px rgba(0,0,0,0.12)'}} />
@@ -36,7 +32,7 @@ Every entry gets an AI-generated summary, mood tag, and topic classification, ma
 - Configurable audio quality and format settings
 
 ### 🧠 AI Processing Pipeline
-- **Step 1 - Transcription:** OpenAI Whisper API converts audio to text with high accuracy
+- **Step 1 - Transcription:** OpenAI Whisper API converts audio to text
 - **Step 2 - Summarization:** GPT-4o-mini condenses transcripts into concise journal entries
 - **Step 3 - Auto-Tagging:** AI extracts topics, people, and themes from content
 - **Step 4 - Mood Detection:** Sentiment analysis classifies emotional tone per entry
@@ -51,18 +47,18 @@ Every entry gets an AI-generated summary, mood tag, and topic classification, ma
 - Biometric authentication (Face ID / fingerprint) on app launch
 - All data stored locally on-device via SQLite
 - Audio files encrypted at rest
-- Zero cloud dependency, no account required
+- Capture works offline. Transcription and summaries require a connection to external AI services.
 
 ## 🎯 Key Features
 
-- 🎙️ **Voice Recording:** Tap-to-record with pause/resume and waveform visualization
-- 📝 **AI Transcription:** Whisper-powered speech-to-text with punctuation and formatting
-- 📋 **Smart Summaries:** GPT-4o-mini distills rambling thoughts into clear entries
-- 🏷️ **Auto-Tagging:** Topics, people, and themes extracted automatically
-- 😊 **Mood Detection:** Emotional tone tracked across entries for pattern recognition
-- 🔍 **Full-Text Search:** Find any thought by keyword across all entries
-- 📊 **Weekly Insights:** AI-generated analytics on mood trends, top topics, and journaling streaks
-- 📴 **Offline-First:** Works without internet; AI processing queues until connected
+- **Voice Recording:** Tap-to-record with pause/resume and waveform visualization
+- **AI Transcription:** Whisper-powered speech-to-text with punctuation and formatting
+- **Smart Summaries:** GPT-4o-mini distills rambling thoughts into clear entries
+- **Auto-Tagging:** Topics, people, and themes extracted automatically
+- **Mood Detection:** Emotional tone tracked across entries for pattern recognition
+- **Full-Text Search:** Find any thought by keyword across all entries
+- **Weekly Insights:** AI-generated analytics on mood trends, top topics, and journaling streaks
+- **Offline-First:** Works without internet; AI processing queues until connected
 
 <div style={{display: 'flex', gap: '1rem', justifyContent: 'center', margin: '2rem 0'}}>
   <img src="/images/projects/voice-journal/entry-detail-ios.webp" alt="Entry detail - mood detection and tag management" style={{width: '30%', borderRadius: '1rem', boxShadow: '0 8px 30px rgba(0,0,0,0.12)'}} />
@@ -74,11 +70,11 @@ Every entry gets an AI-generated summary, mood tag, and topic classification, ma
 
 | Metric | Detail |
 |:-------|:-------|
-| 🧠 AI Pipeline Steps | **4** (Transcribe → Summarize → Tag → Mood) |
-| 💾 Database Tables | **4** (entries, tags, entry_tags, weekly_summaries) |
-| 🔍 Search Latency | **< 100ms** full-text across all entries |
-| 🔐 Auth Method | **Biometric** (Face ID / Fingerprint) |
-| 📴 Offline Support | **Full** - queues AI processing for sync |
+| AI Pipeline Steps | **4** (Transcribe → Summarize → Tag → Mood) |
+| Database Tables | **4** (entries, tags, entry_tags, weekly_summaries) |
+| Search Latency | **< 100ms** full-text across all entries |
+| Auth Method | **Biometric** (Face ID / Fingerprint) |
+| Offline Support | Local recording with queued AI processing |
 
 ### 📱 Cross-Platform: iOS & Android
 
@@ -91,13 +87,7 @@ Every entry gets an AI-generated summary, mood tag, and topic classification, ma
 
 ## 🎯 Why This Matters
 
-This project demonstrates:
-
-- 📱 **Mobile Development:** Production React Native with Expo, handling audio, background tasks, and native APIs
-- 🤖 **AI Integration:** Multi-step pipeline chaining Whisper and GPT-4o-mini for structured output
-- 💾 **Local-First Architecture:** SQLite with migrations, FTS indexing, and encrypted storage
-- 🎨 **Custom Design System:** Purpose-built UI components for a journaling experience
-- 🔒 **Privacy Engineering:** Zero-cloud architecture with biometric auth and on-device encryption
+I treated saving the recording and enriching it as separate events. A failed summary should cost a retry. It should never cost the user their recording.
 
 ## 🔧 Stack
 

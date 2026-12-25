@@ -817,3 +817,98 @@
 @media (prefers-reduced-motion: reduce) {
   .folio .siteRail { transition: none; }
 }
+
+/* The same destinations stay within reach throughout the portfolio. */
+.folio .railActions { display:flex; align-items:center; gap:20px }
+.folio .resumeLink { padding-block:10px }
+.folio .caseDecision {
+  margin: 22px 0 0;
+  padding-left: 16px;
+  border-left: 3px solid #b45422;
+  font-size: clamp(16px,1.45vw,20px);
+  line-height:1.5;
+}
+.folio .caseDecision strong { color:var(--teal); display:block; font-size:1.16em; margin-bottom:3px }
+.folio .selectedGrid, .folio .buildPair {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0 4%;
+}
+.folio .selectedGrid .chapter:first-child { grid-column:1/-1; padding-block:34px }
+.folio .selectedGrid .chapter:not(:first-child) {
+  grid-template-columns: minmax(0,1fr) 31%;
+  gap:3%;
+  padding-block:28px;
+}
+.folio .selectedGrid .chapter:not(:first-child) .etch { grid-area:1/2 }
+.folio .selectedGrid .chapter:not(:first-child) h3 {
+  font-size:clamp(24px,2.2vw,33px);
+  margin-block:14px;
+}
+.folio .selectedGrid .chapter:not(:first-child) .badge svg { display:none }
+.folio .selectedGrid .chapter:not(:first-child) .result { margin-top:10px; font-size:15px }
+.folio .selectedGrid .chapter:not(:first-child) .result strong { font-size:23px; flex:none }
+.folio .selectedGrid .chapter:not(:first-child) .morelink { display:none }
+.folio .rollout { align-items:center }
+.folio .rollout .morelink { color:var(--gold) }
+.folio .fold > summary { align-items:center; gap:12px; font-size:clamp(18px,1.5vw,22px); padding-block:16px }
+.folio .fold > summary:after { font: 500 24px/1 var(--font-dm) }
+.folio .fold:not([open]) > summary:after { content:'+' }
+.folio .fold > .bound { width:100%; padding-block:22px 36px; border-top:none }
+.folio .fold .cycle { padding-block:10px 20px }
+.folio #scale #numbers { margin:24px 0 0; border-bottom:0 }
+.folio #scale .scaleRows { display:grid; grid-template-columns:1fr 1fr; gap:0 22px }
+.folio .principles { border-top:1px solid var(--rule) }
+.folio .principles .lead { margin:0 0 28px; max-width:68ch }
+.folio .principles h2 { margin-bottom:16px }
+.folio .principles .fold > div { max-width:68ch; padding:12px 0 28px }
+.folio .principles h3 { margin-bottom:14px }
+.folio .principles .fold p { padding-bottom:16px }
+.folio .principles .fold a { color:var(--teal); font-weight:700 }
+.folio .compactBuilds { border-top:1px solid var(--rule) }
+.folio .buildPair { gap:20px }
+.folio .buildPair > a { background:#e1eddf; border-radius:20px; padding:clamp(20px,2.4vw,36px) }
+.folio .buildPair > a + a { background:#e5ecf1 }
+.folio .buildPair h3 { margin-top:14px }
+.folio .buildPair a:hover h3, .folio .readingLinks a:hover { text-decoration:underline; text-underline-offset:4px }
+.folio .readingLinks { display:flex; gap:16px 30px; flex-wrap:wrap; font-weight:700; padding:24px 0 40px; border-top:1px solid var(--rule) }
+.folio .legacyPhoto { display:none }
+.folio .legacyPhoto:target { display:block; padding-bottom:28px; font-weight:700 }
+.folio .aboutStory .introNote {max-width:64ch; margin-block:22px 32px}
+.folio .aboutStory h1 { font-size:clamp(42px,5vw,72px); max-width:20ch }
+.folio .aboutStory h2 { font-size:clamp(30px,3vw,42px); margin-bottom:14px }
+@media(max-width:1000px) {
+  .folio .siteRail .rail { gap:10px }
+  .folio .siteRail nav { gap:14px }
+  .folio .railActions { gap:12px }
+  .folio .siteRail .rail { font-size:14px }
+  .folio .selectedGrid { grid-template-columns:1fr }
+}
+@media(max-width:780px) {
+  .folio .siteRail .rail { gap:0 }
+  .folio .siteRail nav { gap:4px }
+  .folio .siteRail .wordmark { font-size:clamp(17px,5.35vw,23px) }
+  .folio .siteRail .railActions { gap:10px; font-size:13px }
+  .folio .siteRail .file { padding-inline:10px }
+  .folio .selectedGrid .chapter:not(:first-child) { display:grid; padding-block:23px; grid-template-columns:1fr 24% }
+  .folio .selectedGrid .chapter:not(:first-child) .result { flex-wrap:wrap; gap:4px 8px }
+  .folio .selectedGrid .chapter:first-child { padding-block:23px }
+  .folio .selectedGrid .chapter:first-child .etch { max-width:320px }
+  .folio .rollout, .folio .buildPair { grid-template-columns:1fr; gap:16px }
+  .folio .rollout .converge { margin:4px auto; width:min(100%,300px) }
+  .folio #scale .scaleRows { grid-template-columns:1fr }
+  .folio .blockspace { padding-block:40px }
+  .folio .readingLinks { font-size:15px; gap:16px }
+}
+@media(max-width:370px) {
+  .folio .siteRail .rail { width:94% }
+  .folio .siteRail .railActions { gap:7px }
+  .folio .siteRail .file { padding-inline:8px; font-size:13px }
+}
+@media (scripting:none) {
+  .folio .lab noscript + p,
+  .folio :is(.lab,.cycle,#markets,#library) .filters,
+  .folio #markets [aria-live], .folio .cycle > a, .folio .lab label,
+  .folio .lab:has(noscript p) > div[aria-live] { display:none }
+  .folio .cycle noscript a { display:block; margin-top:12px }
+}

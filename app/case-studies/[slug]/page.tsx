@@ -61,12 +61,12 @@ export default async function Entry({ params }: Props) {
           </div>
         }
       >
-        <Tags list={p.tags} />
+        <p className="caseDecision"><strong>Where I’d start</strong> {p.idea}</p>
+        <a className="morelink" href="#analysis">Read the analysis ↓</a>
       </Header>
       <Reader links={headings(p.content)}>
-        <div className="inset">
-          <span className="cap">Where I’d start</span>
-          <p>{p.idea}</p>
+        <div id="analysis" className="inset">
+          <Tags list={p.tags} />
           <small>
             Independent exercise. Treat the data and projected results as
             assumptions for this proposal.

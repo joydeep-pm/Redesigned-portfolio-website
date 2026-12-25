@@ -74,7 +74,7 @@
   aspect-ratio: 2;
   object-fit: contain;
 }
-.ed .studyArt .picture > button > img {
+.ed .studyArt .picture > a > img {
   filter: brightness(1.075);
 }
 .ed .cap {
@@ -166,7 +166,7 @@
   mix-blend-mode: multiply;
 }
 .ed .showcase img,
-.ed .buildCover .picture > button > img {
+.ed .buildCover .picture > a > img {
   width: 100%;
   aspect-ratio: 2;
   filter: brightness(1.075);
@@ -400,17 +400,17 @@
   max-width: 100%;
   min-width: 0;
 }
-.ed .picture > button {
+.ed .picture > a {
   position: relative;
   display: block;
   width: 100%;
   cursor: zoom-in;
 }
-.ed .picture > button > img {
+.ed .picture > a > img {
   width: 100%;
   border-radius: 14px;
 }
-.ed .picture > button > svg {
+.ed .picture > a > svg {
   position: absolute;
   right: 7px;
   bottom: 7px;

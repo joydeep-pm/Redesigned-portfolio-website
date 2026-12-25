@@ -37,11 +37,11 @@ export default function Work() {
         section="work"
         title={
           <>
-            From banking to <em>platforms.</em>
+            Decisions in <em>lending.</em>
           </>
         }
         kicker="Work & career"
-        lead="At SBI, I managed a small-business loan book. At Paytm, I led the team that turned repayments into lender invoices. At M2P, I decide which lender requests belong on the shared roadmap."
+        lead="I’ve managed a small-business loan book at SBI, led lending product teams at Paytm and worked on a shared lending platform at M2P. Here are four decisions and what changed for the teams using the products."
       >
         <div className="actions">
           <a className="pill" href="#decisions">
@@ -87,13 +87,13 @@ export default function Work() {
               </span>
               <span className="highlight">{r.metric}</span>
             </summary>
-            <Body source={r.content} />
+            <Body source={r.content} prefix={i ? r.slug : undefined} />
           </details>
         ))}
       </section>
       <NextPage
         href="/projects"
-        title="Inside the workshop"
+        title="Card Co-Pilot and other builds"
         label="Independent projects"
       />
     </Edition>

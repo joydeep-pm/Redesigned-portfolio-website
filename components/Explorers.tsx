@@ -27,10 +27,16 @@ export function Lab({ slug }: { slug: string }) {
   ];
   return (
     <section className="lab">
-      <p className="cap">Interactive example · Illustrative data</p>
+      <p className="cap">Worked example · Illustrative data</p>
+      <noscript>
+        {slug === 'lending-revenue' && stages.map(([label, description]) => (
+          <p key={label}><strong>{label}</strong> {description}</p>
+        ))}
+      </noscript>
       {slug === 'co-lending' ? (
         <>
           <h3>Split a principal payment</h3>
+          <noscript>A ₹5,000 payment split between the bank and its partner.</noscript>
           <label>
             Bank share · {split}%
             <input
@@ -92,7 +98,8 @@ export function Lab({ slug }: { slug: string }) {
       ) : slug === 'checkout-credit' ? (
         <>
           <h3>Which parcels arrived?</h3>
-          <p>Mark each shipment as delivered or refused.</p>
+          <noscript>The AED 800 parcel arrived. The customer refused the AED 200 parcel.</noscript>
+          <p>Choose which parcels arrived. A refused shipment creates no debt.</p>
           <div className="filters">
             {parcels.map((p, i) => (
               <button
@@ -195,7 +202,7 @@ export function Markets() {
   const m = markets[active];
   return (
     <section className="bound blockspace" id="markets">
-      <p className="cap">03 / Markets</p>
+      <p className="cap">Markets</p>
       <h2>Eight markets, two product teams</h2>
       <div className="duo maprow">
         <div
@@ -224,6 +231,11 @@ export function Markets() {
             six countries. At Finvolv, I led Aramex SMART in Saudi Arabia and
             the UAE.
           </p>
+          <noscript>
+            {markets.map(([country, , , product, detail]) => (
+              <p key={country}><strong>{country} · {product}</strong> {detail}</p>
+            ))}
+          </noscript>
           <div className="filters">
             {markets.map(([country], i) => (
               <button
@@ -258,7 +270,8 @@ const highlights = [3, 5, 9, 11];
 const libraryFilters = ['Highlights', 'Build', 'Platform', 'Scale', 'Lead', 'All'];
 
 export function Library() {
-  const [tag, set] = useState('Highlights');
+  const [tag, set] = useState('All');
+  useEffect(() => { if (!location.hash.startsWith('#problem-')) set('Highlights'); }, []);
   const [target, setTarget] = useState<number | null>(null);
   useEffect(() => {
     const show = () => {
@@ -277,6 +290,8 @@ export function Library() {
     if (target === null) return;
     const el = document.getElementById('problem-' + target);
     if (el instanceof HTMLDetailsElement) {
+      const parent = el.parentElement?.closest('details');
+      if (parent) parent.open = true;
       el.open = true;
       el.scrollIntoView({ block: 'center' });
     }
@@ -287,8 +302,8 @@ export function Library() {
   }
   return (
     <section className="bound blockspace bio" id="library">
-      <p className="cap">04 / Product library</p>
-      <h2>Problems I’ve worked on</h2>
+      <p className="cap">Product library</p>
+      <h2>Find a product decision</h2>
       <div className="filters">
         {libraryFilters.map((x) => (
           <button key={x} onClick={() => set(x)} aria-pressed={tag === x}>
@@ -297,8 +312,8 @@ export function Library() {
         ))}
       </div>
       {problems.map(([kind, org, q, a, outcome, url], i) =>
-        matches(tag, kind, i) ? (
-          <details name="product-library" key={q} id={'problem-' + i}>
+        (
+          <details hidden={!matches(tag, kind, i)} name="product-library" key={q} id={'problem-' + i}>
             <summary>
               <span className="cap">
                 {org} / {kind}
@@ -313,7 +328,7 @@ export function Library() {
               </p>
             </div>
           </details>
-        ) : null,
+        ),
       )}
     </section>
   );
@@ -332,6 +347,9 @@ export function Lifecycle() {
   return (
     <div className="cycle">
       <p className="cap">Follow the loan lifecycle</p>
+      <noscript>{cycle.map(([name, question, id]) => (
+        <a key={name} href={'#problem-' + id}>{name} · {question}</a>
+      ))}</noscript>
       <div className="filters">
         {cycle.map(([name], j) => (
           <button key={name} aria-pressed={i === j} onClick={() => pick(j)}>

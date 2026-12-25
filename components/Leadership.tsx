@@ -1,8 +1,4 @@
-'use client';
-
-import { useState, type KeyboardEvent } from 'react';
 import { ArrowRight } from 'lucide-react';
-import styles from './Leadership.module.css';
 
 const principles = [
   {
@@ -53,61 +49,23 @@ const principles = [
 ];
 
 export function Leadership() {
-  const [active, setActive] = useState(0);
-
-  function navigate(event: KeyboardEvent<HTMLButtonElement>, index: number) {
-    const count = principles.length;
-    let next: number;
-    switch (event.key) {
-      case 'ArrowRight': next = (index + 1) % count; break;
-      case 'ArrowLeft': next = (index + count - 1) % count; break;
-      case 'Home': next = 0; break;
-      case 'End': next = count - 1; break;
-      default: return;
-    }
-    event.preventDefault();
-    setActive(next);
-    document.getElementById('principle-tab-' + next)?.focus();
-  }
-
   return (
-    <section id="leadership" className="forest" aria-labelledby="principles-title">
-      <div className="bound blockspace">
-        <p className="cap">05 / How I lead</p>
-        <div className={styles.intro}>
-          <h2 id="principles-title">Operating <em>principles.</em></h2>
-          <p>Five principles I come back to when I review a design, commit to a roadmap, coach a PM or build something myself.</p>
-        </div>
-        <div className={styles.tabs} role="tablist" aria-labelledby="principles-title">
-          {principles.map(({ label }, i) => (
-            <button key={label} id={'principle-tab-' + i} type="button"
-              role="tab" aria-selected={active === i} aria-controls={'principle-' + i}
-              tabIndex={active === i ? 0 : -1}
-              onClick={() => setActive(i)} onKeyDown={event => navigate(event, i)}>
-              <span aria-hidden="true">0{i + 1}</span>{label}
-            </button>
-          ))}
-        </div>
-        {principles.map((p, i) => (
-          <div className={styles.panel} key={p.label} id={'principle-' + i}
-            role="tabpanel" aria-labelledby={'principle-tab-' + i} hidden={active !== i} tabIndex={0}>
-            <p className="cap">Principle 0{i + 1} / 05</p>
+    <section id="leadership" className="bound blockspace principles" aria-labelledby="principles-title">
+      <p className="cap">02 / How I lead</p>
+      <h2 id="principles-title">Ownership starts with people.</h2>
+      <p className="lead">{principles[0].belief}</p>
+      {principles.map((p, i) => (
+        <details className="fold" key={p.label}>
+          <summary id={'principle-tab-' + i}>{p.label}</summary>
+          <div id={'principle-' + i}>
             <h3>{p.title}</h3>
-            <p className={styles.belief}>{p.belief}</p>
-            <div className={styles.split}>
-              <div>
-                <h4 className="cap">How I put it into practice</h4>
-                <p>{p.practice}</p>
-              </div>
-              <div>
-                <h4 className="cap">What I push back on</h4>
-                <p>{p.pushback}</p>
-              </div>
-            </div>
-            <a href={p.href}>{p.link} <ArrowRight size={17} aria-hidden="true" /></a>
+            {i > 0 && <p>{p.belief}</p>}
+            <p>{p.practice}</p>
+            <p><strong>What I push back on</strong><br />{p.pushback}</p>
+            <a href={p.href}>{p.link} <ArrowRight size={16} /></a>
           </div>
-        ))}
-      </div>
+        </details>
+      ))}
     </section>
   );
 }

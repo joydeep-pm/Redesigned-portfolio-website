@@ -6,11 +6,6 @@ const projects: Record<string, [string, string, string]> = {
     'Mobile · AI',
     'I wanted to save a thought even when the network dropped. The recording stays on the phone while transcription and summaries wait their turn.',
   ],
-  'milestone-perk-tracker': [
-    'Milestone & Perk Tracker',
-    'Consumer fintech',
-    'Which card gets me closer to a reward? I built an Android app that tracks spending thresholds on the device and a site to explain how it works.',
-  ],
   'pm-intelligence-engine': [
     'PM Intelligence Engine',
     'Discovery · AI',
@@ -57,7 +52,9 @@ const concepts: Record<string, [string, string, string]> = {
 };
 export function builds() {
   const order = Object.keys(projects);
+  // Card Co-Pilot has its own featured case and route.
   return getAllProjects()
+    .filter((p) => p.slug !== 'card-co-pilot')
     .map((p) => {
       const [title, category, summary] = projects[p.slug] ?? [
         p.title,
