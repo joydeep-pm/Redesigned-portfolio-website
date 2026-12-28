@@ -24,7 +24,7 @@ const cases = [
 export function Milestone() {
   return (
     <fieldset className={s.example}>
-      <legend>Test case · Atlas · ₹1,000</legend>
+      <legend>Test case · Axis Atlas · ₹1,000</legend>
       <p>Change the merchant to see what counts.</p>
       <div className={s.selector}>
         {cases.map(({ merchant, result, progress, reason }, index) => (

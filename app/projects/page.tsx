@@ -5,11 +5,11 @@ import { ArrowUpRight } from 'lucide-react';
 export const metadata = {
   title: 'Independent builds',
   description:
-    'Card Co-Pilot compares credit card rewards and tracks spending milestones. Explore how I built it and my other projects.',
+    'Card Co-Pilot compares rewards, checks statements and plans trips with points. Explore how I built it and my other projects.',
   openGraph: {
     title: 'Independent builds',
     description:
-      'Card Co-Pilot compares credit card rewards and tracks spending milestones. Explore how I built it and my other projects.',
+      'Card Co-Pilot compares rewards, checks statements and plans trips with points. Explore how I built it and my other projects.',
     url: '/projects',
     images: ['/art/sections/projects.webp'],
   },
@@ -17,7 +17,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Independent builds',
     description:
-      'Card Co-Pilot compares credit card rewards and tracks spending milestones. Explore how I built it and my other projects.',
+      'Card Co-Pilot compares rewards, checks statements and plans trips with points. Explore how I built it and my other projects.',
     images: ['/art/sections/projects.webp'],
   },
   alternates: { canonical: '/projects' },
@@ -30,7 +30,7 @@ export default function Builds() {
         section="projects"
         title={<>Card <em>Co-Pilot</em></>}
         kicker="Independent builds · In development"
-        lead="Which card should I use? I built an app to compare rewards at checkout and track spending milestones. I used AI to write and test the code, and explicit rules to rank the cards."
+        lead="Which card should I use, and did I get the points I expected? I built Card Co-Pilot to compare payment methods, check rewards against statements and work out how much of a trip my points can cover."
       >
         <div className="actions">
           <a href="/projects/card-co-pilot" className="pill">Card Co-Pilot <ArrowUpRight size={16} /></a>

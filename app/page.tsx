@@ -132,7 +132,7 @@ export default function Home() {
           <a href="/projects/card-co-pilot">
             <span className="cap">AI in development · Private build</span>
             <h3>Card Co-Pilot <ArrowUpRight /></h3>
-            <p>I used AI to build and test an app that compares card rewards and tracks which purchases count towards a milestone.</p>
+            <p>I compare cards at checkout, check the points against my statement and see how much of a trip they can cover.</p>
           </a>
           <a href="/projects/voice-journal">
             <span className="cap">AI in the product</span>
