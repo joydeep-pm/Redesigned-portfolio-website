@@ -39,7 +39,7 @@ export default function Builds() {
       </Header>
       <section id="featured" className={`bound stack ${s.directory}`}>
         <a href="/projects/atlas" className="indexRow">
-          <img src="/screens/Atlas-home.webp" alt="" style={{objectPosition:'top'}} />
+          <img src="/art/builds/atlas.webp" alt="" />
           <div>
             <span className="cap">Android · Private build</span>
             <h3>Atlas</h3>
