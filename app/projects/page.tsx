@@ -33,11 +33,20 @@ export default function Builds() {
         lead="Which card should I use? I built an app to compare rewards at checkout and track spending milestones. I used AI to write and test the code, and explicit rules to rank the cards."
       >
         <div className="actions">
-          <a href="/projects/card-co-pilot" className="pill">Read the case <ArrowUpRight size={16} /></a>
-          <a href="#featured">Other builds ↓</a>
+          <a href="/projects/card-co-pilot" className="pill">Card Co-Pilot <ArrowUpRight size={16} /></a>
+          <a href="/projects/atlas">Explore Atlas →</a>
         </div>
       </Header>
       <section id="featured" className={`bound stack ${s.directory}`}>
+        <a href="/projects/atlas" className="indexRow">
+          <img src="/screens/Atlas-home.webp" alt="" style={{objectPosition:'top'}} />
+          <div>
+            <span className="cap">Android · Private build</span>
+            <h3>Atlas</h3>
+            <p>I rebuilt my SMS inbox around the three things I use it for. Checking spending, finding a code and reviewing spam.</p>
+          </div>
+          <ArrowUpRight />
+        </a>
         <div className={s.jump}>
           <p className="cap">01 / Other builds</p>
           <a href="#more">Experiments ↓</a>

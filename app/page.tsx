@@ -127,7 +127,7 @@ export default function Home() {
       </section>
       <section className="bound blockspace compactBuilds" id="builds">
         <p className="cap">04 / Independent builds</p>
-        <h2>Where I use AI</h2>
+        <h2>Apps I build for myself</h2>
         <div className="buildPair">
           <a href="/projects/card-co-pilot">
             <span className="cap">AI in development · Private build</span>
@@ -140,6 +140,7 @@ export default function Home() {
             <p>I wanted to save a thought even if transcription took a minute. The app records locally and queues AI summaries for later.</p>
           </a>
         </div>
+        <a className="morelink" href="/projects/atlas">Atlas · How I redesigned my SMS inbox →</a><br />
         <a className="morelink" href="/projects">All builds →</a>
       </section>
       <section className="bound archive">

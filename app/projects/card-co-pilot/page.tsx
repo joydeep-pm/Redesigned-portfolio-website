@@ -34,6 +34,18 @@ export default function CardCase() {
           <Milestone />
         </div>
         <section>
+          <h2>Same order. Different card.</h2>
+          <div>
+            <p>I searched for Swiggy and changed just one thing. Online, the app picked CASHBACK at 5%. With UPI selected, it picked Tata Neu Infinity at 0.5%.</p>
+            <div className={s.pair}>
+              <img className={s.screen} src="/screens/Card-online.webp" alt="Swiggy online payment showing CASHBACK at 5%" />
+              <img className={s.screen} src="/screens/Card-upi.webp" alt="Swiggy UPI payment showing Tata Neu Infinity at 0.5%" />
+            </div>
+            <p>That’s why the payment method sits beside the result. I can change it at checkout without starting the search again.</p>
+            <small>These are estimates from my private build. The issuer determines the actual rewards.</small>
+          </div>
+        </section>
+        <section>
           <h2>Which card did you use?</h2>
           <div>
             <p>Suppose the app recommends Card A and you pay with Card B. If I assume you took the recommendation, I overstate progress on one card and understate it on the other.</p>
@@ -57,21 +69,23 @@ export default function CardCase() {
           </div>
         </section>
         <section>
-          <h2>Why it’s still private</h2>
+          <h2>What did the bank actually credit?</h2>
           <div>
-            <p>The catalogue contains 247 entries. I’ve connected four cards to issuer terms for ranking.
-              I stopped using unsourced screenshot rates in the calculation. When the app infers a merchant’s category, it limits how confident the recommendation can appear.</p>
-            <p>The Atlas calculation still uses the calendar year. It needs to follow each card’s anniversary year, so a card opened in June doesn’t lose progress in January.
-              Before release, I also need to verify that balances survive an upgrade on a real device.</p>
+            <p>My estimate is only half the story. I added a statement check so I can compare what the app expected with what the bank credited. If the card anniversary is missing, the milestone screen asks for it before showing the time left.</p>
+            <div className={s.pair}>
+              <img className={s.screen} loading="lazy" src="/screens/Card-milestones.webp" alt="Milestone tracker requesting a card date" />
+              <img className={s.screen} loading="lazy" src="/screens/Card-statement.webp" alt="Statement check asking for the statement day and points received" />
+            </div>
+            <small>These screens show the setup steps. I haven’t entered a statement here.</small>
           </div>
         </section>
         <details className={s.notes}>
-          <summary>Build notes, screenshots and technical details</summary>
+          <summary>Earlier build notes and technical details</summary>
           <div id="build-notes" className="article">
             <Body source={project.content} />
           </div>
         </details>
-        <a href="/projects/voice-journal">Next build · Voice Journal →</a>
+        <a href="/projects/atlas">Next build · Atlas →</a>
       </article>
     </Edition>
   );
