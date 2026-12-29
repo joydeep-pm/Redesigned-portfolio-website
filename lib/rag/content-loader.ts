@@ -47,9 +47,9 @@ const directory: [RagSourceType, string, string, string][] = [
   ],
   [
     'project',
-    '/projects/voice-journal',
-    'Voice Journal',
-    'Joydeep built a voice journaling app that saves audio immediately and runs AI transcription, summaries and tags in the background.',
+    '/projects/pulse',
+    'Pulse',
+    'Joydeep built Pulse, a private Android health app. It opens on the day, compares each reading with the person’s own usual, and compares each lab result only with the range printed on its own report. It keeps separate records for family members on the phone and does not diagnose.',
   ],
   [
     'project',

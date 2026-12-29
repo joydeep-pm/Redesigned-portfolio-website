@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-25T05:53:56.327Z",
+  "createdAt": "2026-12-29T22:06:30.065Z",
   "embeddingModel": "keyword-bm25",
   "dimensions": 0,
   "chunks": [
@@ -96,15 +96,15 @@
       }
     },
     {
-      "id": "project:voice-journal::chunk-0",
-      "text": "Joydeep built a voice journaling app that saves audio immediately and runs AI transcription, summaries and tags in the background.",
+      "id": "project:pulse::chunk-0",
+      "text": "Joydeep built Pulse, a private Android health app. It opens on the day, compares each reading with the person’s own usual, and compares each lab result only with the range printed on its own report. It keeps separate records for family members on the phone and does not diagnose.",
       "metadata": {
         "sourceType": "project",
-        "slug": "voice-journal",
-        "title": "Voice Journal",
-        "href": "/projects/voice-journal",
+        "slug": "pulse",
+        "title": "Pulse",
+        "href": "/projects/pulse",
         "tags": [
-          "Voice Journal"
+          "Pulse"
         ]
       }
     },

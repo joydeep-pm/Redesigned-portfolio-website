@@ -70,8 +70,7 @@ public/
 | **Custom MCP for Lenny's Podcast** | Product Intelligence Server for elite PM frameworks | Python, MCP SDK, Claude Code |
 | **PM Intelligence Engine** | AI-curated podcast insights to discover your product philosophy | Claude Code, Next.js, Three.js, Framer Motion |
 | **The Architect's Journey** | Secure, Local-First Fintech App + Marketing Website | React Native, Expo, SQLite, Three.js |
-| **Voice Journal** | AI-Powered Voice-to-Text Journaling with Transcription & Insights | React Native, Expo, OpenAI Whisper, GPT-4o-mini |
-| **Nano Platformer** | 12-Stage 2D Platformer with Upgrades, Boss Fights & Adaptive Difficulty | Python, Pygame |
+| **Pulse** | Private Android health app: steps, vitals and lab reports, each result read against its own printed range | Kotlin, WebView, Health Connect, WebGL |
 
 ### Case Studies
 

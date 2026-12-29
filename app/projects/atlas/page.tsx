@@ -35,7 +35,7 @@ export default function Atlas() {
           <img className={s.screen} src="/screens/Atlas-spam.webp" loading="lazy" alt="Spam review with Not spam and Keep in spam actions" />
         </div><small>Two decisions from the same inbox. Is this code still useful? Did the filter get this message right?</small></div>
       </section>
-      <a href="/projects/voice-journal">Next build · Voice Journal →</a>
+      <a href="/projects/pulse">Next build · Pulse →</a>
     </article>
   </Edition>
 }

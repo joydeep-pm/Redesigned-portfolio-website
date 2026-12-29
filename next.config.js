@@ -9,7 +9,11 @@ const nextConfig = {
       source: '/projects/milestone-perk-tracker',
       destination: '/projects/card-co-pilot',
       permanent: true,
-    }];
+    }, ...['voice-journal', 'nano-platformer'].map((slug) => ({
+      source: '/projects/' + slug,
+      destination: '/projects',
+      permanent: true,
+    }))];
   },
   async headers() {
     return [
