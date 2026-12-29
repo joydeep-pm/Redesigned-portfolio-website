@@ -40,11 +40,11 @@ const principles = [
   {
     label: 'Building',
     title: 'Keep building to sharpen judgment.',
-    belief: 'When I build with AI, I try the slowest part of the experience first. What should still work if the model takes a minute to respond?',
-    practice: 'When I built Voice Journal, I wanted recording to feel instant even if AI transcription took minutes. I saved the audio on the device and queued transcription in the background.',
-    pushback: 'Making someone wait for an AI response before they can save their work.',
-    link: 'Explore Voice Journal',
-    href: '/projects/voice-journal',
+    belief: 'When I build for myself, I look for the place where a wrong answer does the most harm. What should the product refuse to say?',
+    practice: 'Pulse, my health app, compares a lab result only with the range printed on its own report. If the lab printed no range, it doesn’t offer a verdict.',
+    pushback: 'A confident answer that the data can’t support.',
+    link: 'Explore Pulse',
+    href: '/projects/pulse',
   },
 ];
 

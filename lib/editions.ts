@@ -1,11 +1,6 @@
 import { getAllProjects, getAllCaseStudies } from './content';
 
 const projects: Record<string, [string, string, string]> = {
-  'voice-journal': [
-    'Voice Journal',
-    'Mobile · AI',
-    'I wanted to save a thought even when the network dropped. The recording stays on the phone while transcription and summaries wait their turn.',
-  ],
   'pm-intelligence-engine': [
     'PM Intelligence Engine',
     'Discovery · AI',
@@ -20,11 +15,6 @@ const projects: Record<string, [string, string, string]> = {
     'X Bookmarks Architect',
     'Automation',
     'I had more than 2,000 saved posts and no practical way to find an old idea. This project brings those bookmarks into a searchable Notion workspace.',
-  ],
-  'nano-platformer': [
-    'Nano Platformer',
-    'Game design',
-    'A 12-stage platform game let me experiment with movement, difficulty and what makes a player want to try again.',
   ],
 };
 

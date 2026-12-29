@@ -35,7 +35,7 @@ function searchableText(chunk: RagChunk): string {
 const EXPANSIONS: [RegExp, string][] = [
   [/\b(current|currently|now|present|today|doing|role|job|position|title)\b/i, 'M2P Fintech Senior Director Core Lending Suite Present'],
   [/co-?lend/i, 'M2P Core Lending Suite Co-Lending Orchestration multi-lender volume enterprise accounts'],
-  [/\b(ai|llm|automation|mcp)\b/i, 'Voice Journal PM Intelligence Engine MCP Lenny project'],
+  [/\b(ai|llm|automation|mcp)\b/i, 'PM Intelligence Engine MCP Lenny project'],
   [/\b(teardown|case ?stud(y|ies))\b/i, 'Independent product teardown BNPL Growth Strategy'],
 ];
 

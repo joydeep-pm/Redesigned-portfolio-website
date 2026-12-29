@@ -47,11 +47,20 @@ export default function Builds() {
           </div>
           <ArrowUpRight />
         </a>
+        <a href="/projects/pulse" className="indexRow">
+          <img src="/art/builds/pulse.webp" alt="" />
+          <div>
+            <span className="cap">Android · Private build</span>
+            <h3>Pulse</h3>
+            <p>My health app opens on today. Lab reports wait in their own tab, each result read against the range printed beside it.</p>
+          </div>
+          <ArrowUpRight />
+        </a>
         <div className={s.jump}>
           <p className="cap">01 / Other builds</p>
           <a href="#more">Experiments ↓</a>
         </div>
-        <h2>Voice notes and podcast discovery</h2>
+        <h2>Podcast discovery for product people</h2>
         <div className="casegrid projects">
           {all.slice(0, 2).map((p) => (
             <a href={'/projects/' + p.slug} key={p.slug}>

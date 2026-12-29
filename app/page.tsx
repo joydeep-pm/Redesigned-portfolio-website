@@ -134,10 +134,10 @@ export default function Home() {
             <h3>Card Co-Pilot <ArrowUpRight /></h3>
             <p>I compare cards at checkout, check the points against my statement and see how much of a trip they can cover.</p>
           </a>
-          <a href="/projects/voice-journal">
-            <span className="cap">AI in the product</span>
-            <h3>Voice Journal <ArrowUpRight /></h3>
-            <p>I wanted to save a thought even if transcription took a minute. The app records locally and queues AI summaries for later.</p>
+          <a href="/projects/pulse">
+            <span className="cap">Android · Private build</span>
+            <h3>Pulse <ArrowUpRight /></h3>
+            <p>Steps every day, lab reports when I need them. My health app compares each result with the range printed on its own report.</p>
           </a>
         </div>
         <a className="morelink" href="/projects/atlas">Atlas · How I redesigned my SMS inbox →</a><br />
