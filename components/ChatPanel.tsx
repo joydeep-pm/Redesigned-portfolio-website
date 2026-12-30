@@ -116,6 +116,7 @@ export function ChatPanel({
         <div className="flex gap-2 items-end">
           <textarea
             ref={textareaRef}
+            aria-label="Ask about Joydeep’s work"
             value={input}
             onChange={(e) => onInputChange(e.target.value)}
             onKeyDown={(e) => {

@@ -51,7 +51,7 @@ const principles = [
 export function Leadership() {
   return (
     <section id="leadership" className="bound blockspace principles" aria-labelledby="principles-title">
-      <p className="cap">02 / How I lead</p>
+      <p className="cap">How I lead</p>
       <h2 id="principles-title">Ownership starts with people.</h2>
       <p className="lead">{principles[0].belief}</p>
       {principles.map((p, i) => (

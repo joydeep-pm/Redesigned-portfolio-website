@@ -18,7 +18,7 @@ export default function Home() {
     <Frame>
       <section className="intro bound">
         <div>
-          <p className="cap">Senior Director · M2P Fintech · Bengaluru</p>
+          <p className="cap">Senior Director at M2P Fintech, Bengaluru</p>
           <h1>
             Product &amp;
             <br />
@@ -50,7 +50,6 @@ export default function Home() {
       <a
         className="bound logorow"
         href="/work#timeline"
-        aria-label="View full career timeline"
       >
         {roles.map(([name, file]) => (
           <span key={file} title={name}>
@@ -64,17 +63,18 @@ export default function Home() {
             {name}
           </span>
         ))}
+        <span className="sr-only">View full career timeline</span>
       </a>
       <Selected />
       <Leadership />
       <section className="forest" id="scale">
         <div className="bound blockspace">
-          <p className="cap">03 / Platform &amp; scale · M2P Fintech</p>
+          <p className="cap">Platform scale at M2P Fintech</p>
           <h2>What changes as a platform grows?</h2>
           <div className="duo rollout">
             <div>
               <p className="lead">Engineering brought 50+ client codebases into one release. Our product team tracked when each lender was ready to move.</p>
-              <a className="morelink" href="/work/unified-release">Four customers live by October 2026 →</a>
+              <a className="morelink" href="/work/unified-release">Four customers live by October 2026</a>
             </div>
             <div className="converge">
               <Motif i={0} />
@@ -126,7 +126,7 @@ export default function Home() {
         </div>
       </section>
       <section className="bound blockspace compactBuilds" id="builds">
-        <p className="cap">04 / Independent builds</p>
+        <p className="cap">Independent builds</p>
         <h2>Apps I build for myself</h2>
         <div className="buildPair">
           <a href="/projects/card-co-pilot">
@@ -140,9 +140,9 @@ export default function Home() {
             <p>Steps every day, lab reports when I need them. My health app compares each result with the range printed on its own report.</p>
           </a>
         </div>
-        <a className="morelink" href="/projects/atlas">Atlas · The SMS inboxes I didn’t keep →</a><br />
-        <a className="morelink" href="/projects#approach">How I make product decisions with AI →</a><br />
-        <a className="morelink" href="/projects">All builds →</a>
+        <a className="morelink" href="/projects/atlas">Atlas · The SMS inboxes I didn’t keep</a><br />
+        <a className="morelink" href="/projects#approach">How I make product decisions with AI</a><br />
+        <a className="morelink" href="/projects">All builds</a>
       </section>
       <section className="bound archive">
         <details className="fold">
@@ -150,11 +150,11 @@ export default function Home() {
           <Library />
         </details>
         <div className="readingLinks">
-          <a href="/threads" id="writing">Writing →</a>
-          <a href="/case-studies" id="teardowns">Product teardowns →</a>
-          <a href="/about" id="about">About me →</a>
+          <a href="/threads" id="writing">Writing</a>
+          <a href="/case-studies" id="teardowns">Product teardowns</a>
+          <a href="/about" id="about">About me</a>
         </div>
-        <a id="behind-the-lens" className="legacyPhoto" href="/about#behind-the-lens">View my photography →</a>
+        <a id="behind-the-lens" className="legacyPhoto" href="/about#behind-the-lens">View my photography</a>
       </section>
     </Frame>
   );
