@@ -1,10 +1,11 @@
 import { getProjectBySlug } from '@/lib/content';
 import { Edition, Body } from '@/components/site/Edition';
+import { Decisions } from '@/components/site/Decisions';
 import { Milestone } from './Milestone';
 import s from './Case.module.css';
 
 const title = 'Card Co-Pilot | From checkout to redemption';
-const description = 'How I compare cards at checkout, check points against statements and plan trips with rewards.';
+const description = 'The product decisions behind Card Co-Pilot. What I built, what I turned down and what each choice cost.';
 export const metadata = {
   title,
   description,
@@ -12,6 +13,51 @@ export const metadata = {
   twitter: { title, description, card: 'summary' },
   alternates: { canonical: '/projects/card-co-pilot' },
 };
+
+const decisions = [
+  {
+    ask: 'Rank the cards, or plan the trip?',
+    over: ['Build another app that ranks cards', 'Start on the trip planner straight away'],
+    chose: 'Trips, once the basics held up',
+    why: 'Points mean little until they buy something. But a trip planned on missing payments gives a false date. Reading payments, confirming cards and adding shops came first.',
+    cost: 'The trip planner had to wait its turn.',
+  },
+  {
+    ask: 'What if I can’t prove a reward rate?',
+    over: ['Keep the 50 rates I had taken from screenshots'],
+    chose: 'Remove them until a bank document backs them',
+    why: 'Atlas was listed at 11.21% on offline spends. Axis’s own terms worked out to 2%.',
+    cost: 'Five featured cards had nothing to recommend until I’d sourced their terms.',
+  },
+  {
+    ask: 'The bank won’t say what a point is worth. Now what?',
+    over: ['Leave the card out without a word', 'Show a number as if the bank had said it'],
+    chose: 'Use what cardholders report, and say so',
+    why: 'For some cards the best source was a long Reddit thread, not the bank’s portal. The app marks those values as reported by cardholders.',
+    cost: 'A reported value can go stale. After 90 days the app asks me to check it again.',
+  },
+  {
+    ask: 'Whose rate wins, the catalogue’s or mine?',
+    over: ['Always trust the published rate'],
+    chose: 'The rate the cardholder enters',
+    why: 'The person holding the statement may know something my catalogue doesn’t.',
+    cost: 'If I type it wrong, the app believes me. So every correction can be undone.',
+  },
+  {
+    ask: 'Launch it, or live with it?',
+    over: ['Open a public beta'],
+    chose: 'A private app and a public comparison page',
+    why: 'I want to test the reward rules against my own spending over time. A wrong rule costs somebody money.',
+    cost: 'For now, I learn from one user. Me.',
+  },
+  {
+    ask: 'Should a model read the messages?',
+    over: ['Add a small language model that runs on the phone'],
+    chose: 'Keep the rules, and measure first',
+    why: 'On 111 test messages, the rules found all 37 card payments and invented none. The real gap was shop names buried in UPI IDs. Teaching the rules to read those took exact pricing from 15% to 25% of a year’s payments.',
+    cost: 'Three in four payments still get an estimate, or nothing. The model stays on the list.',
+  },
+];
 
 export default function CardCase() {
   const project = getProjectBySlug('card-co-pilot');
@@ -21,7 +67,7 @@ export default function CardCase() {
       <article className={`bound ${s.story}`}>
         <header>
           <a href="/projects">← All builds</a>
-          <a href="#review">How I used AI ↓</a>
+          <a href="#decisions">Decisions ↓</a>
         </header>
         <div className={s.opening}>
           <div>
@@ -33,6 +79,28 @@ export default function CardCase() {
           </div>
           <Milestone />
         </div>
+        <section className={s.stackWide}>
+          <div>
+            <h2>The question kept moving</h2>
+            <p>Which card should I use? That was the start. Then I wanted to know if the bank gave me the points it owed me. Then what those points could buy.</p>
+            <p>The latest question is the shortest one. When can I go?</p>
+          </div>
+          <a href="https://www.aashlabs.in"><img className={s.wide} src="/screens/Aash-home.webp" width="1280" height="800" alt="Aash Labs home page for Card Co-Pilot, with a plane window and the line Turn everyday spending into your next trip" /></a>
+          <small>The app is private. Its public page, <a href="https://www.aashlabs.in">Aash Labs</a>, lets anyone compare their own cards in the browser. No account, no card numbers.</small>
+        </section>
+        <section id="decisions">
+          <h2>Six decisions, and what they cost</h2>
+          <Decisions list={decisions} />
+        </section>
+        <section className={s.stackWide}>
+          <div>
+            <h2>Same seat. Two answers.</h2>
+            <p>From 1 January 2027, Axis asks for four times the Atlas miles for the same KrisFlyer seat. The fare hasn’t moved. Points win in December and may lose in January.</p>
+            <p>So the app can’t store “points are worth it” as a fact. It has to work it out again, on the day I ask.</p>
+          </div>
+          <img className={s.wide} loading="lazy" src="/screens/Aash-seat.webp" width="1280" height="800" alt="One seat priced at 13,500 EDGE Miles or ₹42,000 in cash, with a switch between December 2026 and January 2027" />
+          <small>From the Aash Labs page. The fare is made up. The change in miles is from Axis’s notice.</small>
+        </section>
         <section>
           <h2>Same order. Different card.</h2>
           <div>

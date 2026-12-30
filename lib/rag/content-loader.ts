@@ -61,7 +61,13 @@ const directory: [RagSourceType, string, string, string][] = [
     'project',
     '/projects',
     'Independent builds',
-    'Other projects include an AI product management intelligence engine and a podcast MCP server.',
+    'Joydeep builds with an AI-driven development cycle (AI-DLC). AI agents explore, write, test and review, and he sets the problem and chooses between the options. He keeps traceable rules where a result involves money or health. Other projects include Atlas, an SMS app, an AI product management intelligence engine and a podcast MCP server.',
+  ],
+  [
+    'project',
+    '/projects/ridge-duel',
+    'Ridge Duel',
+    'Ridge Duel is a private turn-based tank game for Android and the browser, built with Claude in two days in December 2026. Joydeep set the brief and made the calls, and Claude wrote the code. One rule could not move: a shot lands where the game says it will. Simulated matches showed that adding five weapons made the game worse, which led to a draft of five weapons per match. The computer opponent uses rules and search, with no language model. No strangers have played it yet.',
   ],
   [
     'case-study',

@@ -1,0 +1,15 @@
+.list { list-style: none; margin: 0; padding: 0 }
+.list li { padding-block: 26px }
+.list li:first-child { padding-top: 0 }
+.list li + li { border-top: 1px solid var(--rule) }
+.list h3 { margin: 0 0 16px; font-size: clamp(21px, 1.9vw, 27px); line-height: 1.2 }
+.list dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0 0 16px }
+.list dl > div { padding: 14px 16px; border: 1px solid var(--rule); border-radius: 14px }
+.list dt { margin-bottom: 4px; font-size: 13px; font-weight: 700; line-height: 1.4; opacity: .75 }
+.list dd { margin: 0; line-height: 1.45 }
+.list dd + dd { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--rule) }
+.over dd { font-size: 16px }
+.list .chose { border-color: var(--teal); background: color-mix(in srgb, var(--teal) 8%, transparent) }
+.chose dd { font-weight: 700 }
+.cost span { font-weight: 700 }
+@media (max-width: 560px) { .list dl { grid-template-columns: 1fr } }

@@ -34,9 +34,25 @@ export default function Builds() {
       >
         <div className="actions">
           <a href="/projects/card-co-pilot" className="pill">Card Co-Pilot <ArrowUpRight size={16} /></a>
-          <a href="/projects/atlas">Explore Atlas →</a>
+          <a href="#approach">How I decide ↓</a>
         </div>
       </Header>
+      <section id="approach" className="bound stack">
+        <p className="cap">How I work</p>
+        <h2>AI writes most of the code. The decisions are mine.</h2>
+        <div className={s.approach}>
+          <div>
+            <p>I build with an AI-driven development cycle, or AI-DLC. AI agents explore the problem, write the code and test it. A separate one reviews the work with fresh eyes. I set the problem, choose between the options and live with the result on my own phone.</p>
+            <p>AI-native doesn’t mean a model on every screen. When a reward is money or a lab result is health, I want rules I can trace.</p>
+          </div>
+          <ol>
+            <li><h3>Start with my own irritation</h3><p>Points that never showed up. A login code buried under offers. A lab report on the home screen that nobody needs daily.</p></li>
+            <li><h3>Build the option I might reject</h3><p>Atlas once had an inbox that put people first. It got built, then taken out.</p></li>
+            <li><h3>Ask someone else to break it</h3><p>One review of the trip planner found seven problems. One was a wrong total. Then I use it on my phone, because Ridge Duel passed its tests and failed in my hand.</p></li>
+            <li><h3>Measure before adding a model</h3><p>I wondered if a small model should read my bank messages. A test showed the rules already found every payment. The trouble was somewhere else.</p></li>
+          </ol>
+        </div>
+      </section>
       <section id="featured" className={`bound stack ${s.directory}`}>
         <a href="/projects/atlas" className="indexRow">
           <img src="/art/builds/atlas.webp" alt="" />
@@ -53,6 +69,15 @@ export default function Builds() {
             <span className="cap">Android · Private build</span>
             <h3>Pulse</h3>
             <p>My health app opens on today. Lab reports wait in their own tab, each result read against the range printed beside it.</p>
+          </div>
+          <ArrowUpRight />
+        </a>
+        <a href="/projects/ridge-duel" className="indexRow">
+          <img src="/art/builds/ridge-duel.webp" alt="" />
+          <div>
+            <span className="cap">Android and browser · Private build</span>
+            <h3>Ridge Duel</h3>
+            <p>A turn-based tank game with one promise. The shot lands where the preview says.</p>
           </div>
           <ArrowUpRight />
         </a>

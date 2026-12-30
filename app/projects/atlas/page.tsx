@@ -1,17 +1,48 @@
 import { Edition } from '@/components/site/Edition';
+import { Decisions } from '@/components/site/Decisions';
 import s from '../card-co-pilot/Case.module.css';
 
 export const metadata = {
   title: 'Atlas | Rethinking the SMS inbox',
-  description: 'Why I built an Android SMS organiser around payments, verification codes and spam review.',
+  description: 'The product decisions behind Atlas, my Android SMS app. The inboxes I turned down, and what counts as spending.',
   alternates: {canonical:'/projects/atlas'},
   openGraph: {title:'Atlas | Rethinking the SMS inbox', url:'/projects/atlas', images:['/screens/Atlas-home.webp']},
 };
 
+const decisions = [
+  {
+    ask: 'What should an inbox open on?',
+    over: ['People first, like most messaging apps. I built this one and took it out', 'One message at a time, swiped away', 'A morning brief of bills, parcels and flights'],
+    chose: 'Money, codes and spam, each in its own place',
+    why: 'An inbox sorted by time treats a login code and a sale offer as equals. I open mine for three jobs.',
+    cost: 'A message from a friend doesn’t lead the home screen.',
+  },
+  {
+    ask: 'Write my own reader, or borrow one?',
+    over: ['Keep adding to my own rules', 'Replace them with somebody else’s'],
+    chose: 'Run both on every message',
+    why: 'Taar is an open-source SMS app that already reads many bank formats. Its engine now works beside my rules, and mine fill the gaps. I left its AI model out.',
+    cost: 'Its licence asks me to share my source if I ever share the app.',
+  },
+  {
+    ask: 'What counts as spending?',
+    over: ['Every message that mentions money'],
+    chose: 'Each spend, once',
+    why: 'I buy lunch on a card. The bank texts me. The bill arrives, and I pay it. That’s one lunch.',
+    cost: 'My transaction list got about a quarter shorter in one update. Every message stayed, so I can still check the app’s work.',
+  },
+  {
+    ask: 'What happens when the app is wrong?',
+    over: ['Delete spam and old codes for good'],
+    chose: 'A bin that keeps them for 30 days',
+    why: 'A filter that swallows one real bank alert does more harm than ten offers in the inbox.',
+  },
+];
+
 export default function Atlas() {
   return <Edition section="projects">
     <article className={`bound ${s.story}`}>
-      <header><a href="/projects">← All builds</a><a href="#codes">Codes and spam ↓</a></header>
+      <header><a href="/projects">← All builds</a><a href="#decisions">Decisions ↓</a></header>
       <div className={s.opening}>
         <div>
           <p className="cap">Atlas · Android · Private build</p>
@@ -21,6 +52,10 @@ export default function Atlas() {
         </div>
         <img className={s.screen} src="/screens/Atlas-home.webp" width="720" height="1423" alt="Atlas home with Finance above OTP history, Spam and Folders" />
       </div>
+      <section id="decisions">
+        <h2>The inboxes I didn’t keep</h2>
+        <Decisions list={decisions} />
+      </section>
       <section>
         <h2>Why money gets the most space</h2>
         <div><p>A bank alert tells me what just happened. The question I usually have is how much I’ve spent this month. Answering it in a regular inbox means piecing together messages from several senders.</p>
