@@ -30,3 +30,7 @@
 .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(10px,2vw,28px); margin:24px 0; align-items:start }
 .pair .screen { border-radius:14px }
 .story small { display:block; margin-top:16px; font-size:15px; line-height:1.5 }
+.wide { display:block; width:100%; height:auto; border-radius:18px; box-shadow:0 12px 36px #12291f1a }
+.story .stackWide { grid-template-columns:minmax(0,1fr); gap:26px }
+.stackWide > div { max-width:760px }
+.story .stackWide h2 { padding-bottom:18px }

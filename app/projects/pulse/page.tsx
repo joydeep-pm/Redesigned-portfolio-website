@@ -1,4 +1,5 @@
 import { Edition } from '@/components/site/Edition';
+import { Decisions } from '@/components/site/Decisions';
 import s from '../card-co-pilot/Case.module.css';
 
 export const metadata = {
@@ -7,6 +8,22 @@ export const metadata = {
   alternates: {canonical:'/projects/pulse'},
   openGraph: {title:'Pulse | A health app that opens on today', url:'/projects/pulse', images:['/screens/Pulse-home.webp']},
 };
+
+const decisions = [
+  {
+    ask: 'How much belongs on the home screen?',
+    over: ['A lab test', 'Every vital, in tiles of the same size'],
+    chose: 'Today’s steps, then six vitals',
+    why: 'When ten numbers get the same space, nothing stands out. The rest sit behind one button.',
+  },
+  {
+    ask: 'Where does a warning go?',
+    over: ['On its tile, in red', 'On the tile and in a card'],
+    chose: 'One place, above everything else',
+    why: 'The same reading twice on a screen makes me wonder if they’re different.',
+    cost: 'That spot has to stay rare. Fill it too often and I’d stop looking.',
+  },
+];
 
 export default function Pulse() {
   return <Edition section="projects">
@@ -36,7 +53,11 @@ export default function Pulse() {
           <img className={s.screen} src="/screens/Pulse-test.webp" loading="lazy" alt="LDL shown on a dial against the range printed on the report" />
         </div><small>The result outside its range comes first. A tap shows how far it is and which way it’s moving.</small></div>
       </section>
-      <a href="/projects/pm-intelligence-engine">Next build · PM Intelligence Engine →</a>
+      <section id="decisions">
+        <h2>Smaller calls, same habit</h2>
+        <Decisions list={decisions} />
+      </section>
+      <a href="/projects/ridge-duel">Next build · Ridge Duel →</a>
     </article>
   </Edition>
 }

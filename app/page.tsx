@@ -140,7 +140,8 @@ export default function Home() {
             <p>Steps every day, lab reports when I need them. My health app compares each result with the range printed on its own report.</p>
           </a>
         </div>
-        <a className="morelink" href="/projects/atlas">Atlas · How I redesigned my SMS inbox →</a><br />
+        <a className="morelink" href="/projects/atlas">Atlas · The SMS inboxes I didn’t keep →</a><br />
+        <a className="morelink" href="/projects#approach">How I make product decisions with AI →</a><br />
         <a className="morelink" href="/projects">All builds →</a>
       </section>
       <section className="bound archive">

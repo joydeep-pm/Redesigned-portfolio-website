@@ -1,0 +1,9 @@
+.runs.runs { width: 100%; min-width: 0; margin: 24px 0 14px; border-collapse: collapse; font-size: 16px; line-height: 1.35 }
+.runs th, .runs td { padding: 12px 10px 12px 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top }
+.runs thead th { font-size: 13px; font-weight: 700 }
+.runs tbody th { width: 38%; font-weight: 400 }
+.runs td { font-weight: 700; font-variant-numeric: tabular-nums }
+@media (max-width: 560px) { .runs { font-size: 14px } .runs thead th { font-size: 12px } .runs tbody th { width: 32% } }
+
+.runs.runs th { background: none }
+.runs.runs th { overflow-wrap: normal; word-break: normal }
