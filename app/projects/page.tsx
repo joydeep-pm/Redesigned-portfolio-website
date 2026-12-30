@@ -5,11 +5,11 @@ import { ArrowUpRight } from 'lucide-react';
 export const metadata = {
   title: 'Independent builds',
   description:
-    'Card Co-Pilot compares rewards, checks statements and plans trips with points. Explore how I built it and my other projects.',
+    'Card Co-Pilot, Atlas, Pulse and Ridge Duel. The product decisions behind each build, what I turned down and how I work with AI.',
   openGraph: {
     title: 'Independent builds',
     description:
-      'Card Co-Pilot compares rewards, checks statements and plans trips with points. Explore how I built it and my other projects.',
+      'Card Co-Pilot, Atlas, Pulse and Ridge Duel. The product decisions behind each build, what I turned down and how I work with AI.',
     url: '/projects',
     images: ['/art/sections/projects.webp'],
   },
@@ -17,7 +17,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Independent builds',
     description:
-      'Card Co-Pilot compares rewards, checks statements and plans trips with points. Explore how I built it and my other projects.',
+      'Card Co-Pilot, Atlas, Pulse and Ridge Duel. The product decisions behind each build, what I turned down and how I work with AI.',
     images: ['/art/sections/projects.webp'],
   },
   alternates: { canonical: '/projects' },
@@ -28,12 +28,12 @@ export default function Builds() {
     <Edition section="projects">
       <Header
         section="projects"
-        title={<>Card <em>Co-Pilot</em></>}
+        title={<>Things I <em>build</em></>}
         kicker="Independent builds · In development"
-        lead="Which card should I use, and did I get the points I expected? I built Card Co-Pilot to compare payment methods, check rewards against statements and work out how much of a trip my points can cover."
+        lead="A card app, an SMS inbox, a health app and a tank game. Each page shows what I chose, what I turned down and what it cost."
       >
         <div className="actions">
-          <a href="/projects/card-co-pilot" className="pill">Card Co-Pilot <ArrowUpRight size={16} /></a>
+          <a href="#featured" className="pill">See the builds ↓</a>
           <a href="#approach">How I decide ↓</a>
         </div>
       </Header>
@@ -54,6 +54,15 @@ export default function Builds() {
         </div>
       </section>
       <section id="featured" className={`bound stack ${s.directory}`}>
+        <a href="/projects/card-co-pilot" className="indexRow">
+          <img src="/art/builds/card-co-pilot.webp" alt="" />
+          <div>
+            <span className="cap">Android · Private build</span>
+            <h3>Card Co-Pilot</h3>
+            <p>Which card should I use, did I get the points I expected, and how much of a trip can they cover?</p>
+          </div>
+          <ArrowUpRight />
+        </a>
         <a href="/projects/atlas" className="indexRow">
           <img src="/art/builds/atlas.webp" alt="" />
           <div>
