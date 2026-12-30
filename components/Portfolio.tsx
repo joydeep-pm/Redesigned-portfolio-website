@@ -119,7 +119,7 @@ export function Illustration({ i }: { i: number }) {
 export function Selected() {
   return (
     <section id="work" className="bound blockspace">
-      <p className="cap">01 / Selected work</p>
+      <p className="cap">Selected work</p>
       <h2>Decisions behind the products</h2>
       <div className="selectedGrid">
       {stories.slice(0, 3).map((s, i) => (
@@ -134,7 +134,7 @@ export function Selected() {
             <h3>{s.title}</h3>
             {i === 0 && <p>{s.brief}</p>}
             <div className="result">
-              <strong>{s.metric}</strong> {s.label}
+              <strong>{s.metric}</strong> <span>{s.label}</span>
             </div>
             <span className="morelink">
               Read the case <ArrowRight size={16} />
@@ -144,7 +144,7 @@ export function Selected() {
         </a>
       ))}
       </div>
-      <a className="morelink" href="/work">All work and career timeline →</a>
+      <a className="morelink" href="/work">All work and career timeline</a>
     </section>
   );
 }

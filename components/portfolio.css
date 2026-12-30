@@ -683,9 +683,6 @@
     padding: 9px 12px;
     font-size: 14px;
   }
-  .folio footer {
-    padding-bottom: 118px;
-  }
 }
 @media (prefers-reduced-motion: reduce) {
   html:has(.folio) {
@@ -794,6 +791,13 @@
 .folio .skiplink { z-index: 31; }
 .folio main [id], .folio #main { scroll-margin-top: 102px; }
 .folio .ed .reader aside { top: 84px; max-height: calc(100vh - 108px); }
+/* Leave the final links above the fixed chat launcher and its desktop prompt. */
+.folio footer {
+  padding-bottom: calc(9rem + env(safe-area-inset-bottom, 0px));
+}
+@media (max-width: 639px) {
+  .folio footer { padding-bottom: calc(6rem + env(safe-area-inset-bottom, 0px)); }
+}
 .folio nav.footerLinks {
   display: flex;
   width: min(1160px, 89%);
@@ -806,7 +810,8 @@
 }
 .folio nav.footerLinks a:hover { color: var(--gold); }
 @media (max-width: 780px) {
-  .folio .blockspace, .folio footer { padding-block: 48px; }
+  .folio .blockspace { padding-block: 48px; }
+  .folio footer { padding-top: 48px; }
   .folio .siteRail .rail { flex-wrap: wrap; height: 83px; gap: 0; }
   .folio .siteRail .wordmark { font-size: clamp(19px, 5.85vw, 24px); }
   .folio .siteRail .file { padding: 4px 12px; font-size: 14px; }
