@@ -4,8 +4,8 @@ import { Decisions } from '@/components/site/Decisions';
 import { Milestone } from './Milestone';
 import s from './Case.module.css';
 
-const title = 'Card Co-Pilot | From checkout to redemption';
-const description = 'The product decisions behind Card Co-Pilot. What I built, what I turned down and what each choice cost.';
+const title = 'Vaco | From checkout to redemption';
+const description = 'The product decisions behind Vaco by Aash Labs. What I built, what I turned down and what each choice cost.';
 export const metadata = {
   title,
   description,
@@ -61,7 +61,7 @@ const decisions = [
 
 export default function CardCase() {
   const project = getProjectBySlug('card-co-pilot');
-  if (!project) throw new Error('Missing Card Co-Pilot build notes');
+  if (!project) throw new Error('Missing Vaco build notes');
   return (
     <Edition section="projects">
       <article className={`bound ${s.story}`}>
@@ -71,10 +71,10 @@ export default function CardCase() {
         </header>
         <div className={s.opening}>
           <div>
-            <p className="cap">Card Co-Pilot · Private build</p>
+            <p className="cap">Vaco by Aash Labs · Private build</p>
             <h1>Does this purchase <em>count?</em></h1>
             <p className="lead">
-              I built Card Co-Pilot to choose a card at checkout. Then I wanted to know whether the bank gave me the points I expected, and what those points could buy. The first puzzle was deciding when a ₹1,000 payment counts for ₹0.
+              I built Vaco, a product by Aash Labs, to choose a card at checkout. Then I wanted to know whether the bank gave me the points I expected, and what those points could buy. The first puzzle was deciding when a ₹1,000 payment counts for ₹0.
             </p>
           </div>
           <Milestone />
@@ -85,7 +85,7 @@ export default function CardCase() {
             <p>Which card should I use? That was the start. Then I wanted to know if the bank gave me the points it owed me. Then what those points could buy.</p>
             <p>The latest question is the shortest one. When can I go?</p>
           </div>
-          <a href="https://www.aashlabs.in"><img className={s.wide} src="/screens/Aash-home.webp" width="1280" height="800" alt="Aash Labs home page for Card Co-Pilot, with a plane window and the line Turn everyday spending into your next trip" /></a>
+          <a href="https://www.aashlabs.in"><img className={s.wide} src="/screens/Aash-home.webp" width="1280" height="800" alt="Earlier Aash Labs home page, with a plane window and the line Turn everyday spending into your next trip" /></a>
           <small>The app is private. Its public page, <a href="https://www.aashlabs.in">Aash Labs</a>, lets anyone compare their own cards in the browser. No account, no card numbers.</small>
         </section>
         <section id="decisions">

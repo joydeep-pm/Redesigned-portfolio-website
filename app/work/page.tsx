@@ -93,7 +93,7 @@ export default function Work() {
       </section>
       <NextPage
         href="/projects"
-        title="Card Co-Pilot and other builds"
+        title="Vaco and other builds"
         label="Independent projects"
       />
     </Edition>

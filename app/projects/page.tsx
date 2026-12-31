@@ -5,11 +5,11 @@ import { ArrowUpRight } from 'lucide-react';
 export const metadata = {
   title: 'Independent builds',
   description:
-    'Card Co-Pilot, Atlas, Pulse and Ridge Duel. The product decisions behind each build, what I turned down and how I work with AI.',
+    'Vaco, Atlas, Pulse and Ridge Duel. The product decisions behind each build, what I turned down and how I work with AI.',
   openGraph: {
     title: 'Independent builds',
     description:
-      'Card Co-Pilot, Atlas, Pulse and Ridge Duel. The product decisions behind each build, what I turned down and how I work with AI.',
+      'Vaco, Atlas, Pulse and Ridge Duel. The product decisions behind each build, what I turned down and how I work with AI.',
     url: '/projects',
     images: ['/art/sections/projects.webp'],
   },
@@ -17,7 +17,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Independent builds',
     description:
-      'Card Co-Pilot, Atlas, Pulse and Ridge Duel. The product decisions behind each build, what I turned down and how I work with AI.',
+      'Vaco, Atlas, Pulse and Ridge Duel. The product decisions behind each build, what I turned down and how I work with AI.',
     images: ['/art/sections/projects.webp'],
   },
   alternates: { canonical: '/projects' },
@@ -58,7 +58,7 @@ export default function Builds() {
           <img src="/art/builds/card-co-pilot.webp" alt="" />
           <div>
             <span className="cap">Android · Private build</span>
-            <h3>Card Co-Pilot</h3>
+            <h3>Vaco</h3>
             <p>Which card should I use, did I get the points I expected, and how much of a trip can they cover?</p>
           </div>
           <ArrowUpRight />

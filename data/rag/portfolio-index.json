@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-30T10:40:51.462Z",
+  "createdAt": "2026-12-31T10:59:04.136Z",
   "embeddingModel": "keyword-bm25",
   "dimensions": 0,
   "chunks": [
@@ -110,14 +110,14 @@
     },
     {
       "id": "project:card-co-pilot::chunk-0",
-      "text": "Card Co-Pilot is one personal fintech project. Its milestone and perk tracker records eligible spending on the card actually used. Joydeep used AI to develop and test the app. Explicit rules compare card rewards.",
+      "text": "Vaco is one personal fintech project. Its milestone and perk tracker records eligible spending on the card actually used. Joydeep used AI to develop and test the app. Explicit rules compare card rewards.",
       "metadata": {
         "sourceType": "project",
         "slug": "card-co-pilot",
-        "title": "Card Co-Pilot",
+        "title": "Vaco",
         "href": "/projects/card-co-pilot",
         "tags": [
-          "Card Co-Pilot"
+          "Vaco"
         ]
       }
     },

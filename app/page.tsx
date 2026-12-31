@@ -132,7 +132,7 @@ export default function Home() {
         <div className="buildPair">
           <a href="/projects/card-co-pilot">
             <span className="cap">AI in development · Private build</span>
-            <h3>Card Co-Pilot <ArrowUpRight /></h3>
+            <h3>Vaco <ArrowUpRight /></h3>
             <p>I compare cards at checkout, check the points against my statement and see how much of a trip they can cover.</p>
           </a>
           <a href="/projects/pulse">
