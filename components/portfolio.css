@@ -38,6 +38,15 @@
 .folio .rail {
   justify-content: space-between;
 }
+.folio .siteRail .wordmark,
+.folio .siteRail .railActions,
+.folio .siteRail .file {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.folio .siteRail .railActions {
+  flex-shrink: 1;
+}
 .folio .rail {
   padding: 19px 0;
   border-bottom: 1px solid var(--rule);

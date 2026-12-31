@@ -20,14 +20,15 @@ export default function Home() {
         <div>
           <p className="cap">Senior Director at M2P Fintech, Bengaluru</p>
           <h1>
-            Product &amp;
+            Lending platforms.
             <br />
-            <em>Platform</em> Leader.
+            <em>Built to scale.</em>
           </h1>
           <p className="lead">
-            I lead product for M2P’s Core Lending Suite. At Paytm, I led the
-            team behind <strong>10.1 million active loans</strong> at peak.
-            I use AI to build and test software, including a card comparison app.
+            I lead product for M2P’s Core Lending Suite. At Paytm, I led the team
+            behind <strong>10.1 million active loans</strong> at peak. Across both,
+            I hired six people and three earned promotions on my teams. I also use
+            AI to build and test software.
           </p>
           <div className="actions">
             <a className="pill" href="#work">
@@ -131,7 +132,7 @@ export default function Home() {
         <div className="buildPair">
           <a href="/projects/card-co-pilot">
             <span className="cap">AI in development · Private build</span>
-            <h3>Card Co-Pilot <ArrowUpRight /></h3>
+            <h3>Vaco <ArrowUpRight /></h3>
             <p>I compare cards at checkout, check the points against my statement and see how much of a trip they can cover.</p>
           </a>
           <a href="/projects/pulse">

@@ -132,7 +132,7 @@ export function Selected() {
               </span>
             </div>
             <h3>{s.title}</h3>
-            {i === 0 && <p>{s.brief}</p>}
+            {i === 0 && <p>I led the co-lending module used by five enterprise accounts handling more than $50 million in volume.</p>}
             <div className="result">
               <strong>{s.metric}</strong> <span>{s.label}</span>
             </div>

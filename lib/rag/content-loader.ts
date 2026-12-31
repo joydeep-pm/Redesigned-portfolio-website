@@ -54,8 +54,8 @@ const directory: [RagSourceType, string, string, string][] = [
   [
     'project',
     '/projects/card-co-pilot',
-    'Card Co-Pilot',
-    'Card Co-Pilot is one personal fintech project. Its milestone and perk tracker records eligible spending on the card actually used. Joydeep used AI to develop and test the app. Explicit rules compare card rewards.',
+    'Vaco',
+    'Vaco is one personal fintech project. Its milestone and perk tracker records eligible spending on the card actually used. Joydeep used AI to develop and test the app. Explicit rules compare card rewards.',
   ],
   [
     'project',
